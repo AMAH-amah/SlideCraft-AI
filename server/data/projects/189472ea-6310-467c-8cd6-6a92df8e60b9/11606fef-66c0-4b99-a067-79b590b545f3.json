@@ -1,0 +1,218 @@
+{
+  "id": "11606fef-66c0-4b99-a067-79b590b545f3",
+  "name": "Petra: Wonder of the Nabateans",
+  "createdAt": 1785604401571,
+  "updatedAt": 1785960794996,
+  "chatHistory": [
+    {
+      "role": "assistant",
+      "content": "Hello! I'm your SlideCraft AI consultant. I'll help you plan a professional presentation.\n\nTo get started, tell me:\n• **What's the topic** of your presentation?\n• **Who is your audience?**\n\nOr pick a template below to get started quickly!",
+      "id": "84c8ec26-1b15-4eb3-a8f5-256af4e746f5",
+      "timestamp": 1785604401805
+    },
+    {
+      "role": "user",
+      "content": "write about jordan",
+      "id": "32a4f029-8193-4e3e-8043-7b87ee960433",
+      "timestamp": 1785604418345
+    },
+    {
+      "role": "assistant",
+      "content": "Got it! To tailor this perfectly for you, let's clarify a couple of things:\n\n**• Is your presentation about:**  \n- The **country of Jordan** (history, culture, business, travel)?  \n- **Michael Jordan** (basketball career, leadership, brand)?  \n- Another **Jordan** (e.g., a person, place, or concept)?  \n\n**• Who is your primary audience?** (e.g., students, investors, colleagues, tourists, sports fans)  \n\nJust reply with your choices—I’ll keep it focused! 😊",
+      "id": "093943e8-7913-4dcc-a207-74332fdec725",
+      "timestamp": 1785604425138
+    },
+    {
+      "role": "user",
+      "content": "write about history and about betra and the audience is students",
+      "id": "8bade29d-8969-41a7-a9b3-41c9b1adfc28",
+      "timestamp": 1785604497374
+    },
+    {
+      "role": "assistant",
+      "content": "Great! I understand you’d like a presentation on **Jordan’s history** and **Petra** for a **student audience**.  \n\nTo shape the deck just right, could you let me know:\n\n1. **How many slides** do you envision? (e.g., 10‑12 for a quick overview, 15‑20 for a deeper dive)  \n2. **What tone** should the presentation have? (e.g., informative & factual, engaging & story‑like, inspirational, or a mix)  \n\nFeel free to add any other preferences you have in mind! 😊",
+      "id": "215dabae-40fb-45e3-8e11-979494016013",
+      "timestamp": 1785604500622
+    },
+    {
+      "role": "user",
+      "content": "5 slides and mix",
+      "id": "6a0489d3-3311-41e7-950a-de5b11e47b4a",
+      "timestamp": 1785604523057
+    },
+    {
+      "role": "assistant",
+      "content": "Thanks for the details! To fine‑tune the 5‑slide deck, could you share:\n\n**1. Goal** – What do you want the students to take away?  \n(e.g., understand Jordan’s historical timeline, appreciate Petra’s significance, spark curiosity for further study, etc.)\n\n**2. Visual style** – How should the slides look?  \n(e.g., clean & minimal with plenty of photos, colorful & illustrative, textbook‑like with maps & timelines, etc.)\n\nFeel free to add any other preferences you have in mind! 😊",
+      "id": "c63ad7e8-f2b0-444a-b158-cff5c315bedf",
+      "timestamp": 1785604526356
+    },
+    {
+      "role": "user",
+      "content": "the goal is appreciate Petra’s significance the style colorful & illustrative",
+      "id": "51f1536f-4060-4e9a-831f-6c8f2b0f6327",
+      "timestamp": 1785604592174
+    },
+    {
+      "role": "assistant",
+      "content": "Got it! To finish shaping the deck, could you let me know:\n\n**1. Key points** – Which specific aspects of Petra’s significance should we highlight?  \n(e.g., its Nabatean engineering, UNESCO World Heritage status, role in trade routes, cultural symbolism, tourism impact, etc.)\n\n**2. Required sections** – Do you have any mandatory slide sections in mind?  \n(e.g., Title/Intro, Geographic setting, Historical timeline, Architectural wonders, Cultural legacy, Conclusion/Q&A)\n\nFeel free to add any other preferences you have in mind! 😊",
+      "id": "b4614d34-2bfe-47eb-9bf5-9914dd18119a",
+      "timestamp": 1785604595651
+    },
+    {
+      "role": "user",
+      "content": "the key is Nabatean engineering and the section is Cultural legacy",
+      "id": "96974d61-b7d5-4162-a6f0-7566a03b3dcb",
+      "timestamp": 1785604657090
+    },
+    {
+      "role": "assistant",
+      "content": "Thanks for sharing those details! To wrap up the brief, could you let me know:\n\n**1. Call‑to‑action** – What would you like the students to do after the presentation?  \n(e.g., visit a museum exhibit, explore a related reading list, create a mini‑project on Nabatean engineering, share a fun fact on social media, etc.)\n\n**2. Any additional sections** – Besides the **Cultural legacy** slide, would you like any of the following standard parts included?  \n- Title / Introduction  \n- Geographic setting (where Petra is located)  \n- Brief historical timeline (Nabatean rise, Roman period, rediscovery)  \n- Architectural wonders (highlighting Nabatean engineering)  \n- Conclusion / Take‑aways  \n\nFeel free to confirm, add, or remove any sections, and let me know the preferred call‑to‑action. 😊",
+      "id": "fed6bc35-4c76-4326-bc0d-e2237d6c63e3",
+      "timestamp": 1785604665503
+    },
+    {
+      "role": "user",
+      "content": "share a fun fact on social media and Brief historical timeline",
+      "id": "8ae70638-8d5c-4f92-b194-9e12ee636b72",
+      "timestamp": 1785604715258
+    },
+    {
+      "role": "assistant",
+      "content": "Great! Let’s lock in the remaining details so I can draft a concise outline for your 5‑slide, colorful & illustrative deck.\n\n**Proposed slide breakdown (based on what you’ve shared):**\n\n| Slide | Suggested Content | Why it fits |\n|------|-------------------|-------------|\n| 1️⃣ | **Title / Introduction** – “Petra: Wonder of the Nabateans” + engaging hook (photo of the Treasury) | Sets the scene for students |\n| 2️⃣ | **Geographic setting** – Map of Jordan showing Petra’s location, brief note on desert‑mountain landscape | Gives context before diving into history |\n| 3️⃣ | **Brief historical timeline** (Nabatean rise → Roman period → rediscovery) | Covers the “history” part you requested |\n| 4️⃣ | **Architectural wonders – Nabatean engineering** (water conduits, façades carved into rock, the Siq) | Highlights the key point you emphasized |\n| 5️⃣ | **Cultural legacy + Call‑to‑action** – UNESCO status, modern symbolism, tourism impact **+** “Share a fun fact on social media” prompt | Wraps up with legacy and the desired action |\n\n**Questions to confirm:**\n\n1. **Slide count:** Does this 5‑slide plan match your vision, or would you prefer to shift any content (e.g., combine geographic setting with the timeline)?\n2. **Tone:** You asked for a *mix*—should we aim for an informative‑first tone with sprinkles of storytelling/inspiration, or a more balanced 50/50 blend?\n3. **Additional sections:** Are you happy with the list above, or would you like to add/remove anything (e.g., a dedicated “Conclusion/Take‑aways” slide separate from the legacy slide)?\n4. **Visual specifics:** Any particular colors, illustration style (hand‑drawn icons, flat graphics, photo‑collage), or fonts you prefer for the “colorful & illustrative” look?\n\nJust let me know your thoughts, and I’ll finalize the slide outline and send it over! 😊",
+      "id": "e79940c8-eb8b-4434-a46c-02f09ab0ed28",
+      "timestamp": 1785604726401
+    }
+  ],
+  "clientBrief": {
+    "projectTitle": "Petra: Wonder of the Nabateans",
+    "clientName": "Student",
+    "companyName": "",
+    "topic": "History of Jordan and Petra with focus on Petra’s significance",
+    "audience": "Students",
+    "goal": "Appreciate Petra’s significance",
+    "slideCount": 5,
+    "tone": "mix",
+    "visualStyle": "colorful & illustrative",
+    "colors": [
+      "#FF6F61",
+      "#6B5B95",
+      "#88B04B",
+      "#F7CAC9",
+      "#92A8D1"
+    ],
+    "keyPoints": [
+      "Nabatean engineering (water conduits, rock-cut façades)",
+      "Petra’s geographic and historical context",
+      "Cultural legacy and modern significance"
+    ],
+    "requiredSections": [
+      "Title/Introduction",
+      "Geographic setting",
+      "Brief historical timeline",
+      "Architectural wonders (Nabatean engineering)",
+      "Cultural legacy + Call-to-action"
+    ],
+    "callToAction": "Share a fun fact on social media"
+  },
+  "presentationPlan": {
+    "title": "Petra: Wonder of the Nabateans",
+    "theme": "editorial/magazine – vibrant, high‑energy layout with bold typography and illustrative desert‑inspired visuals that feel like a spread from a travel magazine",
+    "style": {
+      "colors": [
+        "#FF6F61",
+        "#6B5B95",
+        "#88B04B",
+        "#F7CAC9",
+        "#92A8D1"
+      ],
+      "font": "Playfair Display & Sora",
+      "animationStyle": "smooth"
+    },
+    "slides": [
+      {
+        "slideNumber": 1,
+        "title": "Petra: Wonder of the Nabateans",
+        "purpose": "Introduce the topic, capture attention, and state the goal of appreciating Petra’s significance",
+        "content": [
+          "Discover the rose‑red city carved into stone",
+          "A journey through Nabatean genius and timeless legacy"
+        ],
+        "layout": "center-hero",
+        "visualIdea": "Full‑bleed illustration of the Treasury façade at sunrise, title overlay in large serif font, subtle texture of sandstone"
+      },
+      {
+        "slideNumber": 2,
+        "title": "Brief Historical Timeline",
+        "purpose": "Provide a quick chronological overview of Petra’s rise, change, and rediscovery",
+        "content": [
+          "c. 4th century BCE – Nabateans settle and begin carving",
+          "106 CE – Annexed by the Roman Empire",
+          "7th century CE – Decline after trade routes shift",
+          "1812 CE – Rediscovered by Swiss explorer Johann Ludwig Burckhardt"
+        ],
+        "layout": "vertical timeline",
+        "visualIdea": "Centered vertical line with illustrated icons (caravan, Roman helmet, desert ruin, explorer’s compass) and year labels; soft parchment texture background"
+      },
+      {
+        "slideNumber": 3,
+        "title": "Architectural Wonders – Nabatean Engineering",
+        "purpose": "Highlight the ingenious water systems and rock‑cut façades that make Petra extraordinary",
+        "content": [
+          "Sophisticated water conduits, dams, and cisterns harnessing flash floods",
+          "Rock‑cut façades carved top‑down using chisels and abrasive sand",
+          "Iconic structures: Al‑Khazneh (The Treasury) and Ad‑Deir (The Monastery)"
+        ],
+        "layout": "3-column-grid",
+        "visualIdea": "Three equal columns each featuring a detailed line‑art illustration: left – water conduit cross‑section of aqueduct, middle – façade carving process, right – Treasury front view; column headers in bold display font"
+      },
+      {
+        "slideNumber": 4,
+        "title": "Cultural Legacy + Call‑to‑Action",
+        "purpose": "Explain Petra’s modern significance and inspire the audience to share a fun fact",
+        "content": [
+          "UNESCO World Heritage Site since 1985",
+          "National symbol of Jordan, featured on currency and branding",
+          "Continues to inspire architects, artists, and filmmakers worldwide",
+          "👉 Share a fun fact on social media with #PetraWonder"
+        ],
+        "layout": "offset-asymmetric",
+        "visualIdea": "Large sunset over Petra silhouette occupying left third; right side holds bold quote‑style text and a stylized social‑media button icon; accent colors from palette used for highlights"
+      }
+    ]
+  },
+  "slides": [
+    {
+      "slideNumber": 1,
+      "slideTitle": "Petra: Wonder of the Nabateans",
+      "componentName": "Slide1",
+      "code": "<style>\n  @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;900&family=Sora:wght@300;400;500&display=swap');\n  .font-display { font-family: 'Playfair Display', serif; }\n  .font-body { font-family: 'Sora', sans-serif; }\n  @keyframes fade-in-up { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }\n  .animate-fade-in-up { animation: fade-in-up 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards; opacity: 0; }\n  .delay-100 { animation-delay: 100ms; }\n  .delay-200 { animation-delay: 200ms; }\n  .delay-300 { animation-delay: 300ms; }\n  @keyframes float-slow { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-12px); } }\n  .animate-float-slow { animation: float-slow 6s ease-in-out infinite; }\n</style>\n<div class='w-full h-full relative overflow-hidden bg-slate-50'>\n  <!-- Sky gradient background -->\n  <div class='absolute inset-0' style='background: linear-gradient(180deg, #92A8D1 0%, #F7CAC9 45%, #FF6F61 100%);'></div>\n  <!-- Subtle noise texture overlay -->\n  <div class='absolute inset-0 opacity-10' style=\"background-image: url(\\\"data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E\\\");\"></div>\n  <!-- Treasury silhouette -->\n  <div class='absolute bottom-0 left-1/2 -translate-x-1/2 w-[80%] h-[60%] animate-float-slow'>\n    <svg viewBox='0 0 1024 432' fill='none' xmlns='http://www.w3.org/2000/svg' width='100%' height='100%' preserveAspectRatio='xMidYMax meet'>\n      <path d='M64 432h896V150H384L512 50L640 150H960V432H64V150H64L192 150H320L448 50L576 150H64V432Z' fill='#6B5B95' opacity='0.9'/>\n      <circle cx='512' cy='30' r='22' fill='#FF6F61' opacity='0.9'/>\n    </svg>\n  </div>\n  <!-- Foreground content -->\n  <div class='relative z-10 flex flex-col items-center justify-center h-full px-12 pt-16 pb-10'>\n    <h1 class='font-display text-5xl font-extrabold text-white text-center leading-tight tracking-tight drop-shadow-[0_4px_24px_rgba(107,91,149,0.5)] animate-fade-in-up' style='animation-delay: 0ms;'>Petra: Wonder of the Nabateans</h1>\n    <div class='mt-6 flex flex-col items-center gap-3 text-center'>\n      <p class='font-body text-lg font-light text-white/90 max-w-2xl animate-fade-in-up delay-100'>Discover the rose‑red city carved into stone</p>\n      <p class='font-body text-lg font-light text-white/90 max-w-2xl animate-fade-in-up delay-200'>A journey through Nabatean genius and timeless legacy</p>\n    </div>\n  </div>\n  <!-- Footer -->\n  <div class='absolute bottom-4 left-1/2 -translate-x-1/2 font-body text-xs font-medium text-white/60'>Slide 1 of 4</div>\n</div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 2,
+      "slideTitle": "Brief Historical Timeline",
+      "componentName": "Slide2",
+      "code": "<style>\n  @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;900&family=Sora:wght@300;400;500&display=swap');\n  .font-display { font-family: 'Playfair Display', serif; }\n  .font-body { font-family: 'Sora', sans-serif; }\n  @keyframes fade-in-up { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }\n  .animate-fade-in-up { animation: fade-in-up 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards; opacity: 0; }\n  .delay-100 { animation-delay: 100ms; }\n  .delay-200 { animation-delay: 200ms; }\n  .delay-300 { animation-delay: 300ms; }\n  .delay-400 { animation-delay: 400ms; }\n  @keyframes line-draw { from { height: 0; } to { height: 100%; } }\n  .animate-line-draw { animation: line-draw 1.2s cubic-bezier(0.16, 1, 0.3, 1) forwards; }\n  @keyframes pulse-glow { 0%, 100% { box-shadow: 0 0 0 0 rgba(107, 91, 149, 0.4); } 50% { box-shadow: 0 0 0 8px rgba(107, 91, 149, 0); } }\n  .animate-pulse-glow { animation: pulse-glow 3s ease-in-out infinite; }\n</style>\n<div class='w-full h-full relative overflow-hidden'>\n  <!-- Parchment texture background -->\n  <div class='absolute inset-0 bg-[url(\"data:image/svg+xml,%3Csvg viewBox=\\'0 0 256 256\\' xmlns=\\'http://www.w3.org/2000/svg\\'%3E%3Cfilter id=\\'noise\\'%3E%3CfeTurbulence type=\\'fractalNoise\\' baseFrequency=\\'0.85\\' numOctaves=\\'4\\' stitchTiles=\\'stitch\\'/%3E%3C/filter%3E%3Crect width=\\'100%25\\' height=\\'100%25\\' filter=\\'url(%23noise)\\''/%3E%3C/svg%3E\")] opacity-20' style='background-color: #FDF8F3;'></div>\n  \n  <!-- Subtle gradient overlay -->\n  <div class='absolute inset-0' style='background: radial-gradient(ellipse at center top, #F7CAC9 0%, transparent 60%), radial-gradient(ellipse at bottom right, #92A8D1 0%, transparent 50%);'></div>\n\n  <!-- Content -->\n  <div class='relative z-10 flex flex-col h-full px-10 pt-10 pb-8'>\n    <!-- Header -->\n    <div class='flex items-center justify-between mb-8 animate-fade-in-up'>\n      <div class='flex items-center gap-3'>\n        <div class='w-10 h-10 rounded-xl flex items-center justify-center' style='background: linear-gradient(135deg, #FF6F61, #6B5B95);'>\n          <svg width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><circle cx='12' cy='12' r='10'/><polyline points='12 6 12 12 16 14'/></svg>\n        </div>\n        <h2 class='font-display text-3xl font-bold text-slate-900'>Historical Timeline</h2>\n      </div>\n      <div class='font-body text-sm font-medium text-slate-500'>Slide 2 of 4</div>\n    </div>\n\n    <!-- Timeline -->\n    <div class='flex-1 flex items-center justify-center'>\n      <div class='relative w-full max-w-2xl'>\n        <!-- Central line -->\n        <div class='absolute left-1/2 top-0 bottom-0 w-1 -translate-x-1/2 animate-line-draw' style='background: linear-gradient(180deg, #FF6F61, #6B5B95, #88B04B);'></div>\n        \n        <!-- Timeline items -->\n        <div class='space-y-8 relative'>\n          <!-- Item 1: 4th century BCE -->\n          <div class='flex items-start gap-6 animate-fade-in-up delay-100'>\n            <div class='w-1/2 pr-6 text-right flex items-end justify-end'>\n              <div class='relative'>\n                <div class='w-14 h-14 rounded-2xl flex items-center justify-center relative z-10 animate-pulse-glow' style='background: linear-gradient(135deg, #FF6F61, #F7CAC9); box-shadow: 0 8px 32px rgba(255, 111, 97, 0.3);'>\n                  <svg width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9'/><path d='M13.73 21a2 2 0 0 1-3.46 0'/></svg>\n                </div>\n                <div class='absolute -right-3 top-1/2 -translate-y-1/2 font-display text-xl font-bold text-slate-700 whitespace-nowrap'>4th c. BCE</div>\n              </div>\n            </div>\n            <div class='w-1/2 pl-6 relative'>\n              <div class='bg-white/80 backdrop-blur-sm rounded-2xl p-5 border border-slate-100 shadow-lg shadow-slate-200/50'>\n                <h3 class='font-display text-lg font-bold text-slate-900 mb-2'>Nabateans Settle</h3>\n                <p class='font-body text-sm text-slate-600 leading-relaxed'>Nomadic Arab tribes establish Petra as their capital, carving monumental facades into rose-red sandstone cliffs.</p>\n              </div>\n            </div>\n          </div>\n\n          <!-- Item 2: 106 CE -->\n          <div class='flex items-start gap-6 animate-fade-in-up delay-200'>\n            <div class='w-1/2 pl-6 relative'>\n              <div class='bg-white/80 backdrop-blur-sm rounded-2xl p-5 border border-slate-100 shadow-lg shadow-slate-200/50'>\n                <h3 class='font-display text-lg font-bold text-slate-900 mb-2'>Roman Annexation</h3>\n                <p class='font-body text-sm text-slate-600 leading-relaxed'>Emperor Trajan incorporates Nabatea into the Roman Empire as Arabia Petraea, bringing new architecture and trade.</p>\n              </div>\n            </div>\n            <div class='w-1/2 pr-6 text-left flex items-end justify-start'>\n              <div class='relative'>\n                <div class='w-14 h-14 rounded-2xl flex items-center justify-center relative z-10 animate-pulse-glow' style='background: linear-gradient(135deg, #6B5B95, #92A8D1); box-shadow: 0 8px 32px rgba(107, 91, 149, 0.3);'>\n                  <svg width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M12 2L2 7l10 5 10-5-10-5z'/><path d='M2 17l10 5 10-5'/><path d='M2 12l10 5 10-5'/></svg>\n                </div>\n                <div class='absolute -left-3 top-1/2 -translate-y-1/2 font-display text-xl font-bold text-slate-700 whitespace-nowrap'>106 CE</div>\n              </div>\n            </div>\n          </div>\n\n          <!-- Item 3: 7th century CE -->\n          <div class='flex items-start gap-6 animate-fade-in-up delay-300'>\n            <div class='w-1/2 pr-6 text-right flex items-end justify-end'>\n              <div class='relative'>\n                <div class='w-14 h-14 rounded-2xl flex items-center justify-center relative z-10 animate-pulse-glow' style='background: linear-gradient(135deg, #88B04B, #A8D14B); box-shadow: 0 8px 32px rgba(136, 176, 75, 0.3);'>\n                  <svg width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z'/><polyline points='9 22 9 12 15 12 15 22'/></svg>\n                </div>\n                <div class='absolute -right-3 top-1/2 -translate-y-1/2 font-display text-xl font-bold text-slate-700 whitespace-nowrap'>7th c. CE</div>\n              </div>\n            </div>\n            <div class='w-1/2 pl-6 relative'>\n              <div class='bg-white/80 backdrop-blur-sm rounded-2xl p-5 border border-slate-100 shadow-lg shadow-slate-200/50'>\n                <h3 class='font-display text-lg font-bold text-slate-900 mb-2'>Decline & Abandonment</h3>\n                <p class='font-body text-sm text-slate-600 leading-relaxed'>Trade routes shift to maritime paths; earthquakes damage infrastructure. Petra fades into legend, known only to Bedouins.</p>\n              </div>\n            </div>\n          </div>\n\n          <!-- Item 4: 1812 CE -->\n          <div class='flex items-start gap-6 animate-fade-in-up delay-400'>\n            <div class='w-1/2 pl-6 relative'>\n              <div class='bg-white/80 backdrop-blur-sm rounded-2xl p-5 border border-slate-100 shadow-lg shadow-slate-200/50'>\n                <h3 class='font-display text-lg font-bold text-slate-900 mb-2'>Rediscovery</h3>\n                <p class='font-body text-sm text-slate-600 leading-relaxed'>Swiss explorer Johann Ludwig Burckhardt, disguised as a pilgrim, becomes the first European to document Petra in modern times.</p>\n              </div>\n            </div>\n            <div class='w-1/2 pr-6 text-left flex items-end justify-start'>\n              <div class='relative'>\n                <div class='w-14 h-14 rounded-2xl flex items-center justify-center relative z-10 animate-pulse-glow' style='background: linear-gradient(135deg, #FF6F61, #6B5B95); box-shadow: 0 8px 32px rgba(255, 111, 97, 0.3);'>\n                  <svg width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><circle cx='12' cy='12' r='10'/><line x1='12' y1='2' x2='12' y2='6'/><line x1='12' y1='18' x2='12' y2='22'/><line x1='4.93' y1='4.93' x2='7.76' y2='7.76'/><line x1='16.24' y1='16.24' x2='19.07' y2='19.07'/><line x1='2' y1='12' x2='6' y2='12'/><line x1='18' y1='12' x2='22' y2='12'/><line x1='4.93' y1='19.07' x2='7.76' y2='16.24'/><line x1='16.24' y1='7.76' x2='19.07' y2='4.93'/></svg>\n                </div>\n                <div class='absolute -left-3 top-1/2 -translate-y-1/2 font-display text-xl font-bold text-slate-700 whitespace-nowrap'>1812 CE</div>\n              </div>\n            </div>\n          </div>\n        </div>\n      </div>\n    </div>\n  </div>\n\n  <!-- Decorative corner accents -->\n  <div class='absolute top-6 left-6 w-24 h-24 opacity-10' style='background: linear-gradient(135deg, #FF6F61, transparent); border-radius: 50%; filter: blur(40px);'></div>\n  <div class='absolute bottom-6 right-6 w-24 h-24 opacity-10' style='background: linear-gradient(135deg, #6B5B95, transparent); border-radius: 50%; filter: blur(40px);'></div>\n</div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 3,
+      "slideTitle": "Architectural Wonders – Nabatean Engineering",
+      "componentName": "Slide3",
+      "code": "<style>\n  .font-display { font-family: Georgia, 'Times New Roman', serif; }\n  .font-body { font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }\n  @keyframes fade-in-up { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }\n  .animate-fade-in-up { animation: fade-in-up 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards; opacity: 0; }\n  .delay-100 { animation-delay: 100ms; }\n  .delay-200 { animation-delay: 200ms; }\n  .delay-300 { animation-delay: 300ms; }\n  .delay-400 { animation-delay: 400ms; }\n  @keyframes line-draw { from { stroke-dashoffset: 1000; } to { stroke-dashoffset: 0; } }\n  .animate-line-draw { animation: line-draw 1.5s cubic-bezier(0.16, 1, 0.3, 1) forwards; }\n  @keyframes pulse-glow { 0%, 100% { box-shadow: 0 0 0 0 rgba(107, 91, 149, 0.4); } 50% { box-shadow: 0 0 0 8px rgba(107, 91, 149, 0); } }\n  .animate-pulse-glow { animation: pulse-glow 3s ease-in-out infinite; }\n</style>\n<div class='w-full h-full relative overflow-hidden'>\n  <!-- Parchment texture background -->\n  <div class='absolute inset-0 opacity-20' style='background-color: #FDF8F3; background-image: url(\"data:image/svg+xml,%3Csvg viewBox=%220 0 256 256%22 xmlns=%22http://www.w3.org/2000/svg%22%3E%3Cfilter id=%22noise%22%3E%3CfeTurbulence type=%22fractalNoise%22 baseFrequency=%220.85%22 numOctaves=%224%22 stitchTiles=%22stitch%22/%3E%3C/filter%3E%3Crect width=%22100%25%22 height=%22100%25%22 filter=%22url(%23noise)%22/%3E%3C/svg%3E\");'></div>\n  \n  <!-- Subtle gradient overlay -->\n  <div class='absolute inset-0' style='background: radial-gradient(ellipse at center top, #F7CAC9 0%, transparent 60%), radial-gradient(ellipse at bottom right, #92A8D1 0%, transparent 50%);'></div>\n\n  <!-- Content -->\n  <div class='relative z-10 flex flex-col h-full px-10 pt-10 pb-8'>\n    <!-- Header -->\n    <div class='flex items-center justify-between mb-8 animate-fade-in-up'>\n      <div class='flex items-center gap-3'>\n        <div class='w-10 h-10 rounded-xl flex items-center justify-center' style='background: linear-gradient(135deg, #FF6F61, #6B5B95);'>\n          <svg width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M12 2L2 7l10 5 10-5-10-5z'/><path d='M2 17l10 5 10-5'/><path d='M2 12l10 5 10-5'/></svg>\n        </div>\n        <h2 class='font-display text-3xl font-bold text-slate-900'>Architectural Wonders</h2>\n      </div>\n      <div class='font-body text-sm font-medium text-slate-500'>Slide 3 of 4</div>\n    </div>\n\n    <!-- Three Column Grid -->\n    <div class='flex-1 grid grid-cols-3 gap-6 items-start'>\n      <!-- Column 1: Water Systems -->\n      <div class='flex flex-col items-center p-4 bg-white/80 backdrop-blur-sm rounded-2xl border border-slate-100 shadow-lg shadow-slate-200/50 animate-fade-in-up delay-100' style='border-left: 4px solid #FF6F61;'>\n        <div class='w-full aspect-square mb-4 relative'>\n          <svg viewBox='0 0 200 200' class='w-full h-full' style='stroke: #FF6F61; stroke-width: 2; fill: none;'>\n            <rect x='20' y='20' width='160' height='160' rx='8' stroke-dasharray='1000' stroke-dashoffset='1000' class='animate-line-draw'/>\n            <path d='M40 100 Q100 60 160 100' stroke-dasharray='1000' stroke-dashoffset='1000' class='animate-line-draw' style='animation-delay: 300ms;'/>\n            <path d='M40 140 Q100 180 160 140' stroke-dasharray='1000' stroke-dashoffset='1000' class='animate-line-draw' style='animation-delay: 500ms;'/>\n            <line x1='60' y1='100' x2='60' y2='140' stroke-dasharray='1000' stroke-dashoffset='1000' class='animate-line-draw' style='animation-delay: 700ms;'/>\n            <line x1='140' y1='100' x2='140' y2='140' stroke-dasharray='1000' stroke-dashoffset='1000' class='animate-line-draw' style='animation-delay: 900ms;'/>\n          </svg>\n        </div>\n        <h3 class='font-display text-xl font-bold text-slate-900 mb-2 text-center'>Water Engineering</h3>\n        <p class='font-body text-sm text-slate-600 leading-relaxed text-center'>Sophisticated conduits, dams, and cisterns harnessing flash floods.</p>\n      </div>\n\n      <!-- Column 2: Façade Carving -->\n      <div class='flex flex-col items-center p-4 bg-white/80 backdrop-blur-sm rounded-2xl border border-slate-100 shadow-lg shadow-slate-200/50 animate-fade-in-up delay-200' style='border-left: 4px solid #6B5B95;'>\n        <div class='w-full aspect-square mb-4 relative'>\n          <svg viewBox='0 0 200 200' class='w-full h-full' style='stroke: #6B5B95; stroke-width: 2; fill: none;'>\n            <path d='M20 180 L20 20 Q100 10 180 20 L180 180' stroke-dasharray='1000' stroke-dashoffset='1000' class='animate-line-draw'/>\n            <line x1='60' y1='40' x2='60' y2='160' stroke-dasharray='1000' stroke-dashoffset='1000' class='animate-line-draw' style='animation-delay: 300ms;'/>\n            <line x1='100' y1='40' x2='100' y2='160' stroke-dasharray='1000' stroke-dashoffset='1000' class='animate-line-draw' style='animation-delay: 500ms;'/>\n            <line x1='140' y1='40' x2='140' y2='160' stroke-dasharray='1000' stroke-dashoffset='1000' class='animate-line-draw' style='animation-delay: 700ms;'/>\n            <path d='M40 160 L60 140 M140 140 L160 160' stroke-dasharray='1000' stroke-dashoffset='1000' class='animate-line-draw' style='animation-delay: 900ms;'/>\n          </svg>\n        </div>\n        <h3 class='font-display text-xl font-bold text-slate-900 mb-2 text-center'>Rock‑Cut Façades</h3>\n        <p class='font-body text-sm text-slate-600 leading-relaxed text-center'>Carved top‑down using chisels and abrasive sand.</p>\n      </div>\n\n      <!-- Column 3: Iconic Structures -->\n      <div class='flex flex-col items-center p-4 bg-white/80 backdrop-blur-sm rounded-2xl border border-slate-100 shadow-lg shadow-slate-200/50 animate-fade-in-up delay-300' style='border-left: 4px solid #88B04B;'>\n        <div class='w-full aspect-square mb-4 relative'>\n          <svg viewBox='0 0 200 200' class='w-full h-full' style='stroke: #88B04B; stroke-width: 2; fill: none;'>\n            <rect x='40' y='40' width='120' height='120' rx='4' stroke-dasharray='1000' stroke-dashoffset='1000' class='animate-line-draw'/>\n            <line x1='60' y1='40' x2='60' y2='160' stroke-dasharray='1000' stroke-dashoffset='1000' class='animate-line-draw' style='animation-delay: 300ms;'/>\n            <line x1='100' y1='40' x2='100' y2='160' stroke-dasharray='1000' stroke-dashoffset='1000' class='animate-line-draw' style='animation-delay: 500ms;'/>\n            <line x1='140' y1='40' x2='140' y2='160' stroke-dasharray='1000' stroke-dashoffset='1000' class='animate-line-draw' style='animation-delay: 700ms;'/>\n            <path d='M40 80 Q100 40 160 80' stroke-dasharray='1000' stroke-dashoffset='1000' class='animate-line-draw' style='animation-delay: 900ms;'/>\n          </svg>\n        </div>\n        <h3 class='font-display text-xl font-bold text-slate-900 mb-2 text-center'>Iconic Monuments</h3>\n        <p class='font-body text-sm text-slate-600 leading-relaxed text-center'>Al‑Khazneh (The Treasury) and Ad‑Deir (The Monastery).</p>\n      </div>\n    </div>\n\n    <!-- Footer -->\n    <div class='flex items-center justify-between mt-8 pt-4 border-t border-slate-100 animate-fade-in-up delay-400'>\n      <div class='font-body text-xs text-slate-400'>Nabatean Engineering Marvels</div>\n      <div class='flex items-center gap-2'>\n        <div class='w-2 h-2 rounded-full' style='background: #FF6F61;'></div>\n        <div class='w-2 h-2 rounded-full' style='background: #6B5B95;'></div>\n        <div class='w-2 h-2 rounded-full' style='background: #88B04B;'></div>\n      </div>\n    </div>\n  </div>\n\n  <!-- Decorative corner accents -->\n  <div class='absolute top-6 left-6 w-24 h-24 opacity-10' style='background: linear-gradient(135deg, #FF6F61, transparent); border-radius: 50%; filter: blur(40px);'></div>\n  <div class='absolute bottom-6 right-6 w-24 h-24 opacity-10' style='background: linear-gradient(135deg, #6B5B95, transparent); border-radius: 50%; filter: blur(40px);'></div>\n</div>",
+      "status": "approved",
+      "issues": [
+        "External Google Fonts import (@import url('https://fonts.googleapis.com/...')) will fail in sandboxed iframe without internet access",
+        "Data URI in Tailwind arbitrary value contains unescaped single quotes which may break CSS parsing: bg-[url(\"data:image/svg+xml,...viewBox='0 0 256 256'...\")]"
+      ]
+    },
+    {
+      "slideNumber": 4,
+      "slideTitle": "Cultural Legacy + Call‑to‑Action",
+      "componentName": "Slide4",
+      "code": "\n      <style>\n  @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Sora:wght@300;400;500;600;700&display=swap');\n  .font-display { font-family: 'Playfair Display', serif; }\n  .font-body { font-family: 'Sora', sans-serif; }\n  @keyframes fade-in-up { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }\n  .animate-fade-in-up { animation: fade-in-up 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards; opacity: 0; }\n  .delay-100 { animation-delay: 100ms; }\n  .delay-200 { animation-delay: 200ms; }\n  .delay-300 { animation-delay: 300ms; }\n  .delay-400 { animation-delay: 400ms; }\n  .delay-500 { animation-delay: 500ms; }\n  @keyframes float-slow { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-12px); } }\n  .animate-float-slow { animation: float-slow 6s ease-in-out infinite; }\n  @keyframes pulse-ring { 0% { box-shadow: 0 0 0 0 rgba(255, 111, 97, 0.5); } 70% { box-shadow: 0 0 0 12px rgba(255, 111, 97, 0); } 100% { box-shadow: 0 0 0 0 rgba(255, 111, 97, 0); } }\n  .animate-pulse-ring { animation: pulse-ring 2.5s ease-out infinite; }\n</style>\n<div class=\"w-full h-full relative overflow-hidden p-10\">\n  <!-- Parchment texture background -->\n  <div class=\"absolute inset-0 opacity-20\" style=\"background-color: #FDF8F3; background-image: url(&quot;data:image/svg+xml,%3Csvg viewBox=%220 0 256 256%22 xmlns=%22http://www.w3.org/2000/svg%22%3E%3Cfilter id=%22noise%22%3E%3CfeTurbulence type=%22fractalNoise%22 baseFrequency=%220.85%22 numOctaves=%224%22 stitchTiles=%22stitch%22/%3E%3C/filter%3E%3Crect width=%22100%25%22 height=%22100%25%22 filter=%22url(%23noise)%22/%3E%3C/svg%22);\"></div>\n  \n  <!-- Subtle gradient overlay -->\n  <div class=\"absolute inset-0\" style=\"background: radial-gradient(ellipse at center top, #F7CAC9 0%, transparent 60%), radial-gradient(ellipse at bottom right, #92A8D1 0%, transparent 50%);\"></div>\n\n  <!-- Main asymmetric layout -->\n  <div class=\"relative z-10 flex h-full\">\n    <!-- LEFT THIRD: Sunset silhouette -->\n    <div class=\"relative w-1/3 h-full flex items-center justify-center animate-fade-in-up delay-100 animate-float-slow\">\n      <!-- Sunset gradient backdrop -->\n      <div class=\"absolute inset-0\" style=\"background: linear-gradient(180deg, #FF6F61 0%, #F7CAC9 40%, #6B5B95 100%); opacity: 0.9;\"></div>\n      <!-- Petra silhouette SVG -->\n      <svg viewBox=\"0 0 300 400\" class=\"w-full h-4/5 max-h-[400px] text-white drop-shadow-[0_0_30px_rgba(0,0,0,0.4)]\" aria-hidden=\"true\">\n        <path d=\"M150 20 L150 20 C150 20 80 20 80 80 C80 140 150 200 150 200 C150 200 220 140 220 80 C220 20 150 20 150 20 Z\" fill=\"currentColor\" opacity=\"0.9\"></path>\n        <path d=\"M150 60 L150 60 C150 60 110 60 110 90 C110 120 150 150 150 150 C150 150 190 120 190 90 C190 60 150 60 150 60 Z\" fill=\"#1a1a2e\" opacity=\"0.8\"></path>\n        <rect x=\"135\" y=\"160\" width=\"30\" height=\"40\" fill=\"#1a1a2e\" opacity=\"0.8\"></rect>\n        <path d=\"M100 200 L100 350 L200 350 L200 200 Z\" fill=\"#1a1a2e\" opacity=\"0.8\"></path>\n        <rect x=\"115\" y=\"220\" width=\"20\" height=\"80\" fill=\"#FF6F61\" opacity=\"0.3\"></rect>\n        <rect x=\"165\" y=\"220\" width=\"20\" height=\"80\" fill=\"#FF6F61\" opacity=\"0.3\"></rect>\n      </svg>\n      <!-- Decorative sun -->\n      <div class=\"absolute top-6 right-6 w-24 h-24 rounded-full\" style=\"background: radial-gradient(circle at 30% 30%, #FFF5E0, #FF6F61); box-shadow: 0 0 60px 20px rgba(255,111,97,0.6);\" aria-hidden=\"true\"></div>\n    </div>\n\n    <!-- RIGHT TWO-THIRDS: Content -->\n    <div class=\"relative w-2/3 h-full flex flex-col justify-center p-8 pr-12\">\n      <!-- Header -->\n      <div class=\"flex items-center justify-between mb-10 animate-fade-in-up delay-200\">\n        <div class=\"flex items-center gap-3\">\n          <div class=\"w-10 h-10 rounded-xl flex items-center justify-center\" style=\"background: linear-gradient(135deg, #FF6F61, #6B5B95);\">\n            <svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"white\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"10\"></circle><path d=\"M12 6v6l4 2\"></path></svg>\n          </div>\n          <h2 class=\"font-display text-4xl font-bold text-slate-900 tracking-tight\">Cultural Legacy</h2>\n        </div>\n        <div class=\"font-body text-sm font-medium text-slate-500\">Slide 4 of 4</div>\n      </div>\n\n      <!-- Legacy facts -->\n      <div class=\"space-y-4 mb-10\">\n        <div class=\"flex items-start gap-4 animate-fade-in-up delay-300\">\n          <div class=\"flex-shrink-0 w-10 h-10 rounded-xl flex items-center justify-center text-white text-lg font-bold\" style=\"background: linear-gradient(135deg, #FF6F61, #F7CAC9);\">1</div>\n          <div>\n            <h3 class=\"font-display text-lg font-bold text-slate-900\">UNESCO World Heritage</h3>\n            <p class=\"font-body text-sm text-slate-600 mt-1\">Designated in 1985 for its outstanding universal value.</p>\n          </div>\n        </div>\n        <div class=\"flex items-start gap-4 animate-fade-in-up delay-400\">\n          <div class=\"flex-shrink-0 w-10 h-10 rounded-xl flex items-center justify-center text-white text-lg font-bold\" style=\"background: linear-gradient(135deg, #6B5B95, #92A8D1);\">2</div>\n          <div>\n            <h3 class=\"font-display text-lg font-bold text-slate-900\">National Symbol of Jordan</h3>\n            <p class=\"font-body text-sm text-slate-600 mt-1\">Featured on currency, tourism branding, and national identity.</p>\n          </div>\n        </div>\n        <div class=\"flex items-start gap-4 animate-fade-in-up delay-500\">\n          <div class=\"flex-shrink-0 w-10 h-10 rounded-xl flex items-center justify-center text-white text-lg font-bold\" style=\"background: linear-gradient(135deg, #88B04B, #A8D14B);\">3</div>\n          <div>\n            <h3 class=\"font-display text-lg font-bold text-slate-900\">Enduring Inspiration</h3>\n            <p class=\"font-body text-sm text-slate-600 mt-1\">Architects, artists, and filmmakers worldwide draw from Petra.<span style=\"color: rgb(30, 41, 59); font-family: &quot;Playfair Display&quot;, serif; font-size: 1.5rem; font-style: italic;\">&nbsp;worldwide.”</span></p></div></div></div><div class=\"relative pt-6 border-t border-slate-200 animate-fade-in-up delay-500\">\n        \n        <!-- Social CTA Button -->\n        <div class=\"mt-8 flex items-center gap-4\">\n          <button class=\"group relative px-8 py-4 rounded-xl font-body font-semibold text-white overflow-hidden\" style=\"background: linear-gradient(135deg, #FF6F61, #6B5B95); box-shadow: 0 10px 30px -10px rgba(255,111,97,0.5);\">\n            <span class=\"relative z-10 flex items-center gap-2\">\n              <svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"10\"></circle><path d=\"M2 12h20\"></path><path d=\"M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z\"></path></svg>\n              Share a fun fact with <span class=\"font-display\">#PetraWonder</span>\n            </span>\n            <span class=\"absolute inset-0 bg-white/20 translate-x-full group-hover:translate-x-0 transition-transform duration-300\"></span>\n          </button>\n          <div class=\"animate-pulse-ring\" style=\"width: 12px; height: 12px; border-radius: 50%; background: #FF6F61;\"></div>\n        </div>\n      </div>\n    </div>\n  </div>\n\n  <!-- Footer -->\n  <div class=\"absolute bottom-6 left-10 right-10 flex items-center justify-between animate-fade-in-up delay-500\">\n    <div class=\"font-body text-xs text-slate-400\">Petra: Wonder of the Nabateans</div>\n    <div class=\"flex items-center gap-2\">\n      <div class=\"w-2 h-2 rounded-full\" style=\"background: #FF6F61;\"></div>\n      <div class=\"w-2 h-2 rounded-full\" style=\"background: #6B5B95;\"></div>\n      <div class=\"w-2 h-2 rounded-full\" style=\"background: #88B04B;\"></div>\n      <div class=\"w-2 h-2 rounded-full\" style=\"background: #F7CAC9;\"></div>\n    </div>\n  </div>\n\n  <!-- Decorative corner accents -->\n  <div class=\"absolute top-6 left-6 w-24 h-24 opacity-10\" style=\"background: linear-gradient(135deg, #FF6F61, transparent); border-radius: 50%; filter: blur(40px);\"></div>\n  <div class=\"absolute bottom-6 right-6 w-24 h-24 opacity-10\" style=\"background: linear-gradient(135deg, #6B5B95, transparent); border-radius: 50%; filter: blur(40px);\"></div>\n</div>\n    \n    \n  ",
+      "status": "approved"
+    }
+  ],
+  "currentStep": "preview"
+}

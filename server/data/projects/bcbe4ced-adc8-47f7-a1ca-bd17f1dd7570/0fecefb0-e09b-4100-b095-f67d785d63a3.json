@@ -1,0 +1,361 @@
+{
+  "id": "0fecefb0-e09b-4100-b095-f67d785d63a3",
+  "name": "AI-Powered SaaS Innovation Pitch",
+  "createdAt": 1779046325555,
+  "updatedAt": 1779047782055,
+  "chatHistory": [
+    {
+      "role": "assistant",
+      "content": "Hello! I'm your SlideCraft AI consultant. I'll help you plan a professional presentation.\n\nTo get started, tell me:\n• **What's the topic** of your presentation?\n• **Who is your audience?**\n\nOr pick a template below to get started quickly!",
+      "id": "1e2caefa-46d1-44fd-9f83-75f4c1fb6b39",
+      "timestamp": 1779046326122
+    },
+    {
+      "role": "user",
+      "content": "I need a startup pitch deck for potential investors. We're building an AI-powered tool.",
+      "id": "5dee362f-5fc9-483b-8f39-469545c91096",
+      "timestamp": 1779046328805
+    },
+    {
+      "role": "assistant",
+      "content": "**Great! Thank you for sharing that.** \n\nNext, could you please tell me:\n- **What is your goal** for this presentation? (e.g., secure funding, inform, inspire)\n- **How many slides** are you aiming for in your pitch deck?",
+      "id": "e790a2dd-6d78-4159-a476-bd45dc5a9ff6",
+      "timestamp": 1779046331315
+    },
+    {
+      "role": "user",
+      "content": "suggest 3 startups ideas",
+      "id": "9aa4766b-8ac8-4bca-95b2-2f4a50f47eb9",
+      "timestamp": 1779046341539
+    },
+    {
+      "role": "assistant",
+      "content": "**Thank you for the clarification!** \n\nTo refine your pitch deck, could you specify:\n- **What is your goal** for this presentation? (e.g., secure funding, inform, inspire)\n- **How many slides** are you aiming for in your pitch deck?",
+      "id": "6a9a82ff-319b-4b34-b678-de0dbfb46a96",
+      "timestamp": 1779046344046
+    },
+    {
+      "role": "user",
+      "content": "inspire, the ideas should be online services or SAASs",
+      "id": "101afaa3-99ea-4a5a-b352-2b5cf8b78baa",
+      "timestamp": 1779046379543
+    },
+    {
+      "role": "assistant",
+      "content": "**Thank you for the details!** \n\nNow, let's focus on the **tone** and **visual style** of your presentation. Could you please share:\n- **What tone** do you want to convey? (e.g., professional, casual, innovative)\n- **What visual style** do you prefer? (e.g., minimalist, colorful, tech-focused)",
+      "id": "925d1990-270b-44cf-943c-4ab2c76d85ec",
+      "timestamp": 1779046382305
+    },
+    {
+      "role": "user",
+      "content": "innovative",
+      "id": "38c4ed09-080f-480e-910c-7f4f26da95b5",
+      "timestamp": 1779046391466
+    },
+    {
+      "role": "assistant",
+      "content": "ASSISTANT: **Got it! An innovative tone it is.** \n\nNow, let's discuss the **key points** you want to include in your pitch deck. Could you please outline:\n- **What are the main ideas or features** of your startup that you want to highlight?\n- **What problems does your AI tool solve** for potential users?",
+      "id": "624bb65d-549c-470c-bf65-2cffe7f96b37",
+      "timestamp": 1779046393639
+    },
+    {
+      "role": "user",
+      "content": "suggest style options",
+      "id": "9a649d45-a145-4fdb-a41a-893eeaa71d13",
+      "timestamp": 1779046419720
+    },
+    {
+      "role": "assistant",
+      "content": "**Absolutely! Let's explore some style options.**\n\nFor your innovative startup pitch deck, here are a few visual style options you might consider:\n\n1. **Minimalist:**\n   - Clean lines, ample white space\n   - Focus on key visuals and concise text\n\n2. **Colorful:**\n   - Vibrant colors to highlight ideas\n   - Engaging visuals and graphics\n\n3. **Tech-Focused:**\n   - Sleek, modern design with tech elements\n   - Incorporates data visualizations and infographics\n\n4. **Dynamic:**\n   - Use of motion graphics or animations\n   - Bold typography to emphasize key points\n\n**Which style resonates most with you?** \nAlso, please share the **key points** you want to highlight about your AI tool and the **problems** it solves for users.",
+      "id": "deaf0607-c692-4685-b2e8-9c5b0abe03b7",
+      "timestamp": 1779046423265
+    },
+    {
+      "role": "user",
+      "content": "Dynamic",
+      "id": "eccee21a-851f-45fa-8a82-ac316fa8df51",
+      "timestamp": 1779046432169
+    },
+    {
+      "role": "assistant",
+      "content": "**Great choice! A dynamic visual style will definitely captivate your audience.** \n\nNow, let's focus on the **key points** you want to include. Could you please outline:\n- **What are the main features or benefits** of your AI tool?\n- **What specific problems does it solve** for potential users? \n\nFeel free to provide as much detail as you'd like!",
+      "id": "a2225399-330c-4dd6-8f80-d10d50e0bc35",
+      "timestamp": 1779046434366
+    },
+    {
+      "role": "user",
+      "content": "●\nWhat specific problems does it solve? the three ideas, each one should be solving or giving a service to any category of people ( lawyers , doctors etc..)",
+      "id": "84334a8d-0f5a-4739-832f-e39478eec5ef",
+      "timestamp": 1779046498221
+    },
+    {
+      "role": "assistant",
+      "content": "**Thank you for the clarification!** \n\nTo summarize, you're looking for three startup ideas that each solve specific problems for different categories of professionals, such as lawyers and doctors. \n\nNow, let's move on to the **required sections** of your pitch deck. Could you specify:\n- **What sections do you want to include?** (e.g., Problem, Solution, Market Opportunity, Business Model, Team, Financials)\n- **What specific information should each section convey?** \n\nThis will help ensure your presentation is structured effectively!",
+      "id": "fb6e74de-42e4-4930-b50f-9f967c5be73c",
+      "timestamp": 1779046501274
+    },
+    {
+      "role": "user",
+      "content": "Problem, Solution",
+      "id": "03cff31d-64ce-4bb9-897f-9306f4503690",
+      "timestamp": 1779046518513
+    },
+    {
+      "role": "assistant",
+      "content": "**Thank you for the input!** \n\nWe will include the **Problem** and **Solution** sections in your pitch deck. \n\nNext, let's discuss the **Call to Action**. Could you specify:\n- **What do you want your audience to do** after your presentation? (e.g., schedule a meeting, invest, provide feedback)\n\nThis will help us craft a compelling conclusion for your pitch.",
+      "id": "1b568c28-44d2-4682-8667-b948b25b8e0d",
+      "timestamp": 1779046521080
+    },
+    {
+      "role": "user",
+      "content": "software engineering graduation project course students",
+      "id": "4d532ed2-7cae-48fc-90bb-a034a9e272c3",
+      "timestamp": 1779046555481
+    },
+    {
+      "role": "assistant",
+      "content": "**Thank you for providing that context!** \n\nTo tailor the pitch deck for software engineering graduation project course students, let's clarify a couple of points:\n\n- **What specific action do you want your audience to take** after your presentation? (e.g., collaborate, provide feedback, support your project)\n- **Are there any specific themes or topics** within software engineering that you want to highlight in your presentation?\n\nThis will help ensure your pitch resonates well with the students.",
+      "id": "a9e36186-5856-4d56-a5f1-5af594a9fba5",
+      "timestamp": 1779046558207
+    },
+    {
+      "role": "user",
+      "content": "i want the presention to be in light mode,",
+      "id": "a902388c-b440-4cec-a871-65988815c4b1",
+      "timestamp": 1779047083149
+    },
+    {
+      "role": "assistant",
+      "content": "**Understood!** We will go with a **Dynamic** style in **Light Mode**—this will keep the presentation feeling fresh, modern, and easy to read for your audience.\n\nSince your audience is **Software Engineering students**, let's finalize the last two pieces of the puzzle:\n\n1.  **Call to Action:** What is the \"ask\" for these students? (e.g., Do you want them to join your team, contribute to your open-source repo, or provide feedback on your MVP?)\n2.  **Startup Ideas:** To help you structure the \"Problem/Solution\" sections, would you like me to generate those **three AI-powered SaaS startup ideas** now, or do you have specific ideas in mind already?",
+      "id": "670ab0c1-31bd-44fd-bf16-a57a3f8b0624",
+      "timestamp": 1779047085783
+    }
+  ],
+  "clientBrief": {
+    "projectTitle": "AI-Powered SaaS Innovation Pitch",
+    "clientName": "Student Lead",
+    "companyName": "N/A",
+    "topic": "Three AI-powered SaaS startup ideas for professional sectors",
+    "audience": "Software Engineering graduation project students",
+    "goal": "Inspire students to pursue innovative AI-driven SaaS projects",
+    "slideCount": 9,
+    "tone": "innovative",
+    "visualStyle": "Dynamic, Light Mode",
+    "colors": [
+      "#FFFFFF",
+      "#F4F4F4",
+      "#007AFF",
+      "#FF3B30",
+      "#5856D6"
+    ],
+    "keyPoints": [
+      "AI-driven legal document automation for lawyers",
+      "AI-powered diagnostic assistance for medical practitioners",
+      "AI-based resource optimization for logistics managers",
+      "Problem-solution mapping for each SaaS concept",
+      "Technical feasibility and scalability considerations"
+    ],
+    "requiredSections": [
+      "Introduction",
+      "Problem Statement for Legal AI",
+      "Solution for Legal AI",
+      "Problem Statement for Medical AI",
+      "Solution for Medical AI",
+      "Problem Statement for Logistics AI",
+      "Solution for Logistics AI",
+      "Technical Implementation Overview",
+      "Call to Action"
+    ],
+    "callToAction": "Invite students to provide feedback on the MVP concepts and join the development team."
+  },
+  "presentationPlan": {
+    "title": "AI-Powered SaaS Innovation Pitch",
+    "theme": "Modern, clean, and tech-forward innovation",
+    "style": {
+      "colors": [
+        "#FFFFFF",
+        "#007AFF",
+        "#5856D6"
+      ],
+      "font": "Inter",
+      "animationStyle": "dynamic"
+    },
+    "slides": [
+      {
+        "slideNumber": 1,
+        "title": "The Future of SaaS: AI-Driven Innovation",
+        "purpose": "Hook the audience and set the stage for student projects",
+        "content": [
+          "Three high-impact concepts",
+          "Bridging engineering and industry needs",
+          "Your next graduation project"
+        ],
+        "layout": "Hero",
+        "visualIdea": "Abstract glowing neural network nodes connecting on a clean white background"
+      },
+      {
+        "slideNumber": 2,
+        "title": "Legal Tech: The Burden of Documentation",
+        "purpose": "Define the pain point in the legal sector",
+        "content": [
+          "High volume of manual contract drafting",
+          "Risk of human error in compliance",
+          "Time-intensive research processes"
+        ],
+        "layout": "Split Screen",
+        "visualIdea": "Iconography of a stack of papers transforming into a digital document"
+      },
+      {
+        "slideNumber": 3,
+        "title": "Legal AI: Automated Compliance & Drafting",
+        "purpose": "Present the SaaS solution for legal",
+        "content": [
+          "Natural Language Processing for contract generation",
+          "Automated regulatory compliance checks",
+          "Real-time clause suggestion engine"
+        ],
+        "layout": "Feature Grid",
+        "visualIdea": "Clean UI mockup of a document editor with AI highlighting suggestions"
+      },
+      {
+        "slideNumber": 4,
+        "title": "Medical Tech: The Diagnostic Bottleneck",
+        "purpose": "Define the pain point in the medical sector",
+        "content": [
+          "Overwhelmed practitioners",
+          "Delayed diagnostic insights",
+          "Fragmented patient data"
+        ],
+        "layout": "Split Screen",
+        "visualIdea": "Minimalist heartbeat line graphic fading into digital data points"
+      },
+      {
+        "slideNumber": 5,
+        "title": "Medical AI: Diagnostic Assistance Engine",
+        "purpose": "Present the SaaS solution for medical",
+        "content": [
+          "Pattern recognition in patient history",
+          "AI-assisted triage prioritization",
+          "Evidence-based diagnostic recommendations"
+        ],
+        "layout": "Feature Grid",
+        "visualIdea": "Dashboard showing a simplified patient health trend visualization"
+      },
+      {
+        "slideNumber": 6,
+        "title": "Logistics: The Complexity of Global Supply",
+        "purpose": "Define the pain point in the logistics sector",
+        "content": [
+          "Unpredictable supply chain disruptions",
+          "Inefficient resource allocation",
+          "Rising operational costs"
+        ],
+        "layout": "Split Screen",
+        "visualIdea": "Geometric map overlay with nodes representing supply chain points"
+      },
+      {
+        "slideNumber": 7,
+        "title": "Logistics AI: Predictive Resource Optimization",
+        "purpose": "Present the SaaS solution for logistics",
+        "content": [
+          "Real-time supply chain forecasting",
+          "Dynamic route and inventory adjustment",
+          "Cost-reduction through predictive modeling"
+        ],
+        "layout": "Feature Grid",
+        "visualIdea": "Flow chart showing AI optimizing a path from warehouse to consumer"
+      },
+      {
+        "slideNumber": 8,
+        "title": "Technical Feasibility & Scalability",
+        "purpose": "Explain how to build these as students",
+        "content": [
+          "Cloud-native architecture (AWS/GCP)",
+          "API-first design for integration",
+          "Model training vs. LLM fine-tuning",
+          "Security and data privacy by design"
+        ],
+        "layout": "Architecture Diagram",
+        "visualIdea": "A simplified tech stack diagram showing frontend, backend, and AI model layers"
+      },
+      {
+        "slideNumber": 9,
+        "title": "Build the Future with Us",
+        "purpose": "Call to action for collaboration",
+        "content": [
+          "Share your feedback on these MVP concepts",
+          "Join our development team",
+          "Turn your graduation project into a startup"
+        ],
+        "layout": "Centered Call to Action",
+        "visualIdea": "High-contrast 'Join the Team' button graphic with contact QR code"
+      }
+    ]
+  },
+  "slides": [
+    {
+      "slideNumber": 1,
+      "slideTitle": "The Future of SaaS: AI-Driven Innovation",
+      "componentName": "Slide1",
+      "code": "<div class='w-full h-full bg-slate-50 relative overflow-hidden p-12 flex flex-col justify-center'>\n  <style>\n    .node { animation: pulse 3s infinite ease-in-out; }\n    @keyframes pulse { 0%, 100% { opacity: 0.3; } 50% { opacity: 1; } }\n  </style>\n  <div class='absolute top-0 right-0 w-[600px] h-[600px] bg-blue-100 rounded-full blur-[120px] opacity-50'></div>\n  <div class='absolute bottom-0 left-0 w-[400px] h-[400px] bg-indigo-100 rounded-full blur-[100px] opacity-40'></div>\n  \n  <div class='relative z-10 space-y-8 max-w-3xl'>\n    <div class='inline-flex items-center space-x-2 px-4 py-1 rounded-full bg-blue-50 border border-blue-200'>\n      <span class='w-2 h-2 rounded-full bg-blue-600 animate-pulse'></span>\n      <span class='text-sm font-semibold text-blue-700 tracking-wider uppercase'>Innovation Series 2024</span>\n    </div>\n    \n    <h1 class='text-5xl font-extrabold text-slate-900 tracking-tight leading-tight'>\n      The Future of SaaS:<br/>\n      <span class='text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-600'>AI-Driven Innovation</span>\n    </h1>\n    \n    <div class='grid grid-cols-1 gap-6 mt-12'>\n      <div class='flex items-start space-x-4 p-6 bg-white/60 backdrop-blur-xl border border-white/50 rounded-2xl shadow-xl shadow-blue-900/5'>\n        <div class='text-blue-600 mt-1'><svg width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><path d='M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5'/></svg></div>\n        <div>\n          <h3 class='text-xl font-bold text-slate-900'>Three High-Impact Concepts</h3>\n          <p class='text-slate-600 mt-1'>Architecting the next generation of intelligent software solutions.</p>\n        </div>\n      </div>\n\n      <div class='flex items-start space-x-4 p-6 bg-white/60 backdrop-blur-xl border border-white/50 rounded-2xl shadow-xl shadow-blue-900/5'>\n        <div class='text-indigo-600 mt-1'><svg width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><path d='M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2'/><circle cx='9' cy='7' r='4'/><path d='M23 21v-2a4 4 0 0 0-3-3.87'/><path d='M16 3.13a4 4 0 0 1 0 7.75'/></svg></div>\n        <div>\n          <h3 class='text-xl font-bold text-slate-900'>Bridging Engineering & Industry</h3>\n          <p class='text-slate-600 mt-1'>Transforming technical research into scalable market-ready products.</p>\n        </div>\n      </div>\n    </div>\n  </div>\n\n  <div class='absolute bottom-12 left-12 text-slate-400 font-medium'>\n    Graduation Capstone Project • AI Systems Track\n  </div>\n</div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 2,
+      "slideTitle": "Legal Tech: The Burden of Documentation",
+      "componentName": "Slide2",
+      "code": "<div class='w-full h-full bg-slate-50 relative overflow-hidden p-12 flex flex-col justify-center'>\n  <div class='absolute top-0 right-0 w-[500px] h-[500px] bg-blue-100 rounded-full blur-[100px] opacity-30'></div>\n  <div class='absolute bottom-0 left-0 w-[400px] h-[400px] bg-indigo-100 rounded-full blur-[100px] opacity-30'></div>\n\n  <div class='relative z-10 grid grid-cols-2 gap-12 items-center'>\n    <div>\n      <div class='inline-flex items-center space-x-2 px-4 py-1 rounded-full bg-blue-50 border border-blue-200 mb-6'>\n        <span class='text-sm font-semibold text-blue-700 tracking-wider uppercase'>Current Landscape</span>\n      </div>\n      <h1 class='text-5xl font-extrabold text-slate-900 tracking-tight leading-tight mb-8'>\n        The Burden of<br/>\n        <span class='text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-600'>Documentation</span>\n      </h1>\n      <div class='space-y-6'>\n        <div class='flex items-center space-x-4'>\n          <div class='w-12 h-12 bg-blue-100 text-blue-600 rounded-xl flex items-center justify-center font-bold'>01</div>\n          <p class='text-lg text-slate-700 font-medium'>High volume of manual contract drafting</p>\n        </div>\n        <div class='flex items-center space-x-4'>\n          <div class='w-12 h-12 bg-indigo-100 text-indigo-600 rounded-xl flex items-center justify-center font-bold'>02</div>\n          <p class='text-lg text-slate-700 font-medium'>Critical risk of human error in compliance</p>\n        </div>\n        <div class='flex items-center space-x-4'>\n          <div class='w-12 h-12 bg-purple-100 text-purple-600 rounded-xl flex items-center justify-center font-bold'>03</div>\n          <p class='text-lg text-slate-700 font-medium'>Inefficient, time-intensive research processes</p>\n        </div>\n      </div>\n    </div>\n\n    <div class='flex flex-col items-center justify-center p-8 bg-white/60 backdrop-blur-xl border border-white/50 rounded-3xl shadow-2xl shadow-slate-200/50'>\n      <svg width='200' height='200' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1' class='text-slate-300 animate-pulse'>\n        <path d='M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z'/>\n        <path d='M14 2v6h6M16 13H8M16 17H8M10 9H8'/>\n      </svg>\n      <div class='mt-6 text-center'>\n        <h3 class='text-xl font-bold text-slate-800'>Manual Bottleneck</h3>\n        <p class='text-slate-500 text-sm mt-2'>Traditional workflows are failing to scale with modern demand.</p>\n      </div>\n    </div>\n  </div>\n\n  <div class='absolute bottom-12 left-12 text-slate-400 font-medium'>\n    Industry Pain Points • Legal Sector Analysis\n  </div>\n</div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 3,
+      "slideTitle": "Legal AI: Automated Compliance & Drafting",
+      "componentName": "Slide3",
+      "code": "<div class='w-full h-full bg-slate-50 relative overflow-hidden p-12 flex flex-col justify-center'>\n  <div class='absolute top-0 right-0 w-[500px] h-[500px] bg-blue-100/50 rounded-full blur-[100px]'></div>\n  <div class='absolute bottom-0 left-0 w-[400px] h-[400px] bg-indigo-100/50 rounded-full blur-[100px]'></div>\n\n  <div class='relative z-10 grid grid-cols-12 gap-12 items-center'>\n    <div class='col-span-5'>\n      <div class='inline-flex items-center space-x-2 px-4 py-1 rounded-full bg-indigo-50 border border-indigo-200 mb-6'>\n        <span class='text-sm font-semibold text-indigo-700 tracking-wider uppercase'>AI-Powered Solution</span>\n      </div>\n      <h1 class='text-5xl font-extrabold text-slate-900 tracking-tight leading-tight mb-8'>\n        Intelligent Legal <br/>\n        <span class='text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-600'>Automation</span>\n      </h1>\n      <div class='space-y-6'>\n        <div class='p-5 bg-white rounded-2xl border border-slate-100 shadow-sm shadow-blue-900/5'>\n          <h4 class='font-bold text-slate-900 mb-1'>NLP Contract Generation</h4>\n          <p class='text-slate-600 text-sm'>Transform intent into precise legal language instantly.</p>\n        </div>\n        <div class='p-5 bg-white rounded-2xl border border-slate-100 shadow-sm shadow-blue-900/5'>\n          <h4 class='font-bold text-slate-900 mb-1'>Automated Compliance Checks</h4>\n          <p class='text-slate-600 text-sm'>Continuous monitoring against global regulatory updates.</p>\n        </div>\n        <div class='p-5 bg-white rounded-2xl border border-slate-100 shadow-sm shadow-blue-900/5'>\n          <h4 class='font-bold text-slate-900 mb-1'>Real-time Clause Engine</h4>\n          <p class='text-slate-600 text-sm'>Context-aware suggestions to mitigate risk proactively.</p>\n        </div>\n      </div>\n    </div>\n\n    <div class='col-span-7 p-6 bg-slate-900 rounded-3xl shadow-2xl shadow-slate-400/30 overflow-hidden'>\n      <div class='flex gap-2 mb-4 opacity-50'>\n        <div class='w-3 h-3 rounded-full bg-red-400'></div>\n        <div class='w-3 h-3 rounded-full bg-yellow-400'></div>\n        <div class='w-3 h-3 rounded-full bg-green-400'></div>\n      </div>\n      <div class='space-y-4 font-mono text-xs text-slate-300'>\n        <div class='bg-slate-800 p-4 rounded-lg border border-slate-700'><span class='text-blue-400'>[AI]:</span> Suggesting 'Indemnification' clause based on jurisdiction...</div>\n        <div class='bg-indigo-900/40 p-4 rounded-lg border border-indigo-500/30 text-white'>THIS AGREEMENT is entered into effectively as of... <span class='animate-pulse text-indigo-400'>|</span></div>\n        <div class='bg-slate-800 p-4 rounded-lg border border-slate-700 flex justify-between'>\n          <span>Compliance Status: <span class='text-green-400'>Verified</span></span>\n          <span>Risk Score: <span class='text-emerald-400'>Low</span></span>\n        </div>\n      </div>\n    </div>\n  </div>\n\n  <div class='absolute bottom-12 left-12 text-slate-400 font-medium'>\n    Platform Capabilities • Legal SaaS Architecture\n  </div>\n</div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 4,
+      "slideTitle": "Medical Tech: The Diagnostic Bottleneck",
+      "componentName": "Slide4",
+      "code": "<div class='w-full h-full bg-slate-50 relative overflow-hidden p-12 flex flex-col justify-center'>\n  <div class='absolute top-0 right-0 w-[600px] h-[600px] bg-blue-100/40 rounded-full blur-[120px]'></div>\n  <div class='absolute bottom-0 left-0 w-[500px] h-[500px] bg-rose-100/40 rounded-full blur-[100px]'></div>\n\n  <div class='relative z-10 grid grid-cols-12 gap-16 items-center'>\n    <div class='col-span-6'>\n      <div class='inline-flex items-center space-x-2 px-4 py-1 rounded-full bg-rose-50 border border-rose-200 mb-6'>\n        <span class='text-sm font-semibold text-rose-700 tracking-wider uppercase'>Critical Pain Points</span>\n      </div>\n      <h1 class='text-5xl font-extrabold text-slate-900 tracking-tight leading-tight mb-10'>\n        The Diagnostic <br/>\n        <span class='text-transparent bg-clip-text bg-gradient-to-r from-rose-600 to-blue-600'>Bottleneck</span>\n      </h1>\n      <div class='space-y-6'>\n        <div class='p-6 bg-white rounded-2xl border border-slate-100 shadow-xl shadow-blue-900/5 hover:border-blue-200 transition-colors'>\n          <h4 class='font-bold text-slate-900 mb-1'>Overwhelmed Practitioners</h4>\n          <p class='text-slate-600 text-sm'>High volume patient intake leading to burnout and cognitive fatigue.</p>\n        </div>\n        <div class='p-6 bg-white rounded-2xl border border-slate-100 shadow-xl shadow-blue-900/5 hover:border-blue-200 transition-colors'>\n          <h4 class='font-bold text-slate-900 mb-1'>Delayed Diagnostic Insights</h4>\n          <p class='text-slate-600 text-sm'>Crucial time lost between initial testing and actionable clinical feedback.</p>\n        </div>\n        <div class='p-6 bg-white rounded-2xl border border-slate-100 shadow-xl shadow-blue-900/5 hover:border-blue-200 transition-colors'>\n          <h4 class='font-bold text-slate-900 mb-1'>Fragmented Patient Data</h4>\n          <p class='text-slate-600 text-sm'>Siloed information preventing a holistic view of patient health history.</p>\n        </div>\n      </div>\n    </div>\n\n    <div class='col-span-6 flex justify-center items-center'>\n      <div class='relative w-full h-[400px] flex items-center justify-center'>\n        <svg viewBox='0 0 400 200' class='w-full h-full stroke-blue-600 stroke-2 fill-none animate-pulse'>\n          <path d='M0 100 L50 100 L70 60 L90 140 L110 80 L130 120 L150 100 L400 100' class='stroke-blue-500/30' />\n          <path d='M0 100 L50 100 L75 80 L100 120 L125 90 L400 90' class='stroke-rose-500' stroke-dasharray='10 5' />\n        </svg>\n        <div class='absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2'>\n          <div class='w-32 h-32 bg-white rounded-full shadow-2xl flex items-center justify-center border-4 border-rose-100'>\n            <div class='text-4xl'>🩺</div>\n          </div>\n        </div>\n      </div>\n    </div>\n  </div>\n\n  <div class='absolute bottom-12 left-12 text-slate-400 font-medium'>\n    Medical Sector Analysis • Diagnostic Efficiency Obstacles\n  </div>\n</div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 5,
+      "slideTitle": "Medical AI: Diagnostic Assistance Engine",
+      "componentName": "Slide5",
+      "code": "<div class='w-full h-full bg-slate-50 relative overflow-hidden p-12 flex flex-col justify-between'>\n  <div class='absolute top-0 right-0 w-[600px] h-[600px] bg-blue-100/30 rounded-full blur-[120px]'></div>\n  <div class='absolute bottom-0 left-0 w-[500px] h-[500px] bg-indigo-100/30 rounded-full blur-[100px]'></div>\n\n  <header class='relative z-10 flex justify-between items-center'>\n    <div class='inline-flex items-center space-x-2 px-4 py-1 rounded-full bg-blue-50 border border-blue-200'>\n      <span class='text-sm font-semibold text-blue-700 tracking-wider uppercase'>SaaS Innovation</span>\n    </div>\n    <div class='text-slate-400 font-medium'>Slide 05 / 09</div>\n  </header>\n\n  <main class='relative z-10 grid grid-cols-12 gap-12 items-center flex-grow py-8'>\n    <div class='col-span-7'>\n      <h1 class='text-5xl font-extrabold text-slate-900 tracking-tight leading-tight mb-8'>\n        Diagnostic Assistance <br/>\n        <span class='text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-600'>Engine</span>\n      </h1>\n      <div class='space-y-4'>\n        <div class='p-6 bg-white rounded-2xl border border-slate-100 shadow-lg shadow-blue-900/5'>\n          <h4 class='font-bold text-slate-900 mb-1'>Pattern Recognition</h4>\n          <p class='text-slate-600 text-sm'>Deep analysis of electronic health records to identify historical trends and anomalies.</p>\n        </div>\n        <div class='p-6 bg-white rounded-2xl border border-slate-100 shadow-lg shadow-blue-900/5'>\n          <h4 class='font-bold text-slate-900 mb-1'>AI-Assisted Triage</h4>\n          <p class='text-slate-600 text-sm'>Prioritizing patient cases based on clinical urgency and predicted severity.</p>\n        </div>\n        <div class='p-6 bg-white rounded-2xl border border-slate-100 shadow-lg shadow-blue-900/5'>\n          <h4 class='font-bold text-slate-900 mb-1'>Evidence-Based Recommendations</h4>\n          <p class='text-slate-600 text-sm'>Real-time diagnostic support synced with the latest clinical research databases.</p>\n        </div>\n      </div>\n    </div>\n\n    <div class='col-span-5 flex justify-center'>\n      <div class='w-80 h-80 bg-white rounded-3xl shadow-2xl shadow-blue-200/50 border border-slate-100 p-6 flex flex-col gap-4 animate-fade-in'>\n        <div class='flex justify-between items-center'>\n          <span class='text-xs font-bold text-slate-400'>HEALTH TREND</span>\n          <div class='w-2 h-2 rounded-full bg-green-500 animate-pulse'></div>\n        </div>\n        <div class='flex-grow flex items-center justify-center'>\n          <svg viewBox='0 0 100 60' class='w-full h-full stroke-blue-500 fill-none'>\n            <path d='M0 40 Q25 10, 50 40 T100 20' stroke-width='4' stroke-linecap='round' />\n            <circle cx='50' cy='40' r='3' fill='white' stroke-width='2' />\n          </svg>\n        </div>\n        <div class='border-t pt-4'>\n          <div class='text-2xl font-bold text-slate-900'>98.4%</div>\n          <div class='text-xs text-slate-500'>Confidence in predictive analysis</div>\n        </div>\n      </div>\n    </div>\n  </main>\n\n  <footer class='relative z-10 text-slate-400 font-medium'>\n    Medical AI Solutions • Enhancing Clinical Decision Support\n  </footer>\n</div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 6,
+      "slideTitle": "Logistics: The Complexity of Global Supply",
+      "componentName": "Slide6",
+      "code": "<div class='w-full h-full bg-slate-50 relative overflow-hidden p-12 flex flex-col justify-between'><div class='absolute top-0 right-0 w-[600px] h-[600px] bg-blue-100/30 rounded-full blur-[120px]'></div><div class='absolute bottom-0 left-0 w-[500px] h-[500px] bg-indigo-100/30 rounded-full blur-[100px]'></div><header class='relative z-10 flex justify-between items-center'><div class='inline-flex items-center space-x-2 px-4 py-1 rounded-full bg-blue-50 border border-blue-200'><span class='text-sm font-semibold text-blue-700 tracking-wider uppercase'>Global Logistics</span></div><div class='text-slate-400 font-medium'>Slide 06 / 09</div></header><main class='relative z-10 grid grid-cols-12 gap-12 items-center flex-grow py-8'><div class='col-span-7'><h1 class='text-5xl font-extrabold text-slate-900 tracking-tight leading-tight mb-8'>The Complexity of <br/><span class='text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-600'>Global Supply</span></h1><div class='space-y-4'><div class='p-6 bg-white rounded-2xl border border-slate-100 shadow-lg shadow-blue-900/5'><h4 class='font-bold text-slate-900 mb-1'>Supply Chain Disruptions</h4><p class='text-slate-600 text-sm'>Unpredictable global events causing massive bottlenecks and inventory delays.</p></div><div class='p-6 bg-white rounded-2xl border border-slate-100 shadow-lg shadow-blue-900/5'><h4 class='font-bold text-slate-900 mb-1'>Resource Allocation</h4><p class='text-slate-600 text-sm'>Inefficient routing and asset utilization leading to massive waste.</p></div><div class='p-6 bg-white rounded-2xl border border-slate-100 shadow-lg shadow-blue-900/5'><h4 class='font-bold text-slate-900 mb-1'>Operational Costs</h4><p class='text-slate-600 text-sm'>Escalating fuel, labor, and maintenance expenses eroding profit margins.</p></div></div></div><div class='col-span-5 flex justify-center'><div class='w-80 h-80 bg-white rounded-3xl shadow-2xl shadow-blue-200/50 border border-slate-100 p-8 flex flex-col justify-between animate-fade-in'><div class='flex items-center gap-4'><div class='w-12 h-12 rounded-xl bg-blue-100 flex items-center justify-center'><div class='w-6 h-6 border-2 border-blue-600 rounded-full'></div></div><div class='text-sm font-bold text-slate-900'>Network Density</div></div><svg viewBox='0 0 100 100' class='w-full h-full opacity-40'><circle cx='50' cy='50' r='40' fill='none' stroke='#007AFF' stroke-width='1'/><circle cx='20' cy='30' r='4' fill='#5856D6'/><circle cx='80' cy='60' r='4' fill='#5856D6'/><circle cx='50' cy='80' r='4' fill='#5856D6'/><path d='M20 30 L80 60 L50 80 Z' fill='none' stroke='#007AFF' stroke-width='2' stroke-dasharray='4'/></svg><div class='text-xs text-slate-400'>Logistics node mapping active</div></div></div></main><footer class='relative z-10 text-slate-400 font-medium'>Logistics AI Solutions • Optimizing Global Flow</footer></div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 7,
+      "slideTitle": "Logistics AI: Predictive Resource Optimization",
+      "componentName": "Slide7",
+      "code": "<div class='w-full h-full bg-slate-50 relative overflow-hidden p-12 flex flex-col justify-between'><div class='absolute top-0 right-0 w-[600px] h-[600px] bg-blue-100/30 rounded-full blur-[120px]'></div><div class='absolute bottom-0 left-0 w-[500px] h-[500px] bg-indigo-100/30 rounded-full blur-[100px]'></div><header class='relative z-10 flex justify-between items-center'><div class='inline-flex items-center space-x-2 px-4 py-1 rounded-full bg-blue-50 border border-blue-200'><span class='text-sm font-semibold text-blue-700 tracking-wider uppercase'>Logistics AI</span></div><div class='text-slate-400 font-medium'>Slide 07 / 09</div></header><main class='relative z-10 grid grid-cols-12 gap-12 items-center flex-grow py-8'><div class='col-span-12 lg:col-span-7'><h1 class='text-5xl font-extrabold text-slate-900 tracking-tight leading-tight mb-8'>Predictive Resource <br/><span class='text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-600'>Optimization</span></h1><div class='grid grid-cols-1 gap-6'><div class='p-6 bg-white rounded-2xl border border-slate-100 shadow-lg shadow-blue-900/5 hover:border-blue-200 transition-colors'><h4 class='font-bold text-slate-900 mb-1'>Real-time Forecasting</h4><p class='text-slate-600 text-sm'>Leverage historical data and live signals to predict demand surges before they impact the supply chain.</p></div><div class='p-6 bg-white rounded-2xl border border-slate-100 shadow-lg shadow-blue-900/5 hover:border-blue-200 transition-colors'><h4 class='font-bold text-slate-900 mb-1'>Dynamic Adjustments</h4><p class='text-slate-600 text-sm'>Automated re-routing and inventory balancing to minimize transit time and stock-outs.</p></div><div class='p-6 bg-white rounded-2xl border border-slate-100 shadow-lg shadow-blue-900/5 hover:border-blue-200 transition-colors'><h4 class='font-bold text-slate-900 mb-1'>Predictive Modeling</h4><p class='text-slate-600 text-sm'>Reduce operational costs by 22% through precision-driven resource allocation and waste reduction.</p></div></div></div><div class='col-span-12 lg:col-span-5 flex justify-center'><div class='w-full max-w-sm aspect-square bg-white rounded-3xl shadow-2xl shadow-blue-200/50 border border-slate-100 p-8 flex flex-col justify-center items-center animate-fade-in'><svg viewBox='0 0 200 200' class='w-full h-full'><defs><linearGradient id='grad' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='#007AFF'/><stop offset='100%' stop-color='#5856D6'/></linearGradient></defs><path d='M40 160 Q 100 20 160 160' fill='none' stroke='url(#grad)' stroke-width='4' stroke-dasharray='8 8'/><circle cx='40' cy='160' r='8' fill='#007AFF'/><circle cx='100' cy='90' r='6' fill='#5856D6'/><circle cx='160' cy='160' r='8' fill='#5856D6'/><text x='100' y='180' text-anchor='middle' class='text-[10px] fill-slate-400'>AI Path Optimization Engine</text></svg></div></div></main><footer class='relative z-10 text-slate-400 font-medium'>Logistics AI Solutions • Precision at Scale</footer></div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 8,
+      "slideTitle": "Technical Feasibility & Scalability",
+      "componentName": "Slide8",
+      "code": "<div class='w-full h-full bg-slate-50 relative overflow-hidden p-12 flex flex-col justify-between'><div class='absolute top-0 right-0 w-[600px] h-[600px] bg-blue-100/30 rounded-full blur-[120px]'></div><div class='absolute bottom-0 left-0 w-[500px] h-[500px] bg-indigo-100/30 rounded-full blur-[100px]'></div><header class='relative z-10 flex justify-between items-center'><div class='inline-flex items-center space-x-2 px-4 py-1 rounded-full bg-blue-50 border border-blue-200'><span class='text-sm font-semibold text-blue-700 tracking-wider uppercase'>Engineering Architecture</span></div><div class='text-slate-400 font-medium'>Slide 08 / 09</div></header><main class='relative z-10 grid grid-cols-12 gap-12 items-center flex-grow py-8'><div class='col-span-12 lg:col-span-6'><h1 class='text-5xl font-extrabold text-slate-900 tracking-tight leading-tight mb-8'>Built for <br/><span class='text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-600'>Scale & Security</span></h1><div class='space-y-4'><div class='flex items-start space-x-4 p-4 bg-white rounded-xl border border-slate-100 shadow-sm'><div class='text-blue-600 font-bold text-xl'>01</div><div><h4 class='font-bold text-slate-900'>Cloud-Native Infrastructure</h4><p class='text-slate-600 text-sm'>Leveraging AWS/GCP serverless functions for elastic auto-scaling.</p></div></div><div class='flex items-start space-x-4 p-4 bg-white rounded-xl border border-slate-100 shadow-sm'><div class='text-blue-600 font-bold text-xl'>02</div><div><h4 class='font-bold text-slate-900'>API-First Integration</h4><p class='text-slate-600 text-sm'>Modular REST/GraphQL architecture for seamless third-party connectivity.</p></div></div><div class='flex items-start space-x-4 p-4 bg-white rounded-xl border border-slate-100 shadow-sm'><div class='text-blue-600 font-bold text-xl'>03</div><div><h4 class='font-bold text-slate-900'>LLM & Fine-Tuning</h4><p class='text-slate-600 text-sm'>Hybrid model approach: Base LLMs for reasoning + RAG for context.</p></div></div></div></div><div class='col-span-12 lg:col-span-6 flex justify-center'><div class='w-full max-w-md bg-white rounded-3xl shadow-2xl shadow-blue-200/50 border border-slate-100 p-8'><div class='space-y-6'><div class='h-12 bg-slate-100 rounded-lg flex items-center px-4 text-xs font-mono text-slate-400 border border-slate-200'>Frontend Client (Web/Mobile)</div><div class='flex justify-between'><div class='h-24 w-1/3 bg-blue-50 rounded-lg border border-blue-100 flex items-center justify-center text-blue-600 font-bold text-sm'>API Gateway</div><div class='h-24 w-1/3 bg-indigo-50 rounded-lg border border-indigo-100 flex items-center justify-center text-indigo-600 font-bold text-sm'>Auth/Sec</div></div><div class='h-24 bg-slate-900 rounded-lg flex items-center justify-center text-white font-bold text-lg'>AI Inference Engine</div><div class='flex gap-4'><div class='h-16 w-1/2 bg-blue-100 rounded-lg border border-blue-200'></div><div class='h-16 w-1/2 bg-indigo-100 rounded-lg border border-indigo-200'></div></div></div></div></div></main><footer class='relative z-10 text-slate-400 font-medium'>Technical Roadmap • Secure by Design</footer></div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 9,
+      "slideTitle": "Build the Future with Us",
+      "componentName": "Slide9",
+      "code": "<div class='w-full h-full bg-slate-50 relative overflow-hidden p-12 flex flex-col justify-between'><div class='absolute top-0 left-0 w-[800px] h-[800px] bg-blue-50 rounded-full blur-[120px] -translate-x-1/2 -translate-y-1/2'></div><div class='absolute bottom-0 right-0 w-[600px] h-[600px] bg-indigo-50 rounded-full blur-[100px] translate-x-1/3 translate-y-1/3'></div><header class='relative z-10 flex justify-between items-center'><div class='inline-flex items-center space-x-2 px-4 py-1 rounded-full bg-indigo-50 border border-indigo-200'><span class='text-sm font-semibold text-indigo-700 tracking-wider uppercase'>Call to Action</span></div><div class='text-slate-400 font-medium'>Slide 09 / 09</div></header><main class='relative z-10 flex flex-col items-center justify-center text-center py-8'><h1 class='text-5xl font-extrabold text-slate-900 tracking-tight mb-8'>Ready to <span class='text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-600'>Build the Future?</span></h1><div class='grid grid-cols-1 md:grid-cols-3 gap-6 w-full max-w-4xl mb-12'><div class='p-6 bg-white rounded-2xl border border-slate-100 shadow-xl shadow-blue-900/5 hover:border-blue-200 transition-all'><div class='text-blue-600 text-3xl mb-4'>💬</div><p class='font-semibold text-slate-900'>Share your feedback on these MVP concepts</p></div><div class='p-6 bg-white rounded-2xl border border-slate-100 shadow-xl shadow-blue-900/5'><div class='text-blue-600 text-3xl mb-4'>🚀</div><p class='font-semibold text-slate-900'>Join our development team</p></div><div class='p-6 bg-white rounded-2xl border border-slate-100 shadow-xl shadow-blue-900/5'><div class='text-blue-600 text-3xl mb-4'>💡</div><p class='font-semibold text-slate-900'>Turn your graduation project into a startup</p></div></div><div class='flex items-center gap-8 bg-white p-6 rounded-3xl border border-slate-100 shadow-2xl shadow-indigo-200/50'><div class='text-left'><h3 class='text-xl font-bold text-slate-900'>Let's Connect</h3><p class='text-slate-500'>Scan to schedule a demo or partnership chat</p></div><div class='w-24 h-24 bg-slate-900 rounded-xl flex items-center justify-center text-white text-xs font-mono'>QR CODE</div><button class='px-8 py-4 bg-blue-600 text-white font-bold rounded-xl shadow-lg shadow-blue-600/30 hover:bg-blue-700 transition-colors'>Get In Touch</button></div></main><footer class='relative z-10 text-slate-400 font-medium text-center'>© 2024 AI Innovation Lab • Let's build something extraordinary.</footer></div>",
+      "status": "approved"
+    }
+  ],
+  "currentStep": "preview"
+}

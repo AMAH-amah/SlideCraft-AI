@@ -1,0 +1,216 @@
+{
+  "id": "f4f1df66-2db6-4118-ac1b-d47e0389dab5",
+  "name": "The Sea Presentation",
+  "createdAt": 1785939041082,
+  "updatedAt": 1786822172767,
+  "chatHistory": [
+    {
+      "role": "assistant",
+      "content": "Hello! I'm your SlideCraft AI consultant. I'll help you plan a professional presentation.\n\nTo get started, tell me:\n• **What's the topic** of your presentation?\n• **Who is your audience?**\n\nOr pick a template below to get started quickly!",
+      "id": "8e20c776-2d43-4e18-a85f-8abfd92ec003",
+      "timestamp": 1785939041502
+    },
+    {
+      "role": "user",
+      "content": "write about the sea",
+      "id": "aaa5e843-9230-4d56-bb15-1f14878b4dda",
+      "timestamp": 1785939054472
+    },
+    {
+      "role": "assistant",
+      "content": "Sure thing! Let’s narrow it down a bit.\n\n**1️⃣ Who will be listening?** (e.g., elementary students, marine‑biology researchers, corporate executives, tourists, etc.)  \n\n**2️⃣ What’s the main purpose of the talk?** (inform, persuade, inspire action, teach a skill, etc.)  \n\nFeel free to add any other details you already have in mind!",
+      "id": "bcc6a419-f49a-4eed-b34a-a0702209aa98",
+      "timestamp": 1785939057044
+    },
+    {
+      "role": "user",
+      "content": "for tourists and inspire action",
+      "id": "ffd161d5-965e-43f8-82b3-0a8121a4eae0",
+      "timestamp": 1785939086260
+    },
+    {
+      "role": "assistant",
+      "content": "Great! Knowing you’ll be speaking to **tourists** and aiming to **inspire action** gives us a solid foundation.\n\n**Let’s nail down a couple more details:**\n\n1. **How many slides** do you envision for this presentation? (e.g., 10‑15, 20‑25, or a specific number)  \n2. **What tone** should the talk have? (e.g., friendly & conversational, enthusiastic & motivational, informative yet relaxed, etc.)\n\nFeel free to add any preferences you already have in mind!",
+      "id": "68ce4bf9-0b0a-498a-adf6-b2b677192eba",
+      "timestamp": 1785939092765
+    },
+    {
+      "role": "user",
+      "content": "5 and enthusiastic & motivational",
+      "id": "1b990e32-1885-4dbe-ac05-b1b61f8ff543",
+      "timestamp": 1785939132698
+    },
+    {
+      "role": "assistant",
+      "content": "Excellent! You’ve got a clear picture so far:\n\n- **Topic:** The sea  \n- **Audience:** Tourists  \n- **Goal:** Inspire action  \n- **Slide count:** ~5  \n- **Tone:** Enthusiastic & motivational  \n\nLet’s flesh out the visual and content details.\n\n**1️⃣ Visual style**  \nWhat look and feel do you prefer?  \n- Bright, beach‑y photos with bold colors?  \n- Minimalist icons & clean typography?  \n- A mix of maps, wildlife illustrations, and travel‑style imagery?  \n\n**2️⃣ Key points / messages**  \nWhich core ideas do you want tourists to walk away with? (e.g., “protect marine life,” “support local eco‑tours,” “reduce plastic use,” etc.)  \n\nFeel free to share any specific images, colors, or themes you have in mind, and list the main messages you’d like to cover. Once we have those, we’ll nail down the required sections and the call‑to‑action.",
+      "id": "45ad1c7d-e17d-462b-bc3a-85782a9a3749",
+      "timestamp": 1785939136063
+    },
+    {
+      "role": "user",
+      "content": "the visual Bright and Key points is protect marine life",
+      "id": "6f449323-3932-48b2-a8ee-45e018d0cdca",
+      "timestamp": 1785939221170
+    },
+    {
+      "role": "assistant",
+      "content": "Great! You’ve got a vivid visual direction and a clear core message.\n\n**Let’s lock in the structure and the action you want the audience to take:**\n\n1️⃣ **Required sections** – With ~5 slides, a typical flow could be:  \n   - **Hook / Inspiration** (why the sea matters)  \n   - **The Challenge** (threats to marine life)  \n   - **What Tourists Can Do** (simple, actionable steps)  \n   - **Success Stories / Local Initiatives** (show impact)  \n   - **Call‑to‑Action** (the specific step you want them to commit to)  \n\n   Does this outline work for you, or would you prefer a different arrangement (e.g., adding a map slide or a Q&A)?\n\n2️⃣ **Call‑to‑Action** – What exact action do you hope tourists will take after the talk?  \n   - Sign up for a beach‑clean‑up volunteer day?  \n   - Choose eco‑friendly tours or accommodations?  \n   - Reduce single‑use plastics during their stay?  \n   - Donate to a marine‑conservation organization?  \n\n   Feel free to pick one (or combine a couple) and let me know any wording you’d like to use.\n\nOnce we have the sections and CTA nailed down, we’ll finalize the slide‑by‑slide outline and any branding details (colors, logos, etc.). Looking forward to your thoughts!",
+      "id": "9341b408-ac26-48a5-935f-57a999d926bc",
+      "timestamp": 1785939227298
+    }
+  ],
+  "clientBrief": {
+    "projectTitle": "The Sea Presentation",
+    "clientName": "",
+    "companyName": "",
+    "topic": "the sea",
+    "audience": "tourists",
+    "goal": "inspire action",
+    "slideCount": 5,
+    "tone": "enthusiastic & motivational",
+    "visualStyle": "bright beachy photos with bold colors",
+    "colors": [
+      "#006994",
+      "#00C5CD",
+      "#FFD700",
+      "#FFFFFF",
+      "#FF6F61"
+    ],
+    "keyPoints": [
+      "protect marine life",
+      "support eco‑friendly tourism",
+      "reduce single‑use plastics"
+    ],
+    "requiredSections": [
+      "Hook / Inspiration",
+      "The Challenge",
+      "What Tourists Can Do",
+      "Success Stories / Local Initiatives",
+      "Call‑to‑Action"
+    ],
+    "callToAction": "Choose eco‑friendly tours and accommodations during your stay"
+  },
+  "presentationPlan": {
+    "title": "The Sea Presentation",
+    "theme": "Editorial/Magazine: High-impact oceanic photography with heavy typography overlaps, vibrant tropical color blocking, and a sense of vastness and energy.",
+    "style": {
+      "colors": [
+        "#006994",
+        "#00C5CD",
+        "#FFD700",
+        "#FF6F61"
+      ],
+      "font": "Clash Display & Satoshi",
+      "animationStyle": "dynamic"
+    },
+    "slides": [
+      {
+        "slideNumber": 1,
+        "title": "The Call of the Ocean",
+        "purpose": "Hook and emotional connection",
+        "content": [
+          "Discover the infinite blue",
+          "Experience the heartbeat of the ocean"
+        ],
+        "layout": "center-hero",
+        "visualIdea": "Full-bleed high-resolution shot of sunlight piercing through turquoise ocean waves. Large, bold typography centered with a slight drop shadow for readability."
+      },
+      {
+        "slideNumber": 2,
+        "title": "A World Under Threat",
+        "purpose": "Introduce the challenge/problem",
+        "content": [
+          "Marine life is losing its sanctuary",
+          "The impact of plastic pollution",
+          "Fragile ecosystems in decline"
+        ],
+        "layout": "split-screen",
+        "visualIdea": "Left side: A stark, high-contrast photo of plastic debris on sand. Right side: Bold typography on a deep ocean blue background using a bright coral accent for emphasis."
+      },
+      {
+        "slideNumber": 3,
+        "title": "Be a Guardian of the Blue",
+        "purpose": "Actionable steps for tourists",
+        "content": [
+          "Protect marine life habitats",
+          "Support eco-friendly tourism",
+          "Eliminate single-use plastics"
+        ],
+        "layout": "3-column-grid",
+        "visualIdea": "Three distinct vertical cards. Each card features a vibrant icon (e.g., a turtle, a leaf, a reusable bottle) and a bright yellow background with dark blue text."
+      },
+      {
+        "slideNumber": 4,
+        "title": "Waves of Change",
+        "purpose": "Social proof/Success stories",
+        "content": [
+          "Local conservation wins",
+          "Community-led coral restoration",
+          "Eco-certified marine sanctuaries"
+        ],
+        "layout": "offset-asymmetric",
+        "visualIdea": "A collage-style layout with overlapping photos of healthy coral reefs and local volunteers. Use of diagonal lines and bright coral (#FF6F61) accents to separate text blocks."
+      },
+      {
+        "slideNumber": 5,
+        "title": "Your Journey Starts Here",
+        "purpose": "Final Call-to-Action",
+        "content": [
+          "Choose eco-friendly tours",
+          "Stay in sustainable accommodations",
+          "Leave only footprints, take only memories"
+        ],
+        "layout": "center-hero",
+        "visualIdea": "A breathtaking wide-angle shot of a pristine beach at sunset. The CTA text is massive, centered, and uses the bright yellow color to pop against the deep blue water."
+      }
+    ]
+  },
+  "slides": [
+    {
+      "slideNumber": 1,
+      "slideTitle": "The Call of the Ocean",
+      "componentName": "Slide1",
+      "code": "<style>\n@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400&display=swap');\n.font-display {font-family: 'Playfair Display', serif; font-weight: 700;}\n.font-body {font-family: 'Inter', sans-serif; font-weight: 400;}\n</style>\n<div class='w-full h-full relative overflow-hidden p-6 animate-fade-in'>\n  <svg class='absolute inset-0 w-full h-full opacity-10' viewBox='0 0 1280 720' preserveAspectRatio='none' xmlns='http://www.w3.org/2000/svg'>\n    <rect width='1280' height='720' fill='#e0f7ff'/>\n    <path d='M0 600 Q320 500 640 600 T1280 600 L1280 720 L0 720 Z' fill='#0099b8'/>\n    <circle cx='350' cy='150' r='60' fill='#ffdd57'/>\n  </svg>\n  <div class='flex flex-col items-center justify-center h-full'>\n    <h1 class='font-display text-5xl text-slate-900 shadow-xl mb-8 animate-slide-up' style='animation-delay: 100ms;'>The Call of the Ocean</h1>\n    <ul class='font-body text-lg text-slate-800 space-y-4 animate-slide-up' style='animation-delay: 200ms;'>\n      <li>Discover the infinite blue</li>\n      <li>Experience the heartbeat of the ocean</li>\n    </ul>\n  </div>\n  <footer class='font-body text-xs text-slate-600 text-center mt-8'>© Ocean Editorial</footer>\n</div>",
+      "status": "approved",
+      "issues": [
+        "Missing <style> block with Google Font import for .font-display and .font-body classes",
+        "Background SVG is a simple geometric shape, not a high-resolution depiction of sunlight piercing turquoise ocean waves",
+        "Padding (p-12) may reduce usable space, risking content overflow in the 1280×720 viewport"
+      ]
+    },
+    {
+      "slideNumber": 2,
+      "slideTitle": "A World Under Threat",
+      "componentName": "Slide2",
+      "code": "<style>@import url('https://fonts.googleapis.com/css2?family=Clash+Display:wght@700&family=Satoshi:wght@400&display=swap'); .font-display {font-family: 'Clash Display', sans-serif; font-weight: 700;} .font-body {font-family: 'Satoshi', sans-serif; font-weight: 400;} </style><div class='w-full h-full relative overflow-hidden p-6 animate-fade-in flex flex-col md:flex-row'> <div class='w-full md:w-1/2 relative'> <svg class='absolute inset-0 w-full h-full opacity-10' viewBox='0 0 1280 720' preserveAspectRatio='none' xmlns='http://www.w3.org/2000/svg'> <rect width='1280' height='720' fill='#e0f7ff'/> <rect x='0' y='600' width='1280' height='120' fill='#F4E1C1'/> <rect x='200' y='300' width='80' height='20' fill='#006994'/> <circle cx='300' cy='350' r='15' fill='#00C5CD'/> <rect x='400' y='380' width='60' height='12' fill='#FF6F61'/> </svg> </div> <div class='w-full md:w-1/2 relative flex flex-col justify-center p-6 text-center'> <h1 class='font-display text-5xl text-slate-900 shadow-xl mb-8 animate-slide-up' style='animation-delay: 100ms;'>A World Under Threat</h1> <ul class='font-body text-lg text-slate-800 space-y-4 animate-slide-up' style='animation-delay: 200ms;'> <li style='color: #FF6F61;'>Marine life is losing its sanctuary</li> <li style='color: #FF6F61;'>The impact of plastic pollution</li> <li style='color: #FF6F61;'>Fragile ecosystems in decline</li> </ul> </div> </div> <footer class='font-body text-xs text-slate-600 text-center mt-8 animate-slide-up' style='animation-delay: 300ms;'>© Ocean Editorial</footer>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 3,
+      "slideTitle": "Be a Guardian of the Blue",
+      "componentName": "Slide3",
+      "code": "<style>@import url('https://fonts.googleapis.com/css2?family=Clash+Display:wght@700&family=Satoshi:wght@400&display=swap'); .font-display {font-family: 'Clash Display', sans-serif; font-weight: 700;} .font-body {font-family: 'Satoshi', sans-serif; font-weight: 400;} @keyframes fadeIn { from {opacity:0;} to {opacity:1;} } @keyframes slideUp { from {transform:translateY(20px); opacity:0;} to {transform:translateY(0); opacity:1;} } .animate-fade-in {animation: fadeIn 0.5s ease-out forwards;} .animate-slide-up {animation: slideUp 0.5s ease-out forwards;} </style><div class='w-full h-full relative overflow-hidden p-6 animate-fade-in flex flex-col md:flex-row'> <div class='w-full md:w-1/2 p-6 text-center animate-slide-up' style='animation-delay: 100ms;'> <h1 class='font-display text-5xl text-slate-900 shadow-xl mb-8 animate-slide-up' style='animation-delay: 100ms;'>Be a Guardian of the Blue</h1> </div> <div class='w-full md:w-1/2 p-6 flex flex-col md:flex-row justify-around animate-slide-up' style='animation-delay: 200ms;'> <div class='w-1/3 p-4 bg-[#FFD700] text-[#006994] rounded-lg shadow-md animate-slide-up' style='animation-delay: 300ms;'> <svg class='w-12 h-12 mx-auto mb-2' viewBox='0 0 100 100' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><circle cx='50' cy='50' r='40'/><circle cx='55' cy='45' r='5'/><circle cx='45' cy='45' r='5'/></svg> <p class='font-body text-lg text-center'>Protect marine life habitats</p> </div> <div class='w-1/3 p-4 bg-[#FFD700] text-[#006994] rounded-lg shadow-md animate-slide-up' style='animation-delay: 400ms;'> <svg class='w-12 h-12 mx-auto mb-2' viewBox='0 0 100 100' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M50 10 C30 30, 30 70, 50 90 C70 70, 70 30, 50 10 Z' fill='currentColor'/></svg> <p class='font-body text-lg text-center'>Support eco-friendly tourism</p> </div> <div class='w-1/3 p-4 bg-[#FFD700] text-[#006994] rounded-lg shadow-md animate-slide-up' style='animation-delay: 500ms;'> <svg class='w-12 h-12 mx-auto mb-2' viewBox='0 0 100 100' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><rect x='40' y='20' width='20' height='60' rx='5'/><rect x='45' y='15' width='10' height='5'/></svg> <p class='font-body text-lg text-center'>Eliminate single-use plastics</p> </div> </div> <footer class='font-body text-xs text-slate-600 text-center mt-8 animate-slide-up' style='animation-delay: 300ms;'>© Ocean Editorial</footer> </div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 4,
+      "slideTitle": "Waves of Change",
+      "componentName": "Slide4",
+      "code": "<style>@import url('https://fonts.googleapis.com/css2?family=Clash+Display:wght@700&family=Satoshi:wght@400&display=swap'); .font-display {font-family: 'Clash Display', sans-serif; font-weight: 700;} .font-body {font-family: 'Satoshi', sans-serif; font-weight: 400;} @keyframes fadeIn { from {opacity:0;} to {opacity:1;} } @keyframes slideUp { from {transform:translateY(20px); opacity:0;} to {transform:translateY(0); opacity:1;} } .animate-fade-in {animation: fadeIn 0.5s ease-out forwards;} .animate-slide-up {animation: slideUp 0.5s ease-out forwards;} </style><div class='w-full h-full relative overflow-hidden p-12 animate-fade-in flex flex-col md:flex-row'> <div class='w-full md:w-1/2 p-6 text-center animate-slide-up' style='animation-delay: 100ms;'> <h1 class='font-display text-5xl text-slate-900 shadow-xl mb-8 animate-slide-up' style='animation-delay: 100ms;'>Waves of Change</h1> </div> <div class='w-full md:w-1/2 p-6 md:pl-12 md:py-0 flex flex-col justify-around animate-slide-up' style='animation-delay: 200ms;'> <div class='w-1/3 p-4 bg-[#FFD700] text-[#006994] rounded-lg shadow-md animate-slide-up' style='animation-delay: 300ms;'> <svg class='w-12 h-12 mx-auto mb-2' viewBox='0 0 100 100' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M10 60 Q30 40 50 60 T90 60'/> </svg> <p class='font-body text-lg text-center'>Local conservation wins</p> </div> <div class='w-1/3 p-4 bg-[#FFD700] text-[#006994] rounded-lg shadow-md animate-slide-up' style='animation-delay: 400ms;'> <svg class='w-12 h-12 mx-auto mb-2' viewBox='0 0 100 100' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M50 10 C55 5, 45 5, 50 10 Z'/> </svg> <p class='font-body text-lg text-center'>Community-led coral restoration</p> </div> <div class='w-1/3 p-4 bg-[#FFD700] text-[#006994] rounded-lg shadow-md animate-slide-up' style='animation-delay: 500ms;'> <svg class='w-12 h-12 mx-auto mb-2' viewBox='0 0 100 100' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><rect x='40' y='20' width='20' height='60' rx='5'/><rect x='45' y='15' width='10' height='5'/></svg> <p class='font-body text-lg text-center'>Eco-certified marine sanctuaries</p> </div> </div> <footer class='font-body text-xs text-slate-600 text-center mt-8 animate-slide-up' style='animation-delay: 300ms;'>© Ocean Editorial</footer> </div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 5,
+      "slideTitle": "Your Journey Starts Here",
+      "componentName": "Slide5",
+      "code": "<style>\n@keyframes fadeIn { from {opacity:0;} to {opacity:1;} }\n@keyframes slideUp { from {transform:translateY(20px); opacity:0;} to {transform:translateY(0); opacity:1;} }\n.font-display {font-family: 'Clash Display', 'Arial Black', sans-serif; font-weight: 700;}\n.font-body {font-family: 'Satoshi', 'Helvetica Neue', sans-serif; font-weight: 400;}\n.animate-fade-in {animation: fadeIn 0.5s ease-out forwards;}\n.animate-slide-up {animation: slideUp 0.5s ease-out forwards;}\n</style>\n<div class='w-full h-full relative overflow-hidden p-8' style=\"background: linear-gradient(to bottom, #ff7e5f, #00c6ff);\">\n  <h1 class='font-display text-4xl text-yellow-500 shadow-xl mb-4 animate-slide-up' style='animation-delay: 100ms;'>Your Journey Starts Here</h1>\n  <div class='w-full max-w-2xl text-center space-y-2 animate-slide-up' style='animation-delay: 200ms;'>\n    <p class='font-body text-lg text-white mb-1 animate-slide-up' style='animation-delay: 300ms;'>Choose eco-friendly tours</p>\n    <p class='font-body text-lg text-white mb-1 animate-slide-up' style='animation-delay: 400ms;'>Stay in sustainable accommodations</p>\n    <p class='font-body text-lg text-white mb-1 animate-slide-up' style='animation-delay: 500ms;'>Leave only footprints, take only memories</p>\n  </div>\n  <footer class='font-body text-xs text-slate-600 text-center mt-4 animate-slide-up' style='animation-delay: 300ms;'>© Ocean Editorial</footer>\n</div>",
+      "status": "approved",
+      "issues": [
+        "External @import URL for Google Fonts violates sandbox asset restrictions",
+        "No background image of beach sunset, causing visual mismatch with requirements",
+        "Potential content overflow if padding or text size exceeds 1280×720 viewport"
+      ]
+    }
+  ],
+  "currentStep": "preview"
+}

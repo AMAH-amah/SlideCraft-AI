@@ -1,0 +1,82 @@
+[
+  {
+    "id": "c43127f6-06c6-4c22-8588-4e929655be64",
+    "name": "SlideCraft AI",
+    "currentStep": "preview",
+    "slideCount": 14,
+    "createdAt": 1787625805017,
+    "updatedAt": 1787629713527
+  },
+  {
+    "id": "2ddecc42-35f4-4853-83a7-726219357f85",
+    "name": "Untitled Presentation",
+    "currentStep": "chat",
+    "slideCount": 0,
+    "createdAt": 1787625679487,
+    "updatedAt": 1787625681640
+  },
+  {
+    "id": "bd0563f5-b333-4e73-8786-e6035a271cba",
+    "name": "Untitled Presentation",
+    "currentStep": "chat",
+    "slideCount": 0,
+    "createdAt": 1786821638539,
+    "updatedAt": 1786821640661
+  },
+  {
+    "id": "e1d60c0a-1d96-4364-9652-f84b48c22c98",
+    "name": "Hidden Wonders: An Immersive Journey into Marine Life",
+    "currentStep": "preview",
+    "slideCount": 7,
+    "createdAt": 1786415786683,
+    "updatedAt": 1786418182545
+  },
+  {
+    "id": "0a229265-88af-47a9-8ac0-f51b18304e4c",
+    "name": "How the Internet Works",
+    "currentStep": "preview",
+    "slideCount": 6,
+    "createdAt": 1786285912519,
+    "updatedAt": 1786456410346
+  },
+  {
+    "id": "df82f6e4-9585-4dba-9840-6fdc5cc0623a",
+    "name": "Space Exploration for Students",
+    "currentStep": "preview",
+    "slideCount": 5,
+    "createdAt": 1785943184809,
+    "updatedAt": 1786413662757
+  },
+  {
+    "id": "f4f1df66-2db6-4118-ac1b-d47e0389dab5",
+    "name": "The Sea Presentation",
+    "currentStep": "preview",
+    "slideCount": 5,
+    "createdAt": 1785939041082,
+    "updatedAt": 1786822172767
+  },
+  {
+    "id": "11606fef-66c0-4b99-a067-79b590b545f3",
+    "name": "Petra: Wonder of the Nabateans",
+    "currentStep": "preview",
+    "slideCount": 4,
+    "createdAt": 1785604401571,
+    "updatedAt": 1785960794996
+  },
+  {
+    "id": "a17e0232-4f1b-42bd-9ae7-9d31892c050d",
+    "name": "Dead Sea",
+    "currentStep": "preview",
+    "slideCount": 1,
+    "createdAt": 1785102845318,
+    "updatedAt": 1785603611285
+  },
+  {
+    "id": "1d47c788-5193-4ad0-8ebc-d66fe6105076",
+    "name": "The Epic History of Jordan",
+    "currentStep": "plan",
+    "slideCount": 8,
+    "createdAt": 1785100920062,
+    "updatedAt": 1787671782940
+  }
+]

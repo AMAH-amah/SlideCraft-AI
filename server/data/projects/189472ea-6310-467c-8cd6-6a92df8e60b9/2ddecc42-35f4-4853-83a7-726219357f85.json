@@ -1,0 +1,18 @@
+{
+  "id": "2ddecc42-35f4-4853-83a7-726219357f85",
+  "name": "Untitled Presentation",
+  "createdAt": 1787625679487,
+  "updatedAt": 1787625681640,
+  "chatHistory": [
+    {
+      "role": "assistant",
+      "content": "Hello! I'm your SlideCraft AI consultant. I'll help you plan a professional presentation.\n\nTo get started, tell me:\n• **What's the topic** of your presentation?\n• **Who is your audience?**\n\nOr pick a template below to get started quickly!",
+      "id": "bc189ed3-2e37-4881-9cf7-83f768dd7e79",
+      "timestamp": 1787625680128
+    }
+  ],
+  "clientBrief": null,
+  "presentationPlan": null,
+  "slides": [],
+  "currentStep": "chat"
+}

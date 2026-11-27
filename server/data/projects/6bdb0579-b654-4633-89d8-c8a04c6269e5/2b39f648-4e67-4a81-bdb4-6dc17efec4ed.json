@@ -1,0 +1,279 @@
+{
+  "id": "2b39f648-4e67-4a81-bdb4-6dc17efec4ed",
+  "name": "Diabetes Awareness and Clinical Diagnostics",
+  "createdAt": 1779057238912,
+  "updatedAt": 1779058199439,
+  "chatHistory": [
+    {
+      "role": "assistant",
+      "content": "Hello! I'm your SlideCraft AI consultant. I'll help you plan a professional presentation.\n\nTo get started, tell me:\n• **What's the topic** of your presentation?\n• **Who is your audience?**\n\nOr pick a template below to get started quickly!",
+      "id": "9681770c-7b40-4273-89be-c317fe3883ff",
+      "timestamp": 1779057239447
+    },
+    {
+      "role": "user",
+      "content": "Hi please tell me about diabetes , the tests and the normal range",
+      "id": "d8e2e20a-016f-4de0-81e2-025df7f2e4d9",
+      "timestamp": 1779057314626
+    },
+    {
+      "role": "assistant",
+      "content": "Great! We are going to build an informative presentation on **Diabetes, Diagnostics, and Clinical Ranges.**\n\nTo ensure this presentation hits the mark, I have two more questions for you:\n\n*   **What is your primary goal?** (e.g., Are you educating patients, training medical students, or providing a general awareness briefing for a corporate wellness program?)\n*   **What is the intended tone?** (e.g., Clinical and authoritative, empathetic and supportive, or simple and high-level for a lay audience?)\n\nOnce I have these, we can narrow down the structure and key points!",
+      "id": "04056ff2-6db1-4c2a-b6fb-2048694d0579",
+      "timestamp": 1779057318000
+    },
+    {
+      "role": "user",
+      "content": "Yes يللااا",
+      "id": "4beff599-81b9-4343-a129-4b952bc31ec7",
+      "timestamp": 1779057332615
+    },
+    {
+      "role": "assistant",
+      "content": "Great! Let's keep the momentum going. \n\nTo help me tailor the structure and depth of the content, could you clarify:\n\n*   **Who is the primary audience?** (e.g., Are these patients learning about their own health, or is this for students/colleagues?)\n*   **What is the desired slide count?** (e.g., A quick 5-slide overview or a more detailed 10–15 slide presentation?)\n\nOnce I have these, we can dive into the specific key points and visual style!",
+      "id": "58407105-7ecf-4cac-a6f3-735069fe1e84",
+      "timestamp": 1779057335330
+    }
+  ],
+  "clientBrief": {
+    "projectTitle": "Diabetes Awareness and Clinical Diagnostics",
+    "clientName": "Not Specified",
+    "companyName": "N/A",
+    "topic": "Diabetes overview, diagnostic testing, and normal clinical ranges",
+    "audience": "General public/Patients",
+    "goal": "Educate patients on diabetes types, diagnostic tests, and understanding their health metrics",
+    "slideCount": 10,
+    "tone": "Empathetic and supportive",
+    "visualStyle": "Modern minimalist",
+    "colors": [
+      "#007BFF",
+      "#6C757D",
+      "#28A745",
+      "#FFFFFF"
+    ],
+    "keyPoints": [
+      "Definition and types of diabetes",
+      "Common symptoms to watch for",
+      "Overview of diagnostic tests (A1C, Fasting Plasma Glucose, OGTT)",
+      "Understanding normal vs. abnormal clinical ranges",
+      "Importance of early detection and management"
+    ],
+    "requiredSections": [
+      "Introduction to Diabetes",
+      "Diagnostic Testing Methods",
+      "Interpreting Your Results",
+      "Next Steps and Lifestyle Management",
+      "Q&A and Resources"
+    ],
+    "callToAction": "Consult your primary care physician to discuss your specific health results and personalized care plan."
+  },
+  "presentationPlan": {
+    "title": "Diabetes Awareness and Clinical Diagnostics",
+    "theme": "Empathetic and supportive guidance for patient health literacy",
+    "style": {
+      "colors": [
+        "#007BFF",
+        "#6C757D",
+        "#28A745",
+        "#FFFFFF"
+      ],
+      "font": "Inter or Open Sans",
+      "animationStyle": "smooth"
+    },
+    "slides": [
+      {
+        "slideNumber": 1,
+        "title": "Understanding Diabetes: Your Health, Empowered",
+        "purpose": "Set a supportive and welcoming tone",
+        "content": [
+          "Welcome and introduction",
+          "Goal: Navigating your health with clarity"
+        ],
+        "layout": "Hero",
+        "visualIdea": "Clean, soft-focus imagery of a calm, professional healthcare setting"
+      },
+      {
+        "slideNumber": 2,
+        "title": "What is Diabetes?",
+        "purpose": "Define the condition simply",
+        "content": [
+          "A condition affecting how the body turns food into energy",
+          "The role of insulin",
+          "Focus on blood glucose regulation"
+        ],
+        "layout": "Split",
+        "visualIdea": "Minimalist icon illustrating a glucose molecule"
+      },
+      {
+        "slideNumber": 3,
+        "title": "Types of Diabetes",
+        "purpose": "Differentiate between types",
+        "content": [
+          "Type 1: Autoimmune response",
+          "Type 2: Insulin resistance",
+          "Gestational: Pregnancy-related"
+        ],
+        "layout": "Grid",
+        "visualIdea": "Three distinct, soft-colored cards for each type"
+      },
+      {
+        "slideNumber": 4,
+        "title": "Symptoms to Watch For",
+        "purpose": "Empower patients to recognize warning signs",
+        "content": [
+          "Increased thirst and frequent urination",
+          "Unexplained fatigue",
+          "Blurred vision",
+          "Slow-healing sores"
+        ],
+        "layout": "List",
+        "visualIdea": "Clean check-list icons with soft blue accents"
+      },
+      {
+        "slideNumber": 5,
+        "title": "Diagnostic Testing Methods",
+        "purpose": "Introduce clinical tools",
+        "content": [
+          "A1C Test: Average blood sugar over 3 months",
+          "Fasting Plasma Glucose (FPG)",
+          "Oral Glucose Tolerance Test (OGTT)"
+        ],
+        "layout": "Process",
+        "visualIdea": "A simple flow chart showing the testing journey"
+      },
+      {
+        "slideNumber": 6,
+        "title": "Interpreting Your Results",
+        "purpose": "Explain clinical ranges",
+        "content": [
+          "Normal vs. Prediabetes vs. Diabetes ranges",
+          "Why context matters for every patient"
+        ],
+        "layout": "Table",
+        "visualIdea": "Clean, color-coded table using the green and blue palette"
+      },
+      {
+        "slideNumber": 7,
+        "title": "The Power of Early Detection",
+        "purpose": "Highlight the importance of proactive care",
+        "content": [
+          "Early intervention leads to better outcomes",
+          "Reducing long-term health risks",
+          "Taking control of your health journey"
+        ],
+        "layout": "Centered",
+        "visualIdea": "An uplifting graphic representing growth and wellness"
+      },
+      {
+        "slideNumber": 8,
+        "title": "Lifestyle and Management",
+        "purpose": "Provide actionable, supportive advice",
+        "content": [
+          "Balanced nutrition",
+          "Regular physical activity",
+          "Consistent monitoring",
+          "Building a support team"
+        ],
+        "layout": "Icon-based",
+        "visualIdea": "Four icons representing healthy habits"
+      },
+      {
+        "slideNumber": 9,
+        "title": "Your Next Steps",
+        "purpose": "Provide clear call to action",
+        "content": [
+          "Schedule a follow-up with your PCP",
+          "Prepare questions about your results",
+          "Create a personalized care plan"
+        ],
+        "layout": "Callout",
+        "visualIdea": "A prominent 'Consult Your Physician' button graphic"
+      },
+      {
+        "slideNumber": 10,
+        "title": "Questions & Resources",
+        "purpose": "Open floor and provide support links",
+        "content": [
+          "Open Q&A session",
+          "Links to trusted medical resources",
+          "Thank you for prioritizing your health"
+        ],
+        "layout": "Footer-focused",
+        "visualIdea": "Simple contact information and QR code for resources"
+      }
+    ]
+  },
+  "slides": [
+    {
+      "slideNumber": 1,
+      "slideTitle": "Understanding Diabetes: Your Health, Empowered",
+      "componentName": "Slide1",
+      "code": "<div class='w-full h-full bg-slate-50 relative overflow-hidden p-16 flex flex-col justify-center items-center'>\n  <div class='absolute top-0 left-0 w-full h-full opacity-20' style='background-image: radial-gradient(#007BFF 1px, transparent 1px); background-size: 40px 40px;'></div>\n  \n  <div class='absolute -top-24 -right-24 w-96 h-96 bg-blue-200 rounded-full blur-3xl opacity-50'></div>\n  <div class='absolute bottom-0 left-10 w-64 h-64 bg-green-200 rounded-full blur-3xl opacity-30'></div>\n\n  <div class='relative z-10 text-center max-w-3xl animate-fade-in'>\n    <div class='inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blue-100 text-blue-700 font-semibold text-sm mb-8 border border-blue-200'>\n      <span>Clinical Education Series</span>\n    </div>\n    \n    <h1 class='text-5xl font-extrabold tracking-tight text-slate-900 mb-6'>\n      Understanding Diabetes: <br/>\n      <span class='text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-green-600'>Your Health, Empowered</span>\n    </h1>\n    \n    <p class='text-xl text-slate-600 mb-12 leading-relaxed'>\n      Welcome to a journey of clarity, support, and informed choices. Together, we will navigate the path to better health outcomes.\n    </p>\n\n    <div class='flex gap-6 justify-center animate-slide-up'>\n      <div class='bg-white p-6 rounded-2xl shadow-xl shadow-blue-900/5 border border-slate-100 flex flex-col items-center w-64'>\n        <div class='w-12 h-12 bg-blue-50 rounded-full flex items-center justify-center mb-4 text-blue-600'>\n          <svg xmlns='http://www.w3.org/2000/svg' class='w-6 h-6' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><path d='M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z'/></svg>\n        </div>\n        <h3 class='font-bold text-slate-900'>Evidence-Based</h3>\n        <p class='text-sm text-slate-500 mt-1'>Clinical insights</p>\n      </div>\n      \n      <div class='bg-white p-6 rounded-2xl shadow-xl shadow-blue-900/5 border border-slate-100 flex flex-col items-center w-64'>\n        <div class='w-12 h-12 bg-green-50 rounded-full flex items-center justify-center mb-4 text-green-600'>\n          <svg xmlns='http://www.w3.org/2000/svg' class='w-6 h-6' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><path d='M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2'/><circle cx='12' cy='7' r='4'/></svg>\n        </div>\n        <h3 class='font-bold text-slate-900'>Patient-Centered</h3>\n        <p class='text-sm text-slate-500 mt-1'>Supportive guidance</p>\n      </div>\n    </div>\n  </div>\n\n  <div class='absolute bottom-8 left-16 text-slate-400 text-sm font-medium'>Introduction</div>\n</div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 2,
+      "slideTitle": "What is Diabetes?",
+      "componentName": "Slide2",
+      "code": "<div class='w-full h-full bg-slate-50 relative overflow-hidden p-16 flex flex-col justify-center'>\n  <div class='absolute top-0 right-0 w-full h-full opacity-20' style='background-image: radial-gradient(#6C757D 1px, transparent 1px); background-size: 40px 40px;'></div>\n  \n  <div class='absolute -bottom-24 -left-24 w-96 h-96 bg-blue-100 rounded-full blur-3xl opacity-50'></div>\n\n  <div class='relative z-10 grid grid-cols-12 gap-12 items-center'>\n    <div class='col-span-5 flex flex-col animate-fade-in'>\n      <span class='text-blue-600 font-bold tracking-widest text-xs uppercase mb-4'>Core Concepts</span>\n      <h1 class='text-5xl font-extrabold text-slate-900 tracking-tight mb-8'>What is <br/><span class='text-blue-600'>Diabetes?</span></h1>\n      <p class='text-lg text-slate-600 leading-relaxed'>At its core, diabetes is a metabolic condition that changes how your body processes fuel. Understanding this process is the first step toward effective management.</p>\n    </div>\n\n    <div class='col-span-7 flex flex-col gap-4 animate-slide-up'>\n      <div class='bg-white p-8 rounded-3xl border border-slate-100 shadow-xl shadow-blue-900/5 flex items-start gap-6'>\n        <div class='w-16 h-16 rounded-2xl bg-blue-50 flex items-center justify-center text-blue-600 flex-shrink-0'>\n          <svg viewBox='0 0 24 24' class='w-8 h-8' fill='none' stroke='currentColor' stroke-width='2'><path d='M12 2v20M2 12h20'/></svg>\n        </div>\n        <div>\n          <h3 class='text-xl font-bold text-slate-900 mb-2'>Energy Conversion</h3>\n          <p class='text-slate-600'>The body breaks down food into glucose (sugar) for energy. Diabetes impacts how this fuel enters your cells.</p>\n        </div>\n      </div>\n\n      <div class='bg-white p-8 rounded-3xl border border-slate-100 shadow-xl shadow-blue-900/5 flex items-start gap-6'>\n        <div class='w-16 h-16 rounded-2xl bg-green-50 flex items-center justify-center text-green-600 flex-shrink-0'>\n          <svg viewBox='0 0 24 24' class='w-8 h-8' fill='none' stroke='currentColor' stroke-width='2'><path d='M12 8v4l3 3m5-3a9 9 0 1 1-18 0 9 9 0 0 1 18 0z'/></svg>\n        </div>\n        <div>\n          <h3 class='text-xl font-bold text-slate-900 mb-2'>The Role of Insulin</h3>\n          <p class='text-slate-600'>Insulin acts as a 'key,' unlocking cells to let glucose in. Without enough key or effective use, glucose stays in the blood.</p>\n        </div>\n      </div>\n    </div>\n  </div>\n\n  <div class='absolute bottom-8 left-16 text-slate-400 text-sm font-medium'>02 / 10</div>\n</div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 3,
+      "slideTitle": "Types of Diabetes",
+      "componentName": "Slide3",
+      "code": "<div class='w-full h-full bg-slate-50 relative overflow-hidden p-16 flex flex-col justify-center'>\n  <div class='absolute top-0 right-0 w-full h-full opacity-20' style='background-image: radial-gradient(#6C757D 1px, transparent 1px); background-size: 40px 40px;'></div>\n  <div class='absolute -top-24 -right-24 w-96 h-96 bg-green-100 rounded-full blur-3xl opacity-50'></div>\n\n  <div class='relative z-10 animate-fade-in mb-12'>\n    <span class='text-blue-600 font-bold tracking-widest text-xs uppercase'>Clinical Overview</span>\n    <h1 class='text-5xl font-extrabold text-slate-900 tracking-tight mt-2'>Understanding the <span class='text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-green-600'>Types of Diabetes</span></h1>\n  </div>\n\n  <div class='relative z-10 grid grid-cols-3 gap-8 animate-slide-up'>\n    <div class='bg-white p-8 rounded-3xl border border-slate-100 shadow-xl shadow-blue-900/5 flex flex-col items-center text-center'>\n      <div class='w-16 h-16 rounded-2xl bg-blue-50 flex items-center justify-center text-blue-600 mb-6'>\n        <svg viewBox='0 0 24 24' class='w-8 h-8' fill='none' stroke='currentColor' stroke-width='2'><path d='M12 2v20M2 12h20'/></svg>\n      </div>\n      <h3 class='text-xl font-bold text-slate-900 mb-4'>Type 1</h3>\n      <p class='text-slate-600'>An autoimmune response where the body stops producing insulin entirely. Requires daily insulin therapy.</p>\n    </div>\n\n    <div class='bg-white p-8 rounded-3xl border border-slate-100 shadow-xl shadow-blue-900/5 flex flex-col items-center text-center'>\n      <div class='w-16 h-16 rounded-2xl bg-green-50 flex items-center justify-center text-green-600 mb-6'>\n        <svg viewBox='0 0 24 24' class='w-8 h-8' fill='none' stroke='currentColor' stroke-width='2'><path d='M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z'/></svg>\n      </div>\n      <h3 class='text-xl font-bold text-slate-900 mb-4'>Type 2</h3>\n      <p class='text-slate-600'>Characterized by insulin resistance. The body doesn't use insulin efficiently, leading to blood sugar buildup.</p>\n    </div>\n\n    <div class='bg-white p-8 rounded-3xl border border-slate-100 shadow-xl shadow-blue-900/5 flex flex-col items-center text-center'>\n      <div class='w-16 h-16 rounded-2xl bg-purple-50 flex items-center justify-center text-purple-600 mb-6'>\n        <svg viewBox='0 0 24 24' class='w-8 h-8' fill='none' stroke='currentColor' stroke-width='2'><path d='M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z'/></svg>\n      </div>\n      <h3 class='text-xl font-bold text-slate-900 mb-4'>Gestational</h3>\n      <p class='text-slate-600'>Temporary high blood glucose levels that develop during pregnancy. Usually resolves after delivery.</p>\n    </div>\n  </div>\n\n  <div class='absolute bottom-8 left-16 text-slate-400 text-sm font-medium'>03 / 10</div>\n</div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 4,
+      "slideTitle": "Symptoms to Watch For",
+      "componentName": "Slide4",
+      "code": "<div class='w-full h-full bg-slate-50 relative overflow-hidden p-16 flex flex-col justify-center'>\n  <div class='absolute top-0 right-0 w-full h-full opacity-20' style='background-image: radial-gradient(#6C757D 1px, transparent 1px); background-size: 40px 40px;'></div>\n  <div class='absolute -bottom-24 -left-24 w-96 h-96 bg-blue-100 rounded-full blur-3xl opacity-50'></div>\n\n  <div class='relative z-10 animate-fade-in mb-12'>\n    <span class='text-blue-600 font-bold tracking-widest text-xs uppercase'>Early Detection</span>\n    <h1 class='text-5xl font-extrabold text-slate-900 tracking-tight mt-2'>Symptoms to <span class='text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-blue-400'>Watch For</span></h1>\n    <p class='text-slate-600 mt-4 text-lg max-w-xl'>Recognizing these warning signs early is the first step in taking control of your long-term health and well-being.</p>\n  </div>\n\n  <div class='relative z-10 grid grid-cols-2 gap-6 animate-slide-up'>\n    <div class='bg-white p-6 rounded-3xl border border-slate-100 shadow-xl shadow-blue-900/5 flex items-center gap-6'>\n      <div class='w-14 h-14 rounded-2xl bg-blue-50 flex items-center justify-center text-blue-600 flex-shrink-0'>\n        <svg viewBox='0 0 24 24' class='w-7 h-7' fill='none' stroke='currentColor' stroke-width='2.5'><path d='M18 8a6 6 0 0 0-12 0c0 7 3 9 3 9h6s3-2 3-9zM12 11v4'/></svg>\n      </div>\n      <div>\n        <h3 class='text-lg font-bold text-slate-900'>Frequent Needs</h3>\n        <p class='text-slate-600 text-sm'>Increased thirst and frequent urination patterns.</p>\n      </div>\n    </div>\n    <div class='bg-white p-6 rounded-3xl border border-slate-100 shadow-xl shadow-blue-900/5 flex items-center gap-6'>\n      <div class='w-14 h-14 rounded-2xl bg-blue-50 flex items-center justify-center text-blue-600 flex-shrink-0'>\n        <svg viewBox='0 0 24 24' class='w-7 h-7' fill='none' stroke='currentColor' stroke-width='2.5'><path d='M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83'/></svg>\n      </div>\n      <div>\n        <h3 class='text-lg font-bold text-slate-900'>Unexplained Fatigue</h3>\n        <p class='text-slate-600 text-sm'>Feeling unusually tired or lacking energy daily.</p>\n      </div>\n    </div>\n    <div class='bg-white p-6 rounded-3xl border border-slate-100 shadow-xl shadow-blue-900/5 flex items-center gap-6'>\n      <div class='w-14 h-14 rounded-2xl bg-blue-50 flex items-center justify-center text-blue-600 flex-shrink-0'>\n        <svg viewBox='0 0 24 24' class='w-7 h-7' fill='none' stroke='currentColor' stroke-width='2.5'><path d='M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8zM12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z'/></svg>\n      </div>\n      <div>\n        <h3 class='text-lg font-bold text-slate-900'>Blurred Vision</h3>\n        <p class='text-slate-600 text-sm'>Difficulty focusing or frequent vision changes.</p>\n      </div>\n    </div>\n    <div class='bg-white p-6 rounded-3xl border border-slate-100 shadow-xl shadow-blue-900/5 flex items-center gap-6'>\n      <div class='w-14 h-14 rounded-2xl bg-blue-50 flex items-center justify-center text-blue-600 flex-shrink-0'>\n        <svg viewBox='0 0 24 24' class='w-7 h-7' fill='none' stroke='currentColor' stroke-width='2.5'><path d='M12 22c5.5 0 10-4.5 10-10S17.5 2 12 2 2 6.5 2 12s4.5 10 10 10zM12 8v4l3 3'/></svg>\n      </div>\n      <div>\n        <h3 class='text-lg font-bold text-slate-900'>Slow Healing</h3>\n        <p class='text-slate-600 text-sm'>Wounds or sores that take longer to recover.</p>\n      </div>\n    </div>\n  </div>\n\n  <div class='absolute bottom-8 left-16 text-slate-400 text-sm font-medium'>04 / 10</div>\n</div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 5,
+      "slideTitle": "Diagnostic Testing Methods",
+      "componentName": "Slide5",
+      "code": "<div class='w-full h-full bg-slate-50 relative overflow-hidden p-16 flex flex-col justify-center'>\n  <div class='absolute top-0 right-0 w-full h-full opacity-20' style='background-image: radial-gradient(#6C757D 1px, transparent 1px); background-size: 40px 40px;'></div>\n  <div class='absolute -bottom-24 -right-24 w-96 h-96 bg-green-100 rounded-full blur-3xl opacity-50'></div>\n\n  <div class='relative z-10 animate-fade-in mb-12'>\n    <span class='text-green-600 font-bold tracking-widest text-xs uppercase'>Clinical Insight</span>\n    <h1 class='text-5xl font-extrabold text-slate-900 tracking-tight mt-2'>Diagnostic <span class='text-transparent bg-clip-text bg-gradient-to-r from-green-600 to-green-400'>Testing Methods</span></h1>\n    <p class='text-slate-600 mt-4 text-lg max-w-xl'>Understanding the clinical pathway to diagnosis helps demystify the process and empowers you to discuss your health with confidence.</p>\n  </div>\n\n  <div class='relative z-10 flex flex-col gap-6 animate-slide-up'>\n    <div class='flex items-center gap-8'>\n      <div class='flex flex-col items-center gap-2'>\n        <div class='w-16 h-16 rounded-full bg-green-600 flex items-center justify-center text-white font-bold text-xl shadow-lg'>01</div>\n        <div class='w-1 h-12 bg-green-200'></div>\n      </div>\n      <div class='bg-white p-6 rounded-3xl border border-slate-100 shadow-xl shadow-green-900/5 flex-grow'>\n        <h3 class='text-xl font-bold text-slate-900'>A1C Test</h3>\n        <p class='text-slate-600'>Provides an average of your blood sugar levels over the past 3 months.</p>\n      </div>\n    </div>\n    <div class='flex items-center gap-8'>\n      <div class='flex flex-col items-center gap-2'>\n        <div class='w-16 h-16 rounded-full bg-green-500 flex items-center justify-center text-white font-bold text-xl shadow-lg'>02</div>\n        <div class='w-1 h-12 bg-green-200'></div>\n      </div>\n      <div class='bg-white p-6 rounded-3xl border border-slate-100 shadow-xl shadow-green-900/5 flex-grow'>\n        <h3 class='text-xl font-bold text-slate-900'>Fasting Plasma Glucose (FPG)</h3>\n        <p class='text-slate-600'>Measures blood sugar after an overnight fast, providing a baseline snapshot.</p>\n      </div>\n    </div>\n    <div class='flex items-center gap-8'>\n      <div class='flex flex-col items-center gap-2'>\n        <div class='w-16 h-16 rounded-full bg-green-400 flex items-center justify-center text-white font-bold text-xl shadow-lg'>03</div>\n      </div>\n      <div class='bg-white p-6 rounded-3xl border border-slate-100 shadow-xl shadow-green-900/5 flex-grow'>\n        <h3 class='text-xl font-bold text-slate-900'>Oral Glucose Tolerance Test (OGTT)</h3>\n        <p class='text-slate-600'>Evaluates how your body processes sugar over a two-hour period after a glucose drink.</p>\n      </div>\n    </div>\n  </div>\n\n  <div class='absolute bottom-8 left-16 text-slate-400 text-sm font-medium'>05 / 10</div>\n</div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 6,
+      "slideTitle": "Interpreting Your Results",
+      "componentName": "Slide6",
+      "code": "<div class='w-full h-full bg-slate-50 relative overflow-hidden p-16 flex flex-col'>\n  <div class='absolute top-0 right-0 w-full h-full opacity-20' style='background-image: radial-gradient(#6C757D 1px, transparent 1px); background-size: 40px 40px;'></div>\n  <div class='absolute -top-24 -left-24 w-96 h-96 bg-blue-100 rounded-full blur-3xl opacity-50'></div>\n\n  <div class='relative z-10 animate-fade-in mb-8'>\n    <span class='text-blue-600 font-bold tracking-widest text-xs uppercase'>Clinical Context</span>\n    <h1 class='text-5xl font-extrabold text-slate-900 tracking-tight mt-2'>Interpreting <span class='text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-blue-400'>Your Results</span></h1>\n    <p class='text-slate-600 mt-4 text-lg'>Clinical ranges help define your health status. Always discuss these numbers with your care provider to understand the full context of your metabolic health.</p>\n  </div>\n\n  <div class='relative z-10 animate-slide-up flex flex-col gap-4'>\n    <div class='grid grid-cols-3 gap-6'>\n      <div class='bg-white p-6 rounded-3xl border border-slate-100 shadow-xl shadow-blue-900/5'>\n        <div class='text-green-600 font-bold text-sm mb-2'>NORMAL</div>\n        <div class='text-2xl font-bold text-slate-900'>A1C < 5.7%</div>\n        <div class='text-sm text-slate-500 mt-2'>Blood sugar levels are within the expected healthy range.</div>\n      </div>\n      <div class='bg-white p-6 rounded-3xl border border-slate-100 shadow-xl shadow-blue-900/5'>\n        <div class='text-yellow-600 font-bold text-sm mb-2'>PREDIABETES</div>\n        <div class='text-2xl font-bold text-slate-900'>A1C 5.7% - 6.4%</div>\n        <div class='text-sm text-slate-500 mt-2'>Levels are elevated, indicating a higher risk for diabetes.</div>\n      </div>\n      <div class='bg-white p-6 rounded-3xl border border-slate-100 shadow-xl shadow-blue-900/5'>\n        <div class='text-red-500 font-bold text-sm mb-2'>DIABETES</div>\n        <div class='text-2xl font-bold text-slate-900'>A1C ≥ 6.5%</div>\n        <div class='text-sm text-slate-500 mt-2'>Consistent levels indicate a diagnosis of diabetes.</div>\n      </div>\n    </div>\n\n    <div class='bg-blue-50 p-8 rounded-3xl border border-blue-100 mt-4 flex items-start gap-6'>\n      <div class='shrink-0 bg-blue-600 text-white p-4 rounded-2xl'>\n        <svg class='w-6 h-6' fill='none' stroke='currentColor' viewBox='0 0 24 24'><path stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z'></path></svg>\n      </div>\n      <div>\n        <h3 class='text-lg font-bold text-blue-900'>Why Context Matters</h3>\n        <p class='text-blue-800 text-sm mt-1'>Laboratory results are just one piece of the puzzle. Factors like age, family medical history, lifestyle habits, and other health conditions are essential for your physician to provide a comprehensive evaluation and personalized care plan.</p>\n      </div>\n    </div>\n  </div>\n\n  <div class='absolute bottom-8 left-16 text-slate-400 text-sm font-medium'>06 / 10</div>\n</div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 7,
+      "slideTitle": "The Power of Early Detection",
+      "componentName": "Slide7",
+      "code": "<div class='w-full h-full bg-slate-50 relative overflow-hidden p-16 flex flex-col'>\n  <div class='absolute top-0 right-0 w-full h-full opacity-20' style='background-image: radial-gradient(#28A745 1px, transparent 1px); background-size: 40px 40px;'></div>\n  <div class='absolute -bottom-24 -right-24 w-96 h-96 bg-green-100 rounded-full blur-3xl opacity-50'></div>\n\n  <div class='relative z-10 animate-fade-in mb-12 text-center max-w-3xl mx-auto'>\n    <span class='text-green-600 font-bold tracking-widest text-xs uppercase'>Proactive Wellness</span>\n    <h1 class='text-5xl font-extrabold text-slate-900 tracking-tight mt-2'>The Power of <span class='text-transparent bg-clip-text bg-gradient-to-r from-green-600 to-emerald-500'>Early Detection</span></h1>\n    <p class='text-slate-600 mt-6 text-xl'>Taking action today creates a foundation for a healthier, more vibrant tomorrow. Your journey is supported by science and proactive care.</p>\n  </div>\n\n  <div class='relative z-10 animate-slide-up grid grid-cols-3 gap-8'>\n    <div class='bg-white p-8 rounded-3xl border border-slate-100 shadow-xl shadow-green-900/5 flex flex-col items-center text-center'>\n      <div class='bg-green-100 text-green-600 p-4 rounded-full mb-6'>\n        <svg class='w-8 h-8' fill='none' stroke='currentColor' viewBox='0 0 24 24'><path stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z'></path></svg>\n      </div>\n      <h3 class='text-xl font-bold text-slate-900 mb-2'>Better Outcomes</h3>\n      <p class='text-slate-500'>Early intervention significantly improves clinical outcomes and long-term health stability.</p>\n    </div>\n    <div class='bg-white p-8 rounded-3xl border border-slate-100 shadow-xl shadow-green-900/5 flex flex-col items-center text-center'>\n      <div class='bg-green-100 text-green-600 p-4 rounded-full mb-6'>\n        <svg class='w-8 h-8' fill='none' stroke='currentColor' viewBox='0 0 24 24'><path stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z'></path></svg>\n      </div>\n      <h3 class='text-xl font-bold text-slate-900 mb-2'>Reduced Risks</h3>\n      <p class='text-slate-500'>Identifying changes early helps minimize potential complications and supports sustained wellness.</p>\n    </div>\n    <div class='bg-white p-8 rounded-3xl border border-slate-100 shadow-xl shadow-green-900/5 flex flex-col items-center text-center'>\n      <div class='bg-green-100 text-green-600 p-4 rounded-full mb-6'>\n        <svg class='w-8 h-8' fill='none' stroke='currentColor' viewBox='0 0 24 24'><path stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z'></path></svg>\n      </div>\n      <h3 class='text-xl font-bold text-slate-900 mb-2'>Empowered Journey</h3>\n      <p class='text-slate-500'>Taking control of your health journey allows for personalized, effective management strategies.</p>\n    </div>\n  </div>\n\n  <div class='absolute bottom-8 left-16 text-slate-400 text-sm font-medium'>07 / 10</div>\n</div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 8,
+      "slideTitle": "Lifestyle and Management",
+      "componentName": "Slide8",
+      "code": "<div class='w-full h-full bg-slate-50 relative overflow-hidden p-12 flex flex-col'>\n  <div class='absolute top-0 right-0 w-full h-full opacity-20' style='background-image: radial-gradient(#007BFF 1px, transparent 1px); background-size: 40px 40px;'></div>\n  <div class='absolute -bottom-24 -left-24 w-96 h-96 bg-blue-100 rounded-full blur-3xl opacity-50'></div>\n\n  <div class='relative z-10 animate-fade-in mb-10'>\n    <span class='text-blue-600 font-bold tracking-widest text-xs uppercase'>Empowering Your Daily Health</span>\n    <h1 class='text-4xl font-extrabold text-slate-900 tracking-tight mt-2'>Lifestyle and Management</h1>\n    <p class='text-slate-600 mt-4 text-lg max-w-2xl'>Small, consistent choices build the foundation for long-term vitality. Here is how you can effectively manage your health every day.</p>\n  </div>\n\n  <div class='relative z-10 animate-slide-up grid grid-cols-2 gap-6'>\n    <div class='bg-white p-6 rounded-3xl border border-slate-100 shadow-xl shadow-blue-900/5 flex items-center gap-6'>\n      <div class='bg-blue-50 text-blue-600 p-4 rounded-2xl'><svg class='w-8 h-8' fill='none' stroke='currentColor' viewBox='0 0 24 24'><path stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z'></path></svg></div>\n      <div><h3 class='text-lg font-bold text-slate-900'>Balanced Nutrition</h3><p class='text-slate-500 text-sm'>Focus on whole foods, fiber-rich vegetables, and consistent meal timing.</p></div>\n    </div>\n    <div class='bg-white p-6 rounded-3xl border border-slate-100 shadow-xl shadow-blue-900/5 flex items-center gap-6'>\n      <div class='bg-blue-50 text-blue-600 p-4 rounded-2xl'><svg class='w-8 h-8' fill='none' stroke='currentColor' viewBox='0 0 24 24'><path stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M13 10V3L4 14h7v7l9-11h-7z'></path></svg></div>\n      <div><h3 class='text-lg font-bold text-slate-900'>Physical Activity</h3><p class='text-slate-500 text-sm'>Aim for consistent, moderate movement to improve insulin sensitivity.</p></div>\n    </div>\n    <div class='bg-white p-6 rounded-3xl border border-slate-100 shadow-xl shadow-blue-900/5 flex items-center gap-6'>\n      <div class='bg-blue-50 text-blue-600 p-4 rounded-2xl'><svg class='w-8 h-8' fill='none' stroke='currentColor' viewBox='0 0 24 24'><path stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01'></path></svg></div>\n      <div><h3 class='text-lg font-bold text-slate-900'>Consistent Monitoring</h3><p class='text-slate-500 text-sm'>Track your glucose levels regularly to understand your body's unique response.</p></div>\n    </div>\n    <div class='bg-white p-6 rounded-3xl border border-slate-100 shadow-xl shadow-blue-900/5 flex items-center gap-6'>\n      <div class='bg-blue-50 text-blue-600 p-4 rounded-2xl'><svg class='w-8 h-8' fill='none' stroke='currentColor' viewBox='0 0 24 24'><path stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z'></path></svg></div>\n      <div><h3 class='text-lg font-bold text-slate-900'>Support Team</h3><p class='text-slate-500 text-sm'>Connect with healthcare providers, family, and peers for shared strength.</p></div>\n    </div>\n  </div>\n\n  <div class='absolute bottom-8 left-16 text-slate-400 text-sm font-medium'>08 / 10</div>\n</div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 9,
+      "slideTitle": "Your Next Steps",
+      "componentName": "Slide9",
+      "code": "<div class='w-full h-full bg-slate-50 relative overflow-hidden p-12 flex flex-col justify-center'>\n  <div class='absolute top-0 right-0 w-full h-full opacity-20' style='background-image: radial-gradient(#007BFF 1px, transparent 1px); background-size: 40px 40px;'></div>\n  <div class='absolute -top-24 -right-24 w-96 h-96 bg-blue-100 rounded-full blur-3xl opacity-50'></div>\n\n  <div class='relative z-10 animate-fade-in max-w-3xl mb-12'>\n    <span class='text-blue-600 font-bold tracking-widest text-xs uppercase'>Proactive Care</span>\n    <h1 class='text-5xl font-extrabold text-slate-900 tracking-tight mt-2'>Your Next Steps</h1>\n    <p class='text-slate-600 mt-6 text-xl'>Taking control starts with a clear plan. Here are the immediate actions to help you navigate your health journey with confidence.</p>\n  </div>\n\n  <div class='relative z-10 grid grid-cols-1 gap-6 max-w-2xl'>\n    <div class='flex items-center gap-6 bg-white p-8 rounded-3xl border border-slate-100 shadow-xl shadow-blue-900/5 transition-transform hover:scale-[1.02]'>\n      <div class='bg-blue-600 text-white p-4 rounded-2xl'><svg class='w-8 h-8' fill='none' stroke='currentColor' viewBox='0 0 24 24'><path stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z'></path></svg></div>\n      <div><h3 class='text-xl font-bold text-slate-900'>Schedule a Follow-up</h3><p class='text-slate-500'>Book an appointment with your PCP to discuss your recent diagnostic results.</p></div>\n    </div>\n    <div class='flex items-center gap-6 bg-white p-8 rounded-3xl border border-slate-100 shadow-xl shadow-blue-900/5 transition-transform hover:scale-[1.02]'>\n      <div class='bg-blue-600 text-white p-4 rounded-2xl'><svg class='w-8 h-8' fill='none' stroke='currentColor' viewBox='0 0 24 24'><path stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z'></path></svg></div>\n      <div><h3 class='text-xl font-bold text-slate-900'>Prepare Your Questions</h3><p class='text-slate-500'>Write down concerns or symptoms before your visit to ensure a productive conversation.</p></div>\n    </div>\n    <div class='flex items-center gap-6 bg-white p-8 rounded-3xl border border-slate-100 shadow-xl shadow-blue-900/5 transition-transform hover:scale-[1.02]'>\n      <div class='bg-blue-600 text-white p-4 rounded-2xl'><svg class='w-8 h-8' fill='none' stroke='currentColor' viewBox='0 0 24 24'><path stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z'></path></svg></div>\n      <div><h3 class='text-xl font-bold text-slate-900'>Create a Care Plan</h3><p class='text-slate-500'>Partner with your doctor to build a personalized strategy for your long-term health.</p></div>\n    </div>\n  </div>\n\n  <div class='absolute bottom-8 left-16 text-slate-400 text-sm font-medium'>09 / 10</div>\n</div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 10,
+      "slideTitle": "Questions & Resources",
+      "componentName": "Slide10",
+      "code": "<div class='w-full h-full bg-slate-50 relative overflow-hidden p-12 flex flex-col justify-between'>\n  <div class='absolute top-0 right-0 w-full h-full opacity-20' style='background-image: radial-gradient(#007BFF 1px, transparent 1px); background-size: 40px 40px;'></div>\n  <div class='absolute -bottom-24 -left-24 w-96 h-96 bg-green-100 rounded-full blur-3xl opacity-50'></div>\n\n  <div class='relative z-10 animate-fade-in'>\n    <span class='text-blue-600 font-bold tracking-widest text-xs uppercase'>Support & Next Steps</span>\n    <h1 class='text-5xl font-extrabold text-slate-900 tracking-tight mt-2'>Questions & Resources</h1>\n    <p class='text-slate-600 mt-6 text-xl max-w-2xl'>Thank you for taking this time to prioritize your health. We are here to support your journey with the right information and guidance.</p>\n  </div>\n\n  <div class='relative z-10 grid grid-cols-2 gap-8 items-center'>\n    <div class='bg-white p-10 rounded-3xl border border-slate-100 shadow-xl shadow-blue-900/5'>\n      <h2 class='text-2xl font-bold text-slate-900 mb-6'>Open Q&A Session</h2>\n      <p class='text-slate-600 mb-6'>No question is too small. Please feel free to ask about diagnostic procedures, lifestyle changes, or how to interpret your specific results.</p>\n      <div class='flex gap-4'>\n        <div class='bg-blue-50 text-blue-700 px-6 py-3 rounded-full font-semibold'>Ask a Question</div>\n      </div>\n    </div>\n    \n    <div class='bg-white p-10 rounded-3xl border border-slate-100 shadow-xl shadow-green-900/5 flex items-center gap-8'>\n      <div class='w-32 h-32 bg-slate-100 rounded-2xl flex items-center justify-center border-2 border-dashed border-slate-300'>\n         <svg class='w-16 h-16 text-slate-400' fill='currentColor' viewBox='0 0 24 24'><path d='M3 3h8v8H3V3zm10 0h8v8h-8V3zM3 13h8v8H3v-8zm10 0h8v8h-8v-8z'/></svg>\n      </div>\n      <div>\n        <h3 class='text-xl font-bold text-slate-900'>Medical Resources</h3>\n        <p class='text-slate-500 mt-2'>Scan the QR code to access our digital library of trusted diabetes management guides and support tools.</p>\n      </div>\n    </div>\n  </div>\n\n  <div class='relative z-10 text-center'>\n    <p class='text-2xl font-semibold text-blue-700'>Thank you for prioritizing your health journey.</p>\n  </div>\n\n  <div class='absolute bottom-8 left-16 text-slate-400 text-sm font-medium'>10 / 10</div>\n</div>",
+      "status": "approved"
+    }
+  ],
+  "currentStep": "preview"
+}

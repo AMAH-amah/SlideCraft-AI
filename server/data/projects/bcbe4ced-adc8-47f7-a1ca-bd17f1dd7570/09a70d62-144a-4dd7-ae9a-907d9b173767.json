@@ -1,0 +1,325 @@
+{
+  "id": "09a70d62-144a-4dd7-ae9a-907d9b173767",
+  "name": "Tafila Technical University: The Fun Tech Adventure",
+  "createdAt": 1779467925508,
+  "updatedAt": 1779469102552,
+  "chatHistory": [
+    {
+      "role": "assistant",
+      "content": "Hello! I'm your SlideCraft AI consultant. I'll help you plan a professional presentation.\n\nTo get started, tell me:\n• **What's the topic** of your presentation?\n• **Who is your audience?**\n\nOr pick a template below to get started quickly!",
+      "id": "f6fa42b9-7b4b-46ed-a29a-7a98383ab1a9",
+      "timestamp": 1779467925760
+    },
+    {
+      "role": "user",
+      "content": "i want a presentation about tafila technical univ",
+      "id": "72a56bfe-85c7-40cc-9065-e34615725ecd",
+      "timestamp": 1779467944216
+    },
+    {
+      "role": "assistant",
+      "content": "Great choice. **Tafila Technical University (TTU)** is a unique institution with a strong focus on engineering and technical education. To help me tailor the content effectively:\n\n*   **What is the primary goal** of this presentation? (e.g., Is it to attract new students, secure research funding, showcase university achievements to stakeholders, or provide a general overview?)\n*   **What is the approximate slide count** you are aiming for?",
+      "id": "c9d35533-0646-45c8-8acf-966177b3bb31",
+      "timestamp": 1779467947744
+    },
+    {
+      "role": "user",
+      "content": "provide a general overview",
+      "id": "71ae0769-a248-47f7-bdec-f72c5ec928e1",
+      "timestamp": 1779467979857
+    },
+    {
+      "role": "assistant",
+      "content": "Understood. A general overview is a great way to build brand awareness and establish credibility.\n\nTo help me structure the narrative, could you clarify the following:\n\n*   **What is the desired tone?** (e.g., Academic and formal, inspiring and visionary, or modern and energetic?)\n*   **What is the preferred visual style?** (e.g., Corporate/professional with clean lines, academic with campus imagery, or bold and high-tech to highlight the \"Technical\" focus?)\n\nOnce I have these, we can dive into the **key points** you want to make sure we don't miss!",
+      "id": "2abdad3f-f4f7-40ea-9acf-9a2076248550",
+      "timestamp": 1779467982239
+    },
+    {
+      "role": "user",
+      "content": "Academic and formal",
+      "id": "dadadae9-8de0-4899-a0f9-fa17ead6f230",
+      "timestamp": 1779468029200
+    },
+    {
+      "role": "assistant",
+      "content": "Understood. An **academic and formal** tone will convey the prestige and reliability of Tafila Technical University. \n\nFor the visual style, would you prefer:\n*   **A traditional academic approach** (using campus imagery, university colors, and clean, serif typography)?\n*   **A modern, professional approach** (using high-quality iconography, data-driven layouts, and a sleek, minimalist aesthetic)?\n\nOnce you decide on the visuals, please list **3–4 key points** or specific departments/achievements you definitely want to highlight in this overview.",
+      "id": "1c713d53-bbcb-4887-9a33-08f833dd7eea",
+      "timestamp": 1779468031535
+    },
+    {
+      "role": "user",
+      "content": "A modern and light mode style",
+      "id": "59cb51f4-4234-4864-97b0-33159951bad9",
+      "timestamp": 1779468055011
+    },
+    {
+      "role": "assistant",
+      "content": "Excellent choice. A **modern, professional, and light-mode aesthetic** will give the presentation a clean, forward-thinking feel that reflects TTU’s technical focus while maintaining that formal academic integrity.\n\nTo ensure we cover the essential elements of the university, please provide:\n\n*   **Key Points:** What are the **3–4 specific highlights** or departments you definitely want to include? (e.g., Engineering programs, research initiatives, campus life, or historical milestones?)\n*   **Required Sections:** Are there any specific sections you know you need to include, such as an \"Executive Message,\" \"Academic Faculties,\" or \"Future Vision\"?\n\nOnce you provide those, we will wrap up by defining your **Call to Action**!",
+      "id": "70936388-9d87-469a-a2be-be88cb3fa158",
+      "timestamp": 1779468056908
+    },
+    {
+      "role": "user",
+      "content": "i want a lot of animation in the slides",
+      "id": "4c75ec60-9e30-48f6-a0a8-673805fd09a3",
+      "timestamp": 1779468611605
+    },
+    {
+      "role": "assistant",
+      "content": "Noted! We will incorporate **dynamic, modern animations** (such as smooth transitions, motion-path elements, and staggered reveals) to keep the presentation engaging while maintaining that professional, light-mode aesthetic.\n\nTo finalize the structure, please provide the following:\n\n*   **Key Points & Sections:** What are the **3–4 specific highlights** (e.g., Engineering excellence, industry partnerships, or student success) and **required sections** (e.g., \"History,\" \"Faculties,\" \"Research,\" \"Vision\") you want to include?\n*   **Call to Action (CTA):** What do you want the audience to do after the presentation? (e.g., Visit the university website, apply for a partnership, or contact an admissions office?)\n\nOnce I have these, I can draft your full presentation outline!",
+      "id": "22168765-51a6-436a-bb32-f16ca0b7db8f",
+      "timestamp": 1779468613667
+    },
+    {
+      "role": "user",
+      "content": "i want it funny and childish\nnot formal academic",
+      "id": "5001a31f-1a52-447c-853d-b3bf367f577d",
+      "timestamp": 1779468900591
+    },
+    {
+      "role": "assistant",
+      "content": "Understood! We are pivoting the approach entirely. We’ll drop the formal tone and go for a **fun, playful, and high-energy style** that uses dynamic, cartoonish, or whimsical animations to make Tafila Technical University feel approachable and exciting.\n\nTo make sure we hit the right \"vibe,\" let's refine the plan:\n\n*   **Key Points & Sections:** Since we are going for a fun, \"childish/playful\" style, what are the **3–4 main highlights** you want to showcase? (e.g., \"Cool Labs,\" \"Student Adventures,\" \"Why TTU is Awesome,\" or \"The Future of Tech\")?\n*   **Call to Action (CTA):** Even in a fun presentation, we need a goal! Do you want them to \"Check out the website,\" \"Come visit the campus,\" or \"Join the TTU family\"? \n\nOnce you confirm these, I will draft a **fun, animated, and engaging slide-by-slide outline** for you!",
+      "id": "73ccb1e8-6847-4365-a2e9-74c035d99dcd",
+      "timestamp": 1779468902765
+    }
+  ],
+  "clientBrief": {
+    "projectTitle": "Tafila Technical University: The Fun Tech Adventure",
+    "clientName": "University Representative",
+    "companyName": "Tafila Technical University",
+    "topic": "General Overview of TTU",
+    "audience": "Prospective students and young applicants",
+    "goal": "To showcase the university as an exciting, accessible, and fun place to study technology",
+    "slideCount": 10,
+    "tone": "funny and childish",
+    "visualStyle": "playful, vibrant, high-energy animation",
+    "colors": [
+      "#FFD700",
+      "#FF6B6B",
+      "#4ECDC4",
+      "#FFE66D",
+      "#1A535C"
+    ],
+    "keyPoints": [
+      "Cool Labs and Tech Playgrounds",
+      "Student Adventures and Campus Life",
+      "Why TTU is the Awesome Choice",
+      "The Future of Tech is Fun"
+    ],
+    "requiredSections": [
+      "Welcome to the Adventure",
+      "Meet the TTU Crew",
+      "Super-Powered Faculties",
+      "Campus Fun Zones",
+      "Join the TTU Family"
+    ],
+    "callToAction": "Join the TTU family and start your adventure today!"
+  },
+  "presentationPlan": {
+    "title": "Tafila Technical University: The Fun Tech Adventure",
+    "theme": "A vibrant, gamified journey through university life that treats education like a high-stakes, high-fun quest.",
+    "style": {
+      "colors": [
+        "#FFD700",
+        "#FF6B6B",
+        "#4ECDC4",
+        "#FFE66D",
+        "#1A535C"
+      ],
+      "font": "Comic Neue or Fredoka One",
+      "animationStyle": "dynamic"
+    },
+    "slides": [
+      {
+        "slideNumber": 1,
+        "title": "Welcome to the Adventure!",
+        "purpose": "Hook the audience with excitement.",
+        "content": [
+          "Level Up Your Future",
+          "Welcome to the TTU Tech Quest"
+        ],
+        "layout": "Hero Image",
+        "visualIdea": "A cartoon map showing the campus as a game world with treasure chests."
+      },
+      {
+        "slideNumber": 2,
+        "title": "Meet the TTU Crew",
+        "purpose": "Introduce the friendly university community.",
+        "content": [
+          "The smartest, funniest, and coolest professors",
+          "Your future best friends are waiting here"
+        ],
+        "layout": "Grid",
+        "visualIdea": "Doodle-style character illustrations of students and faculty with speech bubbles."
+      },
+      {
+        "slideNumber": 3,
+        "title": "Super-Powered Faculties",
+        "purpose": "Showcase academic departments as 'power-ups'.",
+        "content": [
+          "Engineering: Build giant robots!",
+          "IT: Hack the matrix!",
+          "Science: Create magical potions (chemistry)!"
+        ],
+        "layout": "Split Screen",
+        "visualIdea": "Icons representing each faculty styled like video game power-up icons."
+      },
+      {
+        "slideNumber": 4,
+        "title": "Cool Labs & Tech Playgrounds",
+        "purpose": "Highlight facilities as fun spaces.",
+        "content": [
+          "No boring classrooms here",
+          "High-tech labs that look like sci-fi sets"
+        ],
+        "layout": "Full-bleed photo with overlay",
+        "visualIdea": "Bright, high-contrast photos of labs with animated neon arrows pointing to cool gadgets."
+      },
+      {
+        "slideNumber": 5,
+        "title": "Campus Fun Zones",
+        "purpose": "Highlight social life and extracurriculars.",
+        "content": [
+          "Cafeteria: The fuel station",
+          "Green spaces: The pixel-perfect chill zones",
+          "Clubs: Your side-quest teams"
+        ],
+        "layout": "Collage",
+        "visualIdea": "A vibrant collage of students laughing, playing sports, and hanging out."
+      },
+      {
+        "slideNumber": 6,
+        "title": "Why TTU is the Awesome Choice",
+        "purpose": "Provide logical reasons wrapped in fun.",
+        "content": [
+          "High-score career prospects",
+          "Unlock achievements (degrees)",
+          "No pay-to-win, just hard work and fun"
+        ],
+        "layout": "List with Icons",
+        "visualIdea": "A checklist where each item is a 'Quest Achievement' badge."
+      },
+      {
+        "slideNumber": 7,
+        "title": "The Future of Tech is Fun",
+        "purpose": "Inspire the audience about their potential.",
+        "content": [
+          "Code the future",
+          "Build things that go VROOM",
+          "Be the hero of your own tech story"
+        ],
+        "layout": "Centered Text",
+        "visualIdea": "Animated rocket ship taking off from the TTU logo."
+      },
+      {
+        "slideNumber": 8,
+        "title": "Your Mission Brief",
+        "purpose": "Explain the application process simply.",
+        "content": [
+          "Step 1: Apply online (Easy mode!)",
+          "Step 2: Get accepted",
+          "Step 3: Start the game!"
+        ],
+        "layout": "Flowchart",
+        "visualIdea": "A playful, winding path graphic showing the steps to enrollment."
+      },
+      {
+        "slideNumber": 9,
+        "title": "FAQs: The Cheat Codes",
+        "purpose": "Address common concerns in a lighthearted way.",
+        "content": [
+          "Where do I eat?",
+          "Is it hard?",
+          "Can I bring my robot?"
+        ],
+        "layout": "Q&A List",
+        "visualIdea": "A 'Cheat Sheet' paper background with handwritten-style font."
+      },
+      {
+        "slideNumber": 10,
+        "title": "Join the TTU Family!",
+        "purpose": "Final Call to Action.",
+        "content": [
+          "Start your adventure today!",
+          "Visit our website",
+          "Follow us on socials"
+        ],
+        "layout": "Centered Hero",
+        "visualIdea": "A 'Start Game' button graphic that pulses on the screen."
+      }
+    ]
+  },
+  "slides": [
+    {
+      "slideNumber": 1,
+      "slideTitle": "Welcome to the Adventure!",
+      "componentName": "Slide1",
+      "code": "<style>@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-20px)}}.float{animation:float 4s ease-in-out infinite}.bg-pattern{background-image:radial-gradient(#4ECDC4 1px,transparent 1px);background-size:40px 40px}</style><div class='w-full h-full relative overflow-hidden bg-gradient-to-br from-[#1A535C] to-[#0d2a2f] p-12 flex flex-col justify-center items-center text-center'> <div class='absolute inset-0 bg-pattern opacity-10'></div> <div class='relative z-10 flex flex-col items-center animate-fade-in'> <div class='w-32 h-32 bg-[#FFD700] rounded-3xl rotate-12 mb-8 flex items-center justify-center shadow-[0_0_50px_rgba(255,215,0,0.5)]'> <svg viewBox='0 0 24 24' class='w-16 h-16 text-[#1A535C]'><path fill='currentColor' d='M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5'/></svg> </div> <h1 class='text-6xl font-black text-transparent bg-clip-text bg-gradient-to-r from-[#FFD700] to-[#FF6B6B] tracking-tight mb-4'>Welcome to the Adventure!</h1> <h2 class='text-3xl text-white font-bold mb-2'>Level Up Your Future</h2> <p class='text-xl text-[#4ECDC4] font-medium'>Welcome to the TTU Tech Quest</p> <div class='mt-12 flex gap-4'> <div class='px-8 py-3 bg-[#FF6B6B] rounded-full text-white font-bold shadow-lg hover:scale-105 transition-transform cursor-pointer'>Start Game</div> <div class='px-8 py-3 bg-white/10 backdrop-blur-md rounded-full text-white font-medium border border-white/20'>View Quest Log</div> </div> </div> <div class='absolute bottom-10 left-10 float'> <div class='w-24 h-24 bg-[#FF6B6B] rounded-full opacity-20'></div> </div> <div class='absolute top-20 right-20 float' style='animation-delay:1s'> <div class='w-16 h-16 bg-[#4ECDC4] rounded-lg rotate-45 opacity-30'></div> </div></div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 2,
+      "slideTitle": "Meet the TTU Crew",
+      "componentName": "Slide2",
+      "code": "<style>@keyframes bounce-slow{0%,100%{transform:translateY(0)}50%{transform:translateY(-15px)}}.bounce-slow{animation:bounce-slow 3s ease-in-out infinite}.doodle-box{border:4px solid #1A535C;box-shadow:8px 8px 0px #1A535C}</style><div class='w-full h-full relative overflow-hidden bg-[#F7FFF7] p-12 flex flex-col'> <div class='absolute inset-0 opacity-[0.03]' style='background-image:radial-gradient(#1A535C 2px,transparent 2px);background-size:30px 30px'></div> <header class='mb-10'> <h2 class='text-4xl font-black text-[#1A535C] tracking-tight border-b-4 border-[#FF6B6B] inline-block'>Level 02: Meet the Crew</h2> </header> <div class='grid grid-cols-2 gap-12 flex-grow'> <div class='doodle-box bg-[#FFD700] p-8 rounded-3xl flex flex-col items-center text-center rotate-[-2deg] hover:rotate-0 transition-transform'> <div class='w-24 h-24 bg-white rounded-full mb-6 flex items-center justify-center text-4xl'>🎓</div> <h3 class='text-2xl font-bold text-[#1A535C] mb-4'>The Legend Mentors</h3> <p class='text-lg text-[#1A535C]/80'>The smartest, funniest, and coolest professors who turn complex code into epic stories.</p> </div> <div class='doodle-box bg-[#4ECDC4] p-8 rounded-3xl flex flex-col items-center text-center rotate-[2deg] hover:rotate-0 transition-transform'> <div class='w-24 h-24 bg-white rounded-full mb-6 flex items-center justify-center text-4xl'>🚀</div> <h3 class='text-2xl font-bold text-[#1A535C] mb-4'>Your Squad</h3> <p class='text-lg text-[#1A535C]/80'>Your future best friends and quest partners are already gathering at the campus forge.</p> </div> </div> <div class='absolute bottom-12 right-12 bounce-slow'> <svg width='120' height='120' viewBox='0 0 24 24' fill='#FF6B6B'><path d='M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-1-13h2v6h-2zm0 8h2v2h-2z'/></svg> </div></div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 3,
+      "slideTitle": "Super-Powered Faculties",
+      "componentName": "Slide3",
+      "code": "<style>@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-20px)}}.float{animation:float 4s ease-in-out infinite}.power-card{border:4px solid #1A535C;box-shadow:10px 10px 0px #1A535C;transition:all 0.3s ease}.power-card:hover{transform:translate(-5px,-5px);box-shadow:15px 15px 0px #1A535C}</style><div class='w-full h-full relative overflow-hidden bg-[#F7FFF7] p-12 flex flex-col'> <div class='absolute inset-0 opacity-[0.05]' style='background-image:radial-gradient(#1A535C 2px,transparent 2px);background-size:40px 40px'></div> <header class='mb-8'> <h2 class='text-5xl font-black text-[#1A535C] tracking-tight'>Level 03: <span class='text-[#FF6B6B]'>Super-Powered Faculties</span></h2> <p class='text-xl text-[#1A535C]/70 mt-2'>Select your class and unlock unique abilities to dominate the campus quest.</p> </header> <div class='grid grid-cols-3 gap-8 flex-grow'> <div class='power-card bg-[#FFD700] rounded-3xl p-6 flex flex-col items-center text-center'> <div class='w-24 h-24 bg-white rounded-2xl mb-6 flex items-center justify-center text-5xl border-4 border-[#1A535C]'>⚙️</div> <h3 class='text-2xl font-black text-[#1A535C] mb-2'>Engineering</h3> <p class='text-base font-bold text-[#1A535C]/80'>Build giant robots and master the art of mechanical dominance.</p> </div> <div class='power-card bg-[#4ECDC4] rounded-3xl p-6 flex flex-col items-center text-center'> <div class='w-24 h-24 bg-white rounded-2xl mb-6 flex items-center justify-center text-5xl border-4 border-[#1A535C]'>💻</div> <h3 class='text-2xl font-black text-[#1A535C] mb-2'>IT</h3> <p class='text-base font-bold text-[#1A535C]/80'>Hack the matrix and write the code that changes the world.</p> </div> <div class='power-card bg-[#FF6B6B] rounded-3xl p-6 flex flex-col items-center text-center'> <div class='w-24 h-24 bg-white rounded-2xl mb-6 flex items-center justify-center text-5xl border-4 border-[#1A535C]'>🧪</div> <h3 class='text-2xl font-black text-[#1A535C] mb-2'>Science</h3> <p class='text-base font-bold text-[#1A535C]/80'>Create magical potions and uncover the secrets of the elements.</p> </div> </div> <div class='absolute bottom-10 left-10 float'> <svg width='80' height='80' viewBox='0 0 24 24' fill='#1A535C'><path d='M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5'/></svg> </div></div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 4,
+      "slideTitle": "Cool Labs & Tech Playgrounds",
+      "componentName": "Slide4",
+      "code": "<style>@keyframes pulse-ring{0%{transform:scale(0.8);opacity:1}100%{transform:scale(1.5);opacity:0}}.neon-glow{box-shadow:0 0 20px #4ECDC4}</style><div class='w-full h-full relative overflow-hidden bg-[#1A535C] p-12 flex flex-col text-white'><div class='absolute inset-0 opacity-10' style='background-image:linear-gradient(45deg,#4ECDC4 25%,transparent 25%,transparent 50%,#4ECDC4 50%,#4ECDC4 75%,transparent 75%,transparent);background-size:60px 60px'></div><header class='mb-10 relative z-10'><h2 class='text-5xl font-black tracking-tight'>Level 04: <span class='text-[#FFD700]'>Tech Playgrounds</span></h2><p class='text-xl text-white/80 mt-2'>Forget dusty desks—step into our high-octane innovation zones.</p></header><div class='grid grid-cols-2 gap-12 flex-grow relative z-10'><div class='bg-white/10 backdrop-blur-md rounded-3xl p-8 border-2 border-white/20 flex flex-col justify-center'><h3 class='text-3xl font-black text-[#FF6B6B] mb-4'>No Boring Classrooms</h3><p class='text-xl font-medium leading-relaxed'>We've traded lecture halls for collaborative hubs. Think open-plan maker spaces, ergonomic design pods, and 24/7 access to the tools you need to build your legacy.</p></div><div class='relative flex items-center justify-center'><div class='w-full h-64 bg-[#4ECDC4] rounded-3xl neon-glow flex items-center justify-center transform rotate-3 shadow-2xl'><span class='text-9xl'>🚀</span></div><div class='absolute -top-6 -right-6 animate-bounce bg-[#FFD700] text-[#1A535C] font-black p-4 rounded-full shadow-lg'>SCI-FI MODE</div></div></div><div class='absolute bottom-10 right-10 flex gap-4'><div class='w-12 h-12 rounded-full border-4 border-[#FF6B6B] animate-pulse'></div><div class='w-12 h-12 rounded-full bg-[#FF6B6B]'></div></div></div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 5,
+      "slideTitle": "Campus Fun Zones",
+      "componentName": "Slide5",
+      "code": "<style>@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-20px)}}.float-div{animation:float 3s ease-in-out infinite}.zone-card{transition:all 0.3s ease;border:3px solid rgba(255,255,255,0.2)} .zone-card:hover{transform:scale(1.05);border-color:#FFD700}</style><div class='w-full h-full relative overflow-hidden bg-[#1A535C] p-12 flex flex-col text-white'><div class='absolute inset-0 opacity-10' style='background-image:radial-gradient(#FFD700 1px,transparent 1px);background-size:40px 40px'></div><header class='mb-8 relative z-10'><h2 class='text-5xl font-black tracking-tight'>Level 05: <span class='text-[#FF6B6B]'>Campus Fun Zones</span></h2><p class='text-xl text-white/80 mt-2'>Life is a game—make sure you're playing with the best team.</p></header><div class='grid grid-cols-3 gap-8 flex-grow relative z-10'><div class='zone-card bg-white/10 backdrop-blur-lg rounded-3xl p-6 flex flex-col items-center text-center float-div'><div class='text-7xl mb-4'>🍕</div><h3 class='text-2xl font-black text-[#FFE66D]'>Cafeteria</h3><p class='mt-2 text-lg'>The ultimate fuel station. Recharge your energy and swap strategies with fellow players.</p></div><div class='zone-card bg-white/10 backdrop-blur-lg rounded-3xl p-6 flex flex-col items-center text-center float-div' style='animation-delay:0.5s'><div class='text-7xl mb-4'>🌳</div><h3 class='text-2xl font-black text-[#4ECDC4]'>Green Spaces</h3><p class='mt-2 text-lg'>Pixel-perfect chill zones. The ideal spot to level up your mental stats in the sunlight.</p></div><div class='zone-card bg-white/10 backdrop-blur-lg rounded-3xl p-6 flex flex-col items-center text-center float-div' style='animation-delay:1s'><div class='text-7xl mb-4'>🎮</div><h3 class='text-2xl font-black text-[#FF6B6B]'>Side-Quest Clubs</h3><p class='mt-2 text-lg'>Join your guild! From robotics to debate, find your people and unlock new achievements.</p></div></div><div class='absolute bottom-8 left-12 flex items-center gap-4'><div class='w-3 h-3 rounded-full bg-[#FFD700]'></div><div class='w-3 h-3 rounded-full bg-[#4ECDC4]'></div><div class='w-3 h-3 rounded-full bg-[#FF6B6B]'></div><span class='text-sm uppercase tracking-widest opacity-50'>Social Stats: Maxed Out</span></div></div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 6,
+      "slideTitle": "Why TTU is the Awesome Choice",
+      "componentName": "Slide6",
+      "code": "<style>@keyframes pulse-glow{0%,100%{box-shadow:0 0 20px rgba(255,215,0,0.3)}50%{box-shadow:0 0 40px rgba(255,215,0,0.6)}}.badge-glow{animation:pulse-glow 2s infinite}.quest-item{transition:all 0.4s cubic-bezier(0.175,0.885,0.32,1.275)}.quest-item:hover{transform:translateX(20px)}</style><div class='w-full h-full relative overflow-hidden bg-[#1A535C] p-12 flex flex-col text-white'><div class='absolute top-0 right-0 w-96 h-96 bg-[#FF6B6B] rounded-full blur-[120px] opacity-20'></div><header class='mb-12 relative z-10'><h2 class='text-5xl font-black tracking-tight'>Level 06: <span class='text-[#FFE66D]'>The Awesome Choice</span></h2><p class='text-xl text-white/70 mt-2'>Why TTU is the ultimate base for your progression.</p></header><div class='flex flex-col gap-6 relative z-10'><div class='quest-item bg-white/5 border-l-8 border-[#FFD700] rounded-r-2xl p-6 flex items-center gap-8 backdrop-blur-md'><div class='text-6xl badge-glow bg-[#FFD700]/20 p-4 rounded-2xl'>🚀</div><div><h3 class='text-3xl font-black text-[#FFD700]'>High-Score Career Prospects</h3><p class='text-lg text-white/90'>Our graduates grind for the best loot: top-tier jobs and industry-leading roles.</p></div></div><div class='quest-item bg-white/5 border-l-8 border-[#4ECDC4] rounded-r-2xl p-6 flex items-center gap-8 backdrop-blur-md'><div class='text-6xl badge-glow bg-[#4ECDC4]/20 p-4 rounded-2xl'>🏆</div><div><h3 class='text-3xl font-black text-[#4ECDC4]'>Unlock Achievements</h3><p class='text-lg text-white/90'>Every credit earned is a skill point. Graduate with a legendary status certificate.</p></div></div><div class='quest-item bg-white/5 border-l-8 border-[#FF6B6B] rounded-r-2xl p-6 flex items-center gap-8 backdrop-blur-md'><div class='text-6xl badge-glow bg-[#FF6B6B]/20 p-4 rounded-2xl'>🛡️</div><div><h3 class='text-3xl font-black text-[#FF6B6B]'>No Pay-to-Win</h3><p class='text-lg text-white/90'>Pure skill-based progression. Your success is built on hard work and legit talent.</p></div></div></div><div class='absolute bottom-10 right-12 text-right'><div class='text-sm uppercase tracking-widest text-[#FFD700]'>Objective Status</div><div class='text-4xl font-black'>QUEST: ACCEPTED</div></div></div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 7,
+      "slideTitle": "The Future of Tech is Fun",
+      "componentName": "Slide7",
+      "code": "<style>@keyframes launch{0%{transform:translateY(0) rotate(0deg)}50%{transform:translateY(-50px) rotate(-5deg)}100%{transform:translateY(-100px) rotate(0deg)}}.rocket-animate{animation:launch 3s ease-in-out infinite alternate}</style><div class='w-full h-full relative overflow-hidden bg-[#1A535C] p-12 flex flex-col items-center justify-center text-white'><div class='absolute bottom-0 left-0 w-full h-1/2 bg-gradient-to-t from-[#4ECDC4]/20 to-transparent'></div><div class='absolute top-20 right-20 w-32 h-32 border-4 border-[#FFD700] rounded-full opacity-20'></div><div class='relative z-10 flex flex-col items-center text-center space-y-8'><div class='rocket-animate text-[120px]'>🚀</div><h1 class='text-6xl font-black tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-[#FFD700] to-[#FF6B6B]'>The Future is Yours to Code</h1><div class='flex gap-12 mt-8'><div class='flex flex-col items-center gap-2'><div class='w-20 h-20 bg-[#4ECDC4]/20 rounded-2xl flex items-center justify-center text-4xl'>💻</div><p class='font-bold text-xl'>Code the Future</p></div><div class='flex flex-col items-center gap-2'><div class='w-20 h-20 bg-[#FFD700]/20 rounded-2xl flex items-center justify-center text-4xl'>🏎️</div><p class='font-bold text-xl'>Build Things that VROOM</p></div><div class='flex flex-col items-center gap-2'><div class='w-20 h-20 bg-[#FF6B6B]/20 rounded-2xl flex items-center justify-center text-4xl'>✨</div><p class='font-bold text-xl'>Be the Tech Hero</p></div></div><div class='mt-12 p-6 bg-white/10 backdrop-blur-md rounded-3xl border border-white/20 max-w-2xl'><p class='text-2xl italic text-[#FFE66D]'>\"At Tafila Technical University, your imagination is the only limit to your engine.\"</p></div></div><div class='absolute bottom-8 text-white/40 text-sm tracking-widest uppercase'>Level 07: Launch Protocol Initiated</div></div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 8,
+      "slideTitle": "Your Mission Brief",
+      "componentName": "Slide8",
+      "code": "<style>@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-20px)}}.float-item{animation:float 3s ease-in-out infinite}.path-line{stroke-dasharray:10;animation:dash 20s linear infinite}@keyframes dash{to{stroke-dashoffset:-1000}}</style><div class='w-full h-full relative overflow-hidden bg-[#1A535C] p-12 flex flex-col justify-between'><div class='absolute top-0 left-0 w-full h-full opacity-10' style='background-image:radial-gradient(#FFD700 1px, transparent 1px);background-size:40px 40px'></div><div class='relative z-10'><h2 class='text-white/60 text-lg uppercase tracking-widest font-bold'>Level 08: Initialization</h2><h1 class='text-5xl font-black text-white tracking-tight mt-2'>Your Mission Brief</h1></div><div class='relative z-10 flex justify-between items-center px-12 mt-10'><div class='float-item flex flex-col items-center bg-white/10 backdrop-blur-lg p-8 rounded-3xl border-2 border-[#FFD700] w-64'><div class='text-6xl mb-4'>📝</div><h3 class='text-2xl font-bold text-[#FFD700]'>Step 1</h3><p class='text-white text-center mt-2'>Apply Online<br><span class='text-sm opacity-70'>(Easy Mode!)</span></p></div><div class='flex-1 h-1 bg-[#4ECDC4]/30 mx-4 relative'><div class='absolute -top-3 left-0 w-6 h-6 rounded-full bg-[#4ECDC4] animate-pulse'></div></div><div class='float-item flex flex-col items-center bg-white/10 backdrop-blur-lg p-8 rounded-3xl border-2 border-[#FF6B6B] w-64' style='animation-delay:0.5s'><div class='text-6xl mb-4'>✅</div><h3 class='text-2xl font-bold text-[#FF6B6B]'>Step 2</h3><p class='text-white text-center mt-2'>Get Accepted<br><span class='text-sm opacity-70'>(Level Up!)</span></p></div><div class='flex-1 h-1 bg-[#4ECDC4]/30 mx-4'></div><div class='float-item flex flex-col items-center bg-white/10 backdrop-blur-lg p-8 rounded-3xl border-2 border-[#4ECDC4] w-64' style='animation-delay:1s'><div class='text-6xl mb-4'>🚀</div><h3 class='text-2xl font-bold text-[#4ECDC4]'>Step 3</h3><p class='text-white text-center mt-2'>Start Game<br><span class='text-sm opacity-70'>(Hero Mode!)</span></p></div></div><div class='relative z-10 bg-[#FFD700] text-[#1A535C] p-6 rounded-2xl font-bold text-center text-xl shadow-2xl mt-8'>Ready to join the TTU squad? Your adventure begins with just one click!</div></div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 9,
+      "slideTitle": "FAQs: The Cheat Codes",
+      "componentName": "Slide9",
+      "code": "<style>@keyframes rotate{0%{transform:rotate(-1deg)}50%{transform:rotate(1deg)}100%{transform:rotate(-1deg)}}.paper{animation:rotate 4s ease-in-out infinite}.handwritten{font-family:'Comic Sans MS', cursive, sans-serif}</style><div class='w-full h-full relative overflow-hidden bg-[#FF6B6B] p-12 flex flex-col'><div class='absolute top-0 left-0 w-full h-full' style='background:repeating-linear-gradient(0deg,transparent,transparent 39px,#FFD700 40px)'></div><div class='relative z-10'><h2 class='text-[#1A535C]/70 text-lg uppercase tracking-widest font-bold'>Level 09: Knowledge Drop</h2><h1 class='text-5xl font-black text-white tracking-tight mt-2'>FAQs: The Cheat Codes</h1></div><div class='relative z-10 mt-10 grid grid-cols-1 gap-6 max-w-4xl mx-auto paper bg-[#FFFFF0] p-10 rounded-sm shadow-2xl border-l-8 border-[#1A535C]'><div class='flex items-start gap-6 border-b border-dashed border-gray-300 pb-6'><div class='text-4xl'>🍔</div><div><h3 class='text-2xl font-bold handwritten text-[#1A535C]'>Where do I eat?</h3><p class='text-gray-600 mt-1 handwritten'>Our campus cafes are legendary! From quick energy snacks to full power-up meals, the cafeteria is the ultimate guild meeting spot.</p></div></div><div class='flex items-start gap-6 border-b border-dashed border-gray-300 pb-6'><div class='text-4xl'>📈</div><div><h3 class='text-2xl font-bold handwritten text-[#1A535C]'>Is it hard?</h3><p class='text-gray-600 mt-1 handwritten'>It's a challenge, not a grind! Our professors are like expert NPCs here to guide your skill-tree progression through hands-on quests.</p></div></div><div class='flex items-start gap-6'><div class='text-4xl'>🤖</div><div><h3 class='text-2xl font-bold handwritten text-[#1A535C]'>Can I bring my robot?</h3><p class='text-gray-600 mt-1 handwritten'>If it fits in the labs, it joins the party! We encourage all mechanical sidekicks to assist in your engineering adventures.</p></div></div></div><div class='relative z-10 mt-auto text-center text-[#1A535C] font-bold opacity-60'>Still have questions? Check the Help Desk portal!</div></div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 10,
+      "slideTitle": "Join the TTU Family!",
+      "componentName": "Slide10",
+      "code": "<style>@keyframes pulse-glow{0%{transform:scale(1);box-shadow:0 0 0 0 rgba(255,215,0,0.7)}70%{transform:scale(1.05);box-shadow:0 0 0 20px rgba(255,215,0,0)}100%{transform:scale(1);box-shadow:0 0 0 0 rgba(255,215,0,0)}}.start-btn{animation:pulse-glow 2s infinite}</style><div class='w-full h-full relative overflow-hidden bg-[#4ECDC4] p-12 flex flex-col items-center justify-center text-center'><div class='absolute inset-0 opacity-10' style='background-image:radial-gradient(#FFF 2px,transparent 2px);background-size:40px 40px'></div><div class='relative z-10 w-full max-w-2xl'><h2 class='text-[#1A535C] font-bold text-xl uppercase tracking-[0.2em] mb-4'>Final Level: The Epilogue</h2><h1 class='text-6xl font-black text-white tracking-tighter mb-8'>Ready to Start Your <br/>Adventure?</h1><div class='bg-white rounded-3xl p-10 shadow-2xl border-4 border-[#1A535C] transform rotate-1'><div class='flex flex-col gap-6'><div class='text-lg font-bold text-[#1A535C]'>🚀 Visit our website: www.ttu.edu.jo</div>\r\n<div class='text-lg font-bold text-[#1A535C]'>📱 Follow us for daily quests: @TafilaTechUni\r\n</div>\r\n<div class='mt-8'><button class='start-btn bg-[#FF6B6B] text-white text-3xl font-black py-6 px-12 rounded-full border-b-8 border-[#1A535C] hover:bg-[#ff5252] transition-all'>START GAME NOW!</button></div></div></div></div><div class='absolute bottom-10 left-10 text-[#1A535C]/50 font-bold'>Level 10 / 10</div></div>\r\n\r\n\r\n\r\n\r\n",
+      "status": "approved"
+    }
+  ],
+  "currentStep": "preview"
+}

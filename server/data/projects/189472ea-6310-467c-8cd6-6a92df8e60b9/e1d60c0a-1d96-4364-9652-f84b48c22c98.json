@@ -1,0 +1,256 @@
+{
+  "id": "e1d60c0a-1d96-4364-9652-f84b48c22c98",
+  "name": "Hidden Wonders: An Immersive Journey into Marine Life",
+  "createdAt": 1786415786683,
+  "updatedAt": 1786418182545,
+  "chatHistory": [
+    {
+      "role": "user",
+      "content": "write about sea",
+      "id": "a367f2b4-e8af-4004-8c16-224a964d9f41",
+      "timestamp": 1786415797546
+    },
+    {
+      "role": "assistant",
+      "content": "I'm sorry, I encountered an error. Please try again.",
+      "id": "0a2045f6-613d-42f8-beac-5576f8bca90b",
+      "timestamp": 1786415833420
+    },
+    {
+      "role": "user",
+      "content": "write about sea",
+      "id": "5cdb361b-957b-4135-a1e8-2c85156bf328",
+      "timestamp": 1786415894803
+    },
+    {
+      "role": "assistant",
+      "content": "Hello! I am your professional presentation consultant. I see you've provided a very broad starting point: **\"the sea.\"**\n\nTo transform this topic into a high-impact, professional presentation, I need to narrow down the scope and understand your vision. Let's start with the foundation:\n\n1. **What is the specific topic or angle?** (e.g., Marine Biology, The History of Maritime Exploration, Ocean Conservation/Climate Change, or perhaps the Economic Importance of Shipping?)\n2. **Who is your target audience?** (e.g., Students, corporate executives, scientific experts, or a general public audience?)\n\nOnce I have these details, we can move on to your goals and visual style!",
+      "id": "82537788-4488-4947-a879-4047e712ae78",
+      "timestamp": 1786415901790
+    },
+    {
+      "role": "user",
+      "content": "Marine Biology and the audience is public audience",
+      "id": "0db0ba88-1490-4ce8-ac55-cbc11a30eea1",
+      "timestamp": 1786415951694
+    },
+    {
+      "role": "assistant",
+      "content": "That sounds like a fascinating subject! **Marine Biology** is a visually rich topic that works beautifully with a public audience.\n\nTo help me structure the flow and depth of the content, please answer the following:\n\n1. **What is the primary goal of this presentation?** (e.g., To educate them on specific ecosystems, to advocate for ocean conservation, or simply to spark wonder and curiosity about sea life?)\n2. **What is your preferred slide count and tone?** (e.g., A short, punchy 5-10 slide deck with an *inspiring* tone, or a more detailed 20-slide presentation with an *educational/storytelling* tone?)",
+      "id": "73f65b35-b7d6-478e-8289-4e1ea236a57e",
+      "timestamp": 1786415958594
+    },
+    {
+      "role": "user",
+      "content": "the goal is simply to spark wonder and curiosity about sea life and make it 7 slides",
+      "id": "6a53922b-44fc-4e05-a01e-41bc2d97c791",
+      "timestamp": 1786416007700
+    },
+    {
+      "role": "assistant",
+      "content": "Understood. A **7-slide deck** focused on **sparking wonder and curiosity** for a **public audience** is a wonderful brief. We should aim for high-impact imagery and minimal text to let the beauty of marine life speak for itself.\n\nTo finalize the blueprint for your presentation, I have just two more questions:\n\n1.  **What is your preferred visual style?** (e.g., **Cinematic & Immersive** with full-bleed high-definition photos, or **Minimalist & Clean** with lots of white space and elegant typography?)\n2.  **Do you have specific \"Key Points\" or creatures you want to highlight?** (e.g., Deep-sea creatures, coral reefs, majestic whales, or perhaps a \"hidden wonders\" theme?)\n\nOnce you provide these, I will outline your full presentation structure, including the required sections and a call to action!",
+      "id": "e607300c-d0d4-4f9d-a281-28b4bb8b9362",
+      "timestamp": 1786416015523
+    },
+    {
+      "role": "user",
+      "content": "visual style is Cinematic & Immersive with full-bleed high-definition photos and Key Points is hidden wonders",
+      "id": "518e37d2-b44f-43c0-beb3-dece5e151646",
+      "timestamp": 1786416077378
+    },
+    {
+      "role": "assistant",
+      "content": "Thank you! We have a very clear vision now: a **cinematic, immersive experience** designed to evoke awe through the lens of **\"Hidden Wonders.\"** \n\nWith a 7-slide limit and a focus on high-definition, full-bleed imagery, we are moving toward a \"visual storytelling\" approach rather than a data-heavy lecture.\n\nTo wrap up our planning, I have my final two questions:\n\n1. **Are there any \"Required Sections\" you want to ensure are included?** (e.g., An \"Introduction to the Deep,\" a \"Comparison of Surface vs. Abyss,\" or perhaps a \"Did You Know?\" trivia slide?)\n2. **What is your desired Call to Action?** (Since we are sparking curiosity, do you want them to *visit an aquarium*, *support a conservation charity*, or simply *keep exploring the wonders of the ocean* through books/media?)\n\n**Once you answer these, I will provide your complete presentation blueprint!**",
+      "id": "488f263e-d158-4de2-b7d1-d97694390c22",
+      "timestamp": 1786416093165
+    }
+  ],
+  "clientBrief": {
+    "projectTitle": "Hidden Wonders: An Immersive Journey into Marine Life",
+    "clientName": "Unknown",
+    "companyName": "Unknown",
+    "topic": "Marine Biology",
+    "audience": "General Public",
+    "goal": "To spark wonder and curiosity about sea life",
+    "slideCount": 7,
+    "tone": "inspirational",
+    "visualStyle": "Cinematic & Immersive",
+    "colors": [
+      "#001219",
+      "#005F73",
+      "#0A9396",
+      "#94D2BD",
+      "#E9D8A6"
+    ],
+    "keyPoints": [
+      "Hidden wonders of the ocean",
+      "Visual storytelling through high-definition imagery",
+      "Deep-sea mysteries"
+    ],
+    "requiredSections": [
+      "Introduction to the Deep",
+      "Comparison of Surface vs. Abyss",
+      "Did You Know? Trivia"
+    ],
+    "callToAction": "Keep exploring the wonders of the ocean through books and media"
+  },
+  "presentationPlan": {
+    "title": "Hidden Wonders: An Immersive Journey into Marine Life",
+    "theme": "Cinematic & Immersive, using deep navy, teal, bright teal, and warm sand accents to evoke ocean depth and mystery, with elegant restraint and dynamic visual storytelling.",
+    "style": {
+      "colors": [
+        "#001219",
+        "#005F73",
+        "#0A9396",
+        "#E9D8A6"
+      ],
+      "font": "Cinzel & Sora",
+      "animationStyle": "smooth"
+    },
+    "slides": [
+      {
+        "slideNumber": 1,
+        "title": "Hidden Wonders",
+        "purpose": "Introduce the project and capture attention with a striking visual hook.",
+        "content": [
+          "Hidden Wonders: An Immersive Journey into Marine Life",
+          "Explore the unseen marvels beneath the waves"
+        ],
+        "layout": "center-hero",
+        "visualIdea": "Full‑screen cinematic photograph of a deep‑sea vista with a subtle teal gradient overlay; title in Cinzel, subtitle in Sora, centered."
+      },
+      {
+        "slideNumber": 2,
+        "title": "Introduction to the Deep",
+        "purpose": "Set the stage by highlighting the ocean's vastness and the invitation to explore.",
+        "content": [
+          "The ocean covers 71% of Earth’s surface",
+          "A world of unseen marvels awaits",
+          "Join us on a journey of discovery"
+        ],
+        "layout": "split-screen",
+        "visualIdea": "Left side: dark navy background with white text; right side: high‑definition image of a vibrant coral reef with a teal tint. A thin teal line separates the sections."
+      },
+      {
+        "slideNumber": 3,
+        "title": "Visual Storytelling Through HD Imagery",
+        "purpose": "Emphasize the power of high‑definition visuals to convey wonder.",
+        "content": [
+          "HD footage reveals minute details",
+          "Color palette mirrors oceanic hues",
+          "Immersion through sight"
+        ],
+        "layout": "3-column-grid",
+        "visualIdea": "Three vertical panels each showcasing a different marine scene (coral, deep‑sea creature, surface wave) with bold image fills, teal accent lines, and concise captions in Sora."
+      },
+      {
+        "slideNumber": 4,
+        "title": "Surface vs. Abyss",
+        "purpose": "Contrast the familiar surface environment with the mysterious abyss.",
+        "content": [
+          "Surface: sunlit, familiar, bustling life",
+          "Abyss: dark, high pressure, alien life",
+          "Key differences: light, pressure, biodiversity"
+        ],
+        "layout": "offset-asymmetric",
+        "visualIdea": "Left side: bright surface photo with warm sand overlay; right side: deep‑sea darkness with teal glow. A vertical teal bar runs between them, title centered at top."
+      },
+      {
+        "slideNumber": 5,
+        "title": "Deep‑Sea Mysteries",
+        "purpose": "Spark curiosity about the hidden wonders of the abyss.",
+        "content": [
+          "Bioluminescent organisms",
+          "Giant squid and colossal jellyfish",
+          "Hydrothermal vents and cold seeps"
+        ],
+        "layout": "center-hero",
+        "visualIdea": "Dominant image of a glowing deep‑sea creature against a navy background, with teal neon outlines; title in Cinzel, subtle animated glow effect."
+      },
+      {
+        "slideNumber": 6,
+        "title": "Did You Know? Trivia",
+        "purpose": "Delight the audience with surprising facts that reinforce wonder.",
+        "content": [
+          "The blue whale’s heart is the size of a car",
+          "Mantis shrimp see 12 color channels",
+          "The Mariana Trench is deeper than Mt. Everest"
+        ],
+        "layout": "two-column",
+        "visualIdea": "Left column: icons in warm sand with teal accents; right column: supporting high‑definition image (e.g., whale, shrimp, trench) with a soft vignette."
+      },
+      {
+        "slideNumber": 7,
+        "title": "Keep Exploring",
+        "purpose": "Inspire continued curiosity and action beyond the presentation.",
+        "content": [
+          "Read marine literature and documentaries",
+          "Support ocean conservation efforts",
+          "Share the wonder with others"
+        ],
+        "layout": "centered-text",
+        "visualIdea": "Gentle wave pattern background in warm sand, teal accent border, title in Cinzel, call‑to‑action text in Sora, subtle animation of drifting particles."
+      }
+    ]
+  },
+  "slides": [
+    {
+      "slideNumber": 1,
+      "slideTitle": "Hidden Wonders",
+      "componentName": "Slide1",
+      "code": "<div class='w-full h-full relative overflow-hidden p-10' style='background:linear-gradient(180deg,#001219,#005F73,#0A9396,#E9D8A6);'>\n  <style>\n    @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Sora:wght@400&display=swap');\n    .font-display{font-family:'Cinzel',serif;}\n    .font-body{font-family:'Sora',sans-serif;}\n  </style>\n  <div class='w-full h-full flex items-center justify-center text-center'>\n    <div class='max-w-3xl'>\n      <h1 class='font-display text-5xl text-white mb-4 animate-fade-in' style='animation-delay:200ms'>Hidden Wonders</h1>\n      <p class='font-body text-lg text-white/90 animate-slide-up' style='animation-delay:400ms'>Explore the unseen marvels beneath the waves</p>\n    </div>\n  </div>\n  <div class='absolute bottom-4 left-4 text-white/70 text-sm'>Slide 1 of 7</div>\n</div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 2,
+      "slideTitle": "Introduction to the Deep",
+      "componentName": "Slide2",
+      "code": "<div class='w-full h-full relative overflow-hidden p-10' style='background:linear-gradient(180deg,#001219,#005F73,#0A9396,#E9D8A6);'>\n  <style>\n    @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Sora:wght@400&display=swap');\n    .font-display{font-family:'Cinzel',serif;}\n    .font-body{font-family:'Sora',sans-serif;}\n  </style>\n  <div class='flex h-full'>\n    <div class='w-1/2 flex flex-col justify-center items-start pr-12'>\n      <h1 class='font-display text-5xl text-white mb-4 animate-fade-in' style='animation-delay:200ms'>Introduction to the Deep</h1>\n      <ul class='font-body text-lg text-white/90 animate-slide-up' style='animation-delay:400ms'>\n        <li>The ocean covers 71% of Earth’s surface</li>\n        <li>A world of unseen marvels awaits</li>\n        <li>Join us on a journey of discovery</li>\n      </ul>\n    </div>\n    <div class='w-px bg-teal-400 h-full'></div>\n    <div class='w-1/2 relative'>\n      <div class='w-full h-full bg-gradient-to-b from-teal-300 to-teal-600'></div>\n      <div class='absolute inset-0 bg-gradient-to-b from-transparent to-teal-600/50'></div>\n    </div>\n  </div>\n  <div class='absolute bottom-4 left-4 text-white/70 text-sm'>Slide 2 of 7</div>\n</div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 3,
+      "slideTitle": "Visual Storytelling Through HD Imagery",
+      "componentName": "Slide3",
+      "code": "<div class='w-full h-full relative overflow-hidden p-10' style='background:linear-gradient(180deg,#001219,#005F73,#0A9396,#E9D8A6);'> <style> @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Sora:wght@400&display=swap'); .font-display{font-family:'Cinzel',serif;} .font-body{font-family:'Sora',sans-serif;} </style> <div class='flex flex-col h-full'> <div class='flex justify-between items-center mb-8'> <h1 class='font-display text-5xl text-white animate-fade-in' style='animation-delay:200ms'>Visual Storytelling Through HD Imagery</h1> </div> <div class='grid grid-cols-3 gap-6'> <div class='relative h-64 rounded-lg overflow-hidden shadow-xl shadow-teal-900/5 animate-fade-in' style='animation-delay:600ms; background:linear-gradient(135deg,#E9D8A6,#C67B5C);'> <div class='absolute inset-0 bg-white/20'></div> <div class='absolute bottom-4 left-4 right-4 bg-white/80 backdrop-blur-sm rounded p-2 text-sm font-body text-slate-900'>Coral Reef</div> </div> <div class='relative h-64 rounded-lg overflow-hidden shadow-xl shadow-teal-900/5 animate-fade-in' style='animation-delay:800ms; background:linear-gradient(135deg,#001219,#005F73);'> <div class='absolute inset-0 bg-white/20'></div> <div class='absolute bottom-4 left-4 right-4 bg-white/80 backdrop-blur-sm rounded p-2 text-sm font-body text-slate-900'>Deep Sea Creature</div> </div> <div class='relative h-64 rounded-lg overflow-hidden shadow-xl shadow-teal-900/5 animate-fade-in' style='animation-delay:1000ms; background:linear-gradient(135deg,#0A9396,#E9D8A6);'> <svg class='absolute inset-0 w-full h-full' viewBox='0 0 100 100' fill='none' xmlns='http://www.w3.org/2000/svg'> <path d='M0,50 C25,30 75,70 100,50' stroke='#FFFFFF' stroke-width='2' fill='none'></path> </svg> <div class='absolute inset-0 bg-white/20'></div> <div class='absolute bottom-4 left-4 right-4 bg-white/80 backdrop-blur-sm rounded p-2 text-sm font-body text-slate-900'>Surface Wave</div> </div> </div> <ul class='font-body text-lg text-white/90 mt-8 animate-slide-up' style='animation-delay:1200ms'> <li>HD footage reveals minute details</li> <li>Color palette mirrors oceanic hues</li> <li>Immersion through sight</li> </ul> </div> <div class='absolute bottom-4 left-4 text-white/70 text-sm'>Slide 3 of 7</div> </div>",
+      "status": "approved",
+      "issues": [
+        "SVG attributes use double quotes which will break JSON parsing when the HTML is embedded; need to use single quotes or escape double quotes."
+      ]
+    },
+    {
+      "slideNumber": 4,
+      "slideTitle": "Surface vs. Abyss",
+      "componentName": "Slide4",
+      "code": "<div class='w-full h-full relative overflow-hidden p-10' style='background:linear-gradient(180deg,#001219,#005F73,#0A9396,#E9D8A6);'><style>@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Sora:wght@400&display=swap'); .font-display{font-family:'Cinzel',serif;} .font-body{font-family:'Sora',sans-serif;} </style><div class='flex flex-col h-full'><div class='flex justify-between items-center mb-8'><h1 class='font-display text-5xl text-white animate-fade-in' style='animation-delay:200ms'>Surface vs. Abyss</h1></div><div class='flex flex-1 relative'><div class='absolute inset-y-0 left-1/2 w-1 bg-teal-600/70 z-0'></div><div class='relative flex-1 h-full rounded-lg overflow-hidden shadow-xl shadow-teal-900/5 animate-fade-in z-10' style='animation-delay:400ms; background:linear-gradient(135deg,#E9D8A6,#C67B5C);'><div class='absolute inset-0 bg-white/20'></div><div class='absolute inset-0 flex items-center justify-center'><div class='text-center font-display text-3xl text-white'>Surface</div></div></div><div class='relative flex-1 h-full rounded-lg overflow-hidden shadow-xl shadow-teal-900/5 animate-fade-in z-10' style='animation-delay:600ms; background:linear-gradient(135deg,#001219,#005F73);'><div class='absolute inset-0 bg-white/20'></div><div class='absolute inset-0 flex items-center justify-center'><div class='text-center font-display text-3xl text-white'>Abyss</div></div></div></div><ul class='font-body text-lg text-white/90 mt-8 animate-slide-up' style='animation-delay:800ms'><li>Light: Surface is bright, Abyss is dark</li><li>Pressure: Surface is low, Abyss is extreme</li><li>Biodiversity: Surface hosts diverse life, Abyss holds alien forms</li></ul></div><div class='absolute bottom-4 left-4 text-white/70 text-sm'>Slide 4 of 7</div></div>",
+      "status": "approved",
+      "issues": [
+        "Invalid class names: 'flex- نمایید' contains non‑ASCII characters and 'flex-' is not a valid Tailwind utility; 'flex-2' is not a standard Tailwind class.",
+        "Misplaced 'z-10' inside style attributes (should be a class, not a CSS property).",
+        "Google Font @import may be considered an external stylesheet; consider using <link> in the HTML head (if allowed) or ensure it's permissible."
+      ]
+    },
+    {
+      "slideNumber": 5,
+      "slideTitle": "Deep‑Sea Mysteries",
+      "componentName": "Slide5",
+      "code": "<div class='w-full h-full relative overflow-hidden p-10' style='background:linear-gradient(180deg,#001219,#005F73,#0A9396,#E9D8A6);'> <style> @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Sora:wght@400&display=swap'); .font-display{font-family:'Cinzel',serif;} .font-body{font-family:'Sora',sans-serif;} @keyframes glow{0%,100%{filter:drop-shadow(0 0 10px #0A9396);}50%{filter:drop-shadow(0 0 20px #0A9396);} } .glow{animation:glow 3s infinite alternate;} @keyframes textGlow{0%,100%{text-shadow:none;}50%{text-shadow:0 0 10px #0A9396;} } .text-glow{animation:textGlow 2s infinite alternate;} </style> <div class='flex flex-col h-full'> <div class='flex justify-between items-center mb-8'> <h1 class='font-display text-5xl text-white animate-fade-in text-glow' style='animation-delay:200ms'>Deep‑Sea Mysteries</h1> </div> <div class='relative h-96 rounded-lg overflow-hidden shadow-xl shadow-teal-900/5 animate-fade-in' style='animation-delay:400ms; background:linear-gradient(135deg,#001219,#005F73);'> <svg class='absolute inset-0 w-full h-full' viewBox='0 0 200 200' preserveAspectRatio='xMidYMid meet' fill='none' xmlns='http://www.w3.org/2000/svg'> <g class='glow'> <circle cx='100' cy='100' r='30' stroke='#0A9396' stroke-width='4' fill='none' /> <circle cx='100' cy='100' r='45' stroke='#0A9396' stroke-width='2' fill='none' /> </g> </svg> </div> <ul class='font-body text-lg text-white/90 mt-8 animate-slide-up' style='animation-delay:600ms'> <li>Bioluminescent organisms</li> <li>Giant squid and colossal jellyfish</li> <li>Hydrothermal vents and cold seeps</li> </ul> </div> <div class='absolute bottom-4 left-4 text-white/70 text-sm'>Slide 5 of 7</div> </div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 6,
+      "slideTitle": "Did You Know? Trivia",
+      "componentName": "Slide6",
+      "code": "<div class='w-full h-full relative overflow-hidden p-10' style='background:linear-gradient(180deg,#001219,#005F73,#0A9396,#E9D8A6);'>\n  <style>\n    @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Sora:wght@400&display=swap');\n    .font-display{font-family:'Cinzel',serif;}\n    .font-body{font-family:'Sora',sans-serif;}\n    @keyframes glow{0%,100%{filter:drop-shadow(0 0 10px #0A9396);}50%{filter:drop-shadow(0 0 20px #0A9396);} }\n    .glow{animation:glow 3s infinite alternate;}\n    @keyframes textGlow{0%,100%{text-shadow:none;}50%{text-shadow:0 0 10px #0A9396;} }\n    .text-glow{animation:textGlow 2s infinite alternate;}\n  </style>\n  <div class='flex flex-col h-full'>\n    <div class='flex justify-between items-center mb-8'>\n      <h1 class='font-display text-5xl text-white animate-fade-in text-glow' style='animation-delay:200ms'>Did You Know? Trivia</h1>\n    </div>\n    <div class='flex flex-1 gap-8'>\n      <ul class='font-body text-lg text-white/90 space-y-4 flex-1'>\n        <li class='flex items-center animate-fade-in' style='animation-delay:600ms'>\n          <svg class='w-6 h-6 mr-3 stroke-teal-100' fill='none' stroke='#0A9396' stroke-width='2' viewBox='0 0 24 24'>\n            <circle cx='12' cy='12' r='10'/>\n          </svg>\n          <span>The blue whale’s heart is the size of a car</span>\n        </li>\n        <li class='flex items-center animate-fade-in' style='animation-delay:700ms'>\n          <svg class='w-6 h-6 mr-3 stroke-teal-100' fill='none' stroke='#0A9396' stroke-width='2' viewBox='0 0 24 24'>\n            <line x1='4' y1='12' x2='20' y2='12'/>\n            <line x1='12' y1='4' x2='12' y2='20'/>\n          </svg>\n          <span>Mantis shrimp see 12 color channels</span>\n        </li>\n        <li class='flex items-center animate-fade-in' style='animation-delay:800ms'>\n          <svg class='w-6 h-6 mr-3 stroke-teal-100' fill='none' stroke='#0A9396' stroke-width='2' viewBox='0 0 24 24'>\n            <rect x='6' y='4' width='12' height='16' rx='2'/>\n          </svg>\n          <span>The Mariana Trench is deeper than Mt. Everest</span>\n        </li>\n      </ul>\n      <div class='relative flex-1 rounded-lg overflow-hidden shadow-xl shadow-teal-900/5 animate-fade-in' style='animation-delay:400ms; background:linear-gradient(135deg,#005F73,#0A9396);'>\n        <div class='relative h-full flex items-center justify-center text-white/70'>\n          <span class='text-2xl'>Image Placeholder</span>\n        </div>\n        <div class='absolute inset-0 bg-gradient-to-t from-transparent to-black/50 pointer-events-none'></div>\n      </div>\n    </div>\n  </div>\n  <div class='absolute bottom-4 left-4 text-white/70 text-sm'>Slide 6 of 7</div>\n</div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 7,
+      "slideTitle": "Keep Exploring",
+      "componentName": "Slide7",
+      "code": "<div class='w-full h-full relative overflow-hidden p-10' style='background:linear-gradient(180deg,#001219,#005F73,#0A9396,#E9D8A6);'>\n  <style>\n    @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Sora:wght@400&display=swap');\n    .font-display{font-family:'Cinzel',serif;}\n    .font-body{font-family:'Sora',sans-serif;}\n    @keyframes glow{0%,100%{filter:drop-shadow(0 0 10px #0A9396);}50%{filter:drop-shadow(0 0 20px #0A9396);} }\n    .glow{animation:glow 3s infinite alternate;}\n    @keyframes textGlow{0%,100%{text-shadow:none;}50%{text-shadow:0 0 10px #0A9396;} }\n    .text-glow{animation:textGlow 2s infinite alternate;}\n    @keyframes drift{0%{transform:translateY(0) rotate(0deg); opacity:0.8;}100%{transform:translateY(-120px) rotate(360deg); opacity:0.2;} }\n    .particle{position:absolute;width:8px;height:8px;background:#ffffff;border-radius:50%;opacity:0.6;animation:drift 8s linear infinite;}\n  </style>\n  <!-- Decorative drifting particles -->\n  <div class='particle' style='top:15%; left:10%; animation-delay:0s;'></div>\n  <div class='particle' style='top:30%; left:25%; animation-delay:2s;'></div>\n  <div class='particle' style='top:45%; left:40%; animation-delay:4s;'></div>\n  <div class='particle' style='top:60%; left:55%; animation-delay:6s;'></div>\n  <div class='particle' style='top:20%; left:70%; animation-delay:1s;'></div>\n  <div class='particle' style='top:35%; left:85%; animation-delay:3s;'></div>\n  <div class='particle' style='top:50%; left:20%; animation-delay:5s;'></div>\n  <div class='particle' style='top:65%; left:35%; animation-delay:7s;'></div>\n  <!-- Main content -->\n  <div class='flex flex-col h-full items-center justify-center text-center'>\n    <h1 class='font-display text-5xl text-white animate-fade-in text-glow' style='animation-delay:200ms;'>Keep Exploring</h1>\n    <div class='border-2 border-teal-100 rounded-lg p-6 mt-8 animate-fade-in' style='animation-delay:400ms; background:rgba(0,0,0,0.05);'>\n      <ul class='font-body text-lg text-white/90 space-y-4'>\n        <li class='flex items-center animate-fade-in' style='animation-delay:600ms;'>\n          <svg class='w-6 h-6 mr-3 stroke-teal-100' fill='none' stroke='#0A9396' stroke-width='2' viewBox='0 0 24 24'>\n            <circle cx='12' cy='12' r='10'/>\n          </svg>\n          <span>Read marine literature and documentaries</span>\n        </li>\n        <li class='flex items-center animate-fade-in' style='animation-delay:700ms;'>\n          <svg class='w-6 h-6 mr-3 stroke-teal-100' fill='none' stroke='#0A9396' stroke-width='2' viewBox='0 0 24 24'>\n            <line x1='4' y1='12' x2='20' y2='12'/>\n            <line x1='12' y1='4' x2='12' y2='20'/>\n          </svg>\n          <span>Support ocean conservation efforts</span>\n        </li>\n        <li class='flex items-center animate-fade-in' style='animation-delay:800ms;'>\n          <svg class='w-6 h-6 mr-3 stroke-teal-100' fill='none' stroke='#0A9396' stroke-width='2' viewBox='0 0 24 24'>\n            <rect x='6' y='4' width='12' height='16' rx='2'/>\n          </svg>\n          <span>Share the wonder with others</span>\n        </li>\n      </ul>\n    </div>\n  </div>\n  <!-- Gentle wave pattern at bottom -->\n  <div class='absolute bottom-0 left-0 w-full h-16' style='background:repeating-linear-gradient(180deg,#E9D8A6 0,#E9D8A6 10px,#F0E6B3 10px,#F0E6B3 20px);'></div>\n  <div class='absolute bottom-4 left-4 text-white/70 text-sm'>Slide 7 of 7</div>\n</div>",
+      "status": "approved"
+    }
+  ],
+  "currentStep": "preview"
+}

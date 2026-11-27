@@ -1,0 +1,200 @@
+/**
+ * Helper Component: FeatureCard
+ * Displays key insights with icons and custom coloring
+ */
+function FeatureCard({ icon: Icon, title, description, color, variants }) {
+  return (
+    <motion.div 
+      variants={variants}
+      whileHover={{ y: -5, transition: { duration: 0.2 } }}
+      className="bg-white border border-slate-200 p-6 rounded-2xl shadow-sm flex flex-col gap-3"
+    >
+      <div className="w-12 h-12 rounded-xl flex items-center justify-center" style={{ backgroundColor: `${color}15` }}>
+        <Icon size={24} style={{ color: color }} />
+      </div>
+      <h3 className="text-xl font-bold text-slate-800">{title}</h3>
+      <p className="text-slate-600 leading-relaxed text-sm">{description}</p>
+    </motion.div>
+  );
+}
+
+/**
+ * Helper Component: LayerNode
+ * Visual representation of a neural network layer
+ */
+function LayerNode({ label, isActive }) {
+  return (
+    <div className={`relative flex flex-col items-center justify-center px-4 py-2 rounded-lg border-2 transition-all duration-700 ${isActive ? 'bg-blue-50 border-blue-500 shadow-md' : 'bg-slate-50 border-slate-200 opacity-60'}`}>
+      <span className={`text-[10px] font-bold uppercase tracking-wider ${isActive ? 'text-blue-600' : 'text-slate-400'}`}>
+        {label}
+      </span>
+      {isActive && (
+        <motion.div 
+          layoutId="glow"
+          className="absolute inset-0 rounded-lg bg-blue-400/10 animate-pulse"
+        />
+      )}
+    </div>
+  );
+}
+
+export default function PromptTuningSlide() {
+  const containerVariants = {
+    hidden: { opacity: 0 },
+    visible: {
+      opacity: 1,
+      transition: {
+        staggerChildren: 0.15,
+        delayChildren: 0.2
+      }
+    }
+  };
+
+  const itemVariants = {
+    hidden: { opacity: 0, y: 20 },
+    visible: { opacity: 1, y: 0, transition: { duration: 0.6, ease: "easeOut" } }
+  };
+
+  return (
+    <div className="w-full h-full bg-[#f8f9fa] font-sans overflow-hidden relative">
+      {/* Background Decoration */}
+      <div className="absolute top-0 right-0 w-1/3 h-full bg-slate-100/50 -skew-x-12 translate-x-1/2 -z-0" />
+      <div className="absolute top-10 left-10 text-[120px] font-black text-slate-200/20 select-none pointer-events-none">2021</div>
+
+      <div className="relative z-10 p-16 flex flex-col h-full">
+        {/* Header */}
+        <motion.div 
+          initial={{ opacity: 0, x: -20 }}
+          animate={{ opacity: 1, x: 0 }}
+          className="mb-12"
+        >
+          <div className="flex items-center gap-3 mb-2">
+            <span className="px-3 py-1 bg-blue-600 text-white text-xs font-bold rounded-full">PHASE 2</span>
+            <div className="h-px w-12 bg-slate-300" />
+            <span className="text-slate-500 font-medium text-sm tracking-widest uppercase">Lester et al. (The Power of Scale)</span>
+          </div>
+          <h1 className="text-6xl font-extrabold text-slate-900 tracking-tight">
+            Prompt <span className="text-blue-600">Tuning</span>
+          </h1>
+        </motion.div>
+
+        <div className="grid grid-cols-12 gap-12 flex-grow">
+          {/* Left: Key Insights */}
+          <motion.div 
+            variants={containerVariants}
+            initial="hidden"
+            animate="visible"
+            className="col-span-5 grid grid-cols-1 gap-4"
+          >
+            <FeatureCard 
+              icon={Zap}
+              color="#007BFF"
+              title="Input Layer Only"
+              description="Unlike Prefix-Tuning, only the input embedding layer is modified. All internal transformer weights remain frozen."
+              variants={itemVariants}
+            />
+            <FeatureCard 
+              icon={TrendingUp}
+              color="#007BFF"
+              title="The Scaling Effect"
+              description="Performance gap between tuning and full fine-tuning disappears as model size exceeds 10B parameters."
+              variants={itemVariants}
+            />
+            <FeatureCard 
+              icon={ShieldAlert}
+              color="#6c757d"
+              title="Small Model Gap"
+              description="Models under 10B parameters struggle to match full fine-tuning, highlighting the 'Power of Scale' requirement."
+              variants={itemVariants}
+            />
+          </motion.div>
+
+          {/* Right: Comparative Visual */}
+          <motion.div 
+            initial={{ opacity: 0, scale: 0.95 }}
+            animate={{ opacity: 1, scale: 1 }}
+            transition={{ delay: 0.5, duration: 0.8 }}
+            className="col-span-7 bg-white rounded-3xl border border-slate-200 shadow-xl p-8 flex flex-col"
+          >
+            <div className="flex justify-between items-center mb-8">
+              <h4 className="font-bold text-slate-800 flex items-center gap-2">
+                <Settings size={18} className="text-blue-600" />
+                Architectural Comparison
+              </h4>
+              <div className="flex gap-4 text-[10px] uppercase font-bold tracking-tighter">
+                <div className="flex items-center gap-1"><div className="w-3 h-3 bg-blue-500 rounded-sm" /> Tunable</div>
+                <div className="flex items-center gap-1"><div className="w-3 h-3 bg-slate-200 rounded-sm" /> Frozen</div>
+              </div>
+            </div>
+
+            <div className="grid grid-cols-2 gap-12 flex-grow">
+              {/* Prefix Tuning Col */}
+              <div className="flex flex-col gap-4">
+                <p className="text-center text-xs font-bold text-slate-500 mb-2">PHASE 1: PREFIX-TUNING</p>
+                <div className="flex flex-col gap-2">
+                  {[1, 2, 3, 4, 5].map((i) => (
+                    <div key={i} className="flex items-center gap-2">
+                      <div className="w-4 h-4 bg-blue-500 rounded-full flex-shrink-0" />
+                      <div className="h-8 w-full bg-slate-100 rounded border border-slate-200 flex items-center px-3 text-[10px] text-slate-400">Layer {6-i}</div>
+                    </div>
+                  ))}
+                </div>
+                <p className="text-[10px] text-slate-400 mt-auto text-center italic">Tuning at every depth</p>
+              </div>
+
+              {/* Prompt Tuning Col */}
+              <div className="flex flex-col gap-4">
+                <p className="text-center text-xs font-bold text-blue-600 mb-2">PHASE 2: PROMPT TUNING</p>
+                <div className="flex flex-col gap-2">
+                  {[1, 2, 3, 4].map((i) => (
+                    <div key={i} className="flex items-center gap-2">
+                      <div className="w-4 h-4 bg-slate-200 rounded-full flex-shrink-0" />
+                      <div className="h-8 w-full bg-slate-50 rounded border border-slate-100 flex items-center px-3 text-[10px] text-slate-300">Layer {5-i}</div>
+                    </div>
+                  ))}
+                  <div className="flex items-center gap-2">
+                    <motion.div 
+                      animate={{ scale: [1, 1.2, 1] }}
+                      transition={{ repeat: Infinity, duration: 2 }}
+                      className="w-4 h-4 bg-blue-500 rounded-full flex-shrink-0"
+                    />
+                    <div className="h-8 w-full bg-blue-50 rounded border border-blue-400 flex items-center px-3 text-[10px] text-blue-700 font-bold">Input Layer (Soft Prompt)</div>
+                  </div>
+                </div>
+                <p className="text-[10px] text-blue-500 mt-auto text-center font-semibold italic">Tuning only at input</p>
+              </div>
+            </div>
+
+            <div className="mt-8 pt-6 border-t border-slate-100">
+              <div className="bg-slate-50 p-4 rounded-xl flex items-center justify-between">
+                <div className="flex items-center gap-3">
+                  <div className="p-2 bg-white rounded-lg shadow-sm">
+                    <Database size={20} className="text-slate-600" />
+                  </div>
+                  <div>
+                    <div className="text-xs font-bold text-slate-800">Efficiency Metric</div>
+                    <div className="text-[10px] text-slate-500">Params stored per task</div>
+                  </div>
+                </div>
+                <div className="text-right">
+                  <div className="text-lg font-black text-blue-600">~0.01%</div>
+                  <div className="text-[10px] text-slate-400 uppercase">of total model</div>
+                </div>
+              </div>
+            </div>
+          </motion.div>
+        </div>
+
+        {/* Footer */}
+        <div className="mt-auto flex justify-between items-center text-slate-400 text-[10px] font-medium tracking-widest">
+          <span>THE EVOLUTION OF PROMPT TUNING</span>
+          <span>SLIDE 04 / 10</span>
+          <div className="flex gap-4">
+            <div className="flex items-center gap-1"><div className="w-2 h-2 rounded-full bg-slate-300" /> CONCEPT</div>
+            <div className="flex items-center gap-1"><div className="w-2 h-2 rounded-full bg-blue-500" /> SIMPLIFICATION</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}

@@ -1,0 +1,326 @@
+{
+  "id": "1d47c788-5193-4ad0-8ebc-d66fe6105076",
+  "name": "The Epic History of Jordan",
+  "createdAt": 1785100920062,
+  "updatedAt": 1787671782940,
+  "chatHistory": [
+    {
+      "role": "assistant",
+      "content": "Hello! I'm your SlideCraft AI consultant. I'll help you plan a professional presentation.\n\nTo get started, tell me:\n• **What's the topic** of your presentation?\n• **Who is your audience?**\n\nOr pick a template below to get started quickly!",
+      "id": "9f5dc8fc-bac0-4061-80a4-f7adaf52dd5c",
+      "timestamp": 1785100920233
+    },
+    {
+      "role": "user",
+      "content": "write about jordan",
+      "id": "4218806f-c011-4aed-9a5d-ca3154590edc",
+      "timestamp": 1785100938318
+    },
+    {
+      "role": "assistant",
+      "content": "I'm sorry, I encountered an error. Please try again.",
+      "id": "ca8394c0-76d8-4259-8191-b95016920f95",
+      "timestamp": 1785100939124
+    },
+    {
+      "role": "user",
+      "content": "write about jordan",
+      "id": "3f144982-98ca-4ce2-afc2-eb7fd1c6df7d",
+      "timestamp": 1785101407918
+    },
+    {
+      "role": "assistant",
+      "content": "Thanks for reaching out! Let's get started on building your presentation. 🎯\n\nFirst, let's clarify the basics:\n\n• **What do you mean by \"Jordan\"?** Are we talking about:\n  - 🇯🇴 The country (history, culture, geography, etc.)?\n  - A person (e.g., Michael Jordan, personal acquaintance)?\n  - A brand, product, or concept?\n\n• **Who is your audience?** (e.g., students, colleagues, clients, general public?)\n\nThis will help me tailor everything from tone to content!",
+      "id": "82cad5c3-7cbc-4a9e-bc81-e469401bbcd5",
+      "timestamp": 1785101410036
+    },
+    {
+      "role": "user",
+      "content": "write about the history",
+      "id": "92649d9a-5852-4feb-bcbb-08b7c090be8e",
+      "timestamp": 1785101471102
+    },
+    {
+      "role": "assistant",
+      "content": "Great, so we're covering **the history of Jordan** — that's a rich and fascinating topic! 🇯🇴\n\nNext, let's nail down a couple more key details:\n\n• **Who is your audience?** (e.g., students, educators, business professionals, tourists, a general audience?)\n• **What's the goal of the presentation?** (e.g., to inform, persuade, educate, inspire, or something else?)\n\nThis will help me shape the tone, depth, and structure perfectly for you!",
+      "id": "3690da69-c377-49da-a8c1-4c3497950348",
+      "timestamp": 1785101472902
+    },
+    {
+      "role": "user",
+      "content": "my audience is tourists and my goal is to inspire them",
+      "id": "47d673d8-4dff-4dbb-9441-b8b2b1950450",
+      "timestamp": 1785101547710
+    },
+    {
+      "role": "assistant",
+      "content": "Excellent! So we're building an **inspiring presentation about Jordan's history for tourists**. 🇯🇴\n\nLet's keep refining! I have a couple more questions:\n\n• **How many slides** would you like? (e.g., 10, 15, 20?)\n• **What tone** feels right? (e.g., warm & storytelling, dramatic & epic, elegant & refined?)\n\nThis will help me set the foundation for the rest!",
+      "id": "c2cdbe83-13d9-4067-a4c3-346f05623f43",
+      "timestamp": 1785101549695
+    },
+    {
+      "role": "user",
+      "content": "lets make it 8 and i want to be an epic",
+      "id": "ef7adea7-bf55-4628-866e-b5e8a4735d6b",
+      "timestamp": 1785101602789
+    },
+    {
+      "role": "assistant",
+      "content": "Love it — **8 slides, epic tone** — we're building something grand! 🏛️⚡\n\nNext, let's shape the look and feel:\n\n• **What visual style** do you envision? (e.g., cinematic landscapes, ancient mosaics & archaeological imagery, modern bold design, or a mix?)\n• **Are there any key historical points** you absolutely want covered? (e.g., Petra, the Nabataeans, Roman ruins, Islamic heritage, the role of the Crusades, modern Jordan?)\n\nThis will guide the slide structure perfectly!",
+      "id": "60704f5c-ca89-4d13-a316-041210115e82",
+      "timestamp": 1785101605329
+    },
+    {
+      "role": "user",
+      "content": "let the visual be a mix and key point about the petra and the roman ruins",
+      "id": "d2fe410f-aee9-4788-b308-250b5f47997f",
+      "timestamp": 1785101703101
+    },
+    {
+      "role": "assistant",
+      "content": "Great choices — a **mix visual style** with a focus on **Petra and Roman ruins** will really bring that epic feel to life! 🏛️🌄\n\nWe're almost there! Just two more things:\n\n• **Are there any required sections** you'd like to include? (e.g., an intro slide, a timeline, a \"must-visit\" summary, practical travel tips?)\n• **What's the call to action?** (e.g., \"Book your trip to Jordan today,\" \"Explore Petra with us,\" \"Learn more at our website\"?)\n\nThis will tie everything together perfectly!",
+      "id": "48805bd1-7945-4380-a8ef-54ed06866c9a",
+      "timestamp": 1785101706256
+    },
+    {
+      "role": "user",
+      "content": "let the section be a timeline and the call be Book your trip to Jordan today",
+      "id": "f0a1eb23-9f19-4e84-81cd-8ee8d6a9da59",
+      "timestamp": 1785101795909
+    },
+    {
+      "role": "assistant",
+      "content": "You've got all the details — let me put it all together! Here's your **complete presentation blueprint**: 🎬🇯🇴\n\n---\n\n## 📋 Presentation Plan: *\"The Epic History of Jordan\"*\n\n| Detail | Decision |\n|---|---|\n| **Topic** | History of Jordan |\n| **Audience** | Tourists |\n| **Goal** | Inspire |\n| **Slides** | 8 |\n| **Tone** | Epic |\n| **Visual Style** | Mix (cinematic landscapes, ancient mosaics, bold modern design) |\n| **Key Points** | Petra, Roman ruins |\n| **Required Section** | Timeline |\n| **Call to Action** | *\"Book your trip to Jordan today\"* |\n\n---\n\n### 🗂️ Suggested 8-Slide Structure\n\n1. **Title Slide** — *\"The Epic History of Jordan\"* — cinematic desert landscape, bold typography\n2. **Introduction** — Set the stage: Jordan as a crossroads of civilizations\n3. **Ancient Beginnings** — Early settlements, Nabataean origins\n4. **The Rise of Petra** ⭐ — The Nabataean masterpiece, its mystery and grandeur\n5. **Roman Era & Ruins** ⭐ — Jerash, Amman Citadel, Roman influence across the land\n6. **Timeline** — Key historical milestones from antiquity to modern Jordan\n7. **Jordan Today** — A living legacy — culture, hospitality, modern wonders\n8. **Call to Action** — *\"Book your trip to Jordan today\"* — stunning travel imagery + contact/booking info\n\n---\n\n### 🎨 Visual Notes\n- **Mix style** means we can blend warm, golden desert photography with clean modern layouts and ancient mosaic textures as decorative elements.\n- **Petra & Roman ruins** get dedicated spotlight slides with dramatic, full-bleed imagery.\n\n---\n\nYou're all set! Would you like me to **draft the full slide content** now, or would you like to make any adjustments first?",
+      "id": "0dbbb366-431d-4315-bb3a-f69dd87f55ca",
+      "timestamp": 1785101798761
+    },
+    {
+      "role": "user",
+      "content": "let us go with what we discuss",
+      "id": "a134854c-1315-40a6-b1d8-33ee69e49640",
+      "timestamp": 1785101884840
+    },
+    {
+      "role": "assistant",
+      "content": "You're all set — let's bring it to life! Here's your **full presentation content**, ready to go! 🎬🇯🇴\n\n---\n\n## 🏛️ SLIDE 1 — Title Slide\n\n**\"The Epic History of Jordan\"**\n*A journey through time across lands carved by empires and civilizations*\n\n> 🎨 *Visual: Full-bleed cinematic shot of the Jordanian desert at sunrise, golden light spilling over sandstone cliffs.*\n\n---\n\n## 📜 SLIDE 2 — Introduction\n\n**Jordan: Where Civilizations Converge**\n\nNestled at the crossroads of the ancient world, Jordan has witnessed the rise and fall of empires — from mysterious desert kingdoms to mighty Roman legions. Every stone, every canyon, every ruin tells a story waiting to be discovered.\n\n> *Welcome to a land where history is not just preserved — it lives beneath your feet.*\n\n> 🎨 *Visual: Split layout — left side: ancient mosaic texture; right side: modern bold typography over a desert horizon.*\n\n---\n\n## 🏺 SLIDE 3 — Ancient Beginnings\n\n**The Land Before Empires**\n\n- Early human settlements dating back over **10,000 years**\n- Home to powerful **Nabataean** traders who turned a desert into a kingdom\n- A strategic bridge between **Mesopotamia, Egypt, and the Mediterranean**\n\n> *Long before the world knew its name, Jordan was already shaping history.*\n\n> 🎨 *Visual: Ancient pottery and artifact imagery blended with warm desert tones.*\n\n---\n\n## 💎 SLIDE 4 — The Rise of Petra ⭐\n\n**Petra — The Rose City**\n\n- Capital of the **Nabataean Kingdom** (4th century BC)\n- Carved directly into **rose-red sandstone cliffs**\n- A marvel of **engineering, water systems, and trade**\n- Lost to the outside world for centuries — rediscovered in **1812**\n\n> *Walk through the Siq at dawn. The Treasury reveals itself in light. No photograph prepares you for what your eyes will witness.*\n\n> 🎨 *Visual: Dramatic full-bleed photo of the Treasury at Petra, golden hour, with a cinematic vignette overlay.*\n\n---\n\n## 🏛️ SLIDE 5 — Roman Era & Ruins ⭐\n\n**Under the Eagle's Shadow**\n\n- **Jerash** — One of the best-preserved Roman provincial cities in the world\n- The **Amman Citadel** — a fortress layered with Roman, Byzantine, and Islamic history\n- Grand **temples, theaters, and colonnaded streets** still standing after 2,000 years\n\n> *The Romans didn't just conquer Jordan — they wove themselves into its soul, and their legacy stands tall in every column and arch.*\n\n> 🎨 *Visual: Split-screen — Jerash's Oval Plaza on one side, Amman Citadel columns on the other, overlaid with subtle Roman mosaic patterns.*\n\n---\n\n## 📅 SLIDE 6 — Timeline of Jordan's History\n\n**A Journey Through the Ages**\n\n| Era | Milestone |\n|---|---|\n| **10,000 BC** | Early human settlements in the Levant |\n| **4th century BC** | Nabataeans establish Petra |\n| **63 BC** | Roman annexation of the region |\n| **106 AD** | Provincia Arabia — Rome's golden age in Jordan |\n| **7th century AD** | Islamic expansion & the Umayyad legacy |\n| **1812** | Petra rediscovered by the Western world |\n| **1946** | Jordan gains independence |\n| **Today** | A modern kingdom and top global tourist destination |\n\n> 🎨 *Visual: Elegant horizontal timeline with icons for each era, flowing from left to right against a clean modern background with ancient accent textures.*\n\n---\n\n## 🌅 SLIDE 7 — Jordan Today\n\n**A Living Legacy**\n\n- Jordan welcomes millions of visitors to its **ancient wonders and modern warmth**\n- The spirit of **Arabian hospitality** — *\"Ahlan wa Sahlan\"* (Welcome) — is real here\n- Beyond history: the **Dead Sea**, **Wadi Rum**, and **Red Sea shores**\n- A safe, stable, and deeply welcoming destination\n\n> *Jordan doesn't just give you history — it gives you an experience that stays with you forever.*\n\n> 🎨 *Visual: A warm, inviting blend — Petra at sunset, the Dead Sea, and a modern Amman street scene, unified by a cinematic golden filter.*\n\n---\n\n## 📣 SLIDE 8 — Call to Action\n\n**Your Epic Journey Starts Here**\n\n# ✈️ Book your trip to Jordan today\n\nDiscover the rose-red city. Walk where empires once stood. Create a story worth telling.\n\n> **[Book Now — Link/Website/Contact Info]**\n\n> 🎨 *Visual: Stunning panoramic shot of Wadi Rum at twilight with stars, overlaid with bold, clean call-to-action text. Mix of cinematic and modern design.*\n\n---\n\n### ✅ Summary\n\n| Slide | Content | Key Visual |\n|---|---|---|\n| 1 | Title | Desert sunrise, cinematic |\n| 2 | Introduction | Mosaic + modern blend |\n| 3 | Ancient Beginnings | Artifacts, warm tones |\n| 4 | Petra ⭐ | Treasury, golden hour |\n| 5 | Roman Ruins ⭐ | Jerash & Amman Citadel |\n| 6 | Timeline | Horizontal timeline design |\n| 7 | Jordan Today | Desert, Dead Sea, Amman |\n| 8 | CTA | Wadi Rum at twilight |\n\n---\n\nYour presentation is ready to go! Would you like me to **refine any specific slide**, **add speaker notes**, or **adjust the content** in any way?",
+      "id": "49cbb0ad-8da0-4dec-ade4-2850946fa9de",
+      "timestamp": 1785101890559
+    },
+    {
+      "role": "user",
+      "content": "no",
+      "id": "adaa1c6f-a364-443c-b454-bd8992a638ef",
+      "timestamp": 1785101931909
+    },
+    {
+      "role": "assistant",
+      "content": "No worries at all! Just want to make sure everything hits the mark. 🎯\n\nBefore we wrap up, let me do a quick check:\n\n• **Is there anything you'd like to adjust** — even a small tweak on any slide?\n• **Or are you ready to finalize** and move forward with this presentation?\n\nEither way, I'm here to help! 💪",
+      "id": "c1ba3633-30f3-496f-9acf-cb1656265fe3",
+      "timestamp": 1785101933847
+    }
+  ],
+  "clientBrief": {
+    "projectTitle": "The Epic History of Jordan",
+    "clientName": "Client",
+    "companyName": "PitchForge",
+    "topic": "History of Jordan",
+    "audience": "Tourists",
+    "goal": "Inspire",
+    "slideCount": 8,
+    "tone": "epic",
+    "visualStyle": "mix — cinematic landscapes, ancient mosaics, bold modern design",
+    "colors": [
+      "#C17F59",
+      "#D4AF37",
+      "#8B0000",
+      "#1B1B1B",
+      "#F5F0E1"
+    ],
+    "keyPoints": [
+      "Petra — the Rose City, capital of the Nabataean Kingdom, carved into rose-red sandstone cliffs",
+      "Roman ruins — Jerash and Amman Citadel, showcasing Roman provincial grandeur"
+    ],
+    "requiredSections": [
+      "Timeline of Jordan's history from ancient settlements to modern kingdom"
+    ],
+    "callToAction": "Book your trip to Jordan today",
+    "theme": "light"
+  },
+  "presentationPlan": {
+    "title": "The Epic History of Jordan",
+    "theme": "luxury/refined — cinematic desert vistas meet ancient mosaic geometry, warm earth tones and gold accents evoke timeless grandeur",
+    "style": {
+      "colors": [
+        "#C17F59",
+        "#D4AF37",
+        "#8B0000",
+        "#1B1B1B",
+        "#F5F0E1"
+      ],
+      "font": "Cinzel & Montserrat",
+      "animationStyle": "smooth"
+    },
+    "slides": [
+      {
+        "slideNumber": 1,
+        "title": "The Epic History of Jordan",
+        "purpose": "Hook the audience with a cinematic opening that sets the epic tone and visual language",
+        "content": [
+          "Journey through 10,000 years of civilization",
+          "Where empires rose, faiths flourished, and landscapes inspire"
+        ],
+        "layout": "center-hero",
+        "visualIdea": "Full-bleed cinematic shot of Petra's Treasury at golden hour, overlaid with a subtle geometric mosaic pattern in gold (#D4AF37) at 15% opacity. Title in Cinzel Display, large, letter-spaced, in #F5F0E1 with a thin gold underline. Subtitle in Montserrat Light, #C17F59. Bottom right: small PitchForge logo in #8B0000."
+      },
+      {
+        "slideNumber": 2,
+        "title": "Ancient Origins: The First Settlements",
+        "purpose": "Establish Jordan's deep prehistoric roots and early urbanization",
+        "content": [
+          "Ain Ghazal (7250–5000 BCE) — among the world's earliest large farming villages",
+          "Distinctive plaster statues — earliest large-scale human figures",
+          "Strategic location: crossroads of Africa, Asia, and Europe"
+        ],
+        "layout": "split-screen",
+        "visualIdea": "Left: full-height image of Ain Ghazal statue fragments on a sand-textured #F5F0E1 background. Right: clean typography on warm terracotta (#C17F59) panel with gold accent line. Subtle mosaic border motif along the split. Body text in Montserrat, headings in Cinzel."
+      },
+      {
+        "slideNumber": 3,
+        "title": "The Nabataeans & Petra: The Rose City",
+        "purpose": "Showcase Jordan's most iconic wonder — Petra as Nabataean masterpiece",
+        "content": [
+          "Capital of the Nabataean Kingdom (4th c. BCE – 106 CE)",
+          "Mastery of water engineering in arid desert",
+          "Carved directly into rose-red sandstone cliffs",
+          "UNESCO World Heritage Site & New 7 Wonders of the World"
+        ],
+        "layout": "offset-asymmetric",
+        "visualIdea": "Dominant background: sweeping aerial view of Petra's Monastery (Ad Deir) at sunset, colors bleeding into #C17F59 and #8B0000. Overlaid semi-transparent card (rgba(27,27,27,0.85)) offset to lower third, holding content in #F5F0E1 with gold bullet points. Thin gold geometric frame inspired by Nabataean betyl motifs."
+      },
+      {
+        "slideNumber": 4,
+        "title": "Roman Grandeur: Jerash & Amman Citadel",
+        "purpose": "Highlight Roman provincial architecture and urban planning",
+        "content": [
+          "Jerash — one of the best-preserved Roman cities outside Italy",
+          "Oval Plaza, Cardo Maximus, Hadrian's Arch, twin theaters",
+          "Amman Citadel — Temple of Hercules, Umayyad Palace, Byzantine church",
+          "Decapolis league: Jordan as Rome's eastern frontier"
+        ],
+        "layout": "3-column-grid",
+        "visualIdea": "Three equal columns, each a full-height image: Jerash's Oval Plaza, Cardo columns, Amman Citadel at dusk. Images tinted slightly toward #1B1B1B for cohesion. Overlay captions in Cinzel at bottom of each column in #D4AF37. Gold grid lines separate columns. Background: #F5F0E1."
+      },
+      {
+        "slideNumber": 5,
+        "title": "Byzantine Mosaics & Islamic Golden Age",
+        "purpose": "Reveal Jordan's artistic and spiritual legacy through mosaics and desert castles",
+        "content": [
+          "Madaba Map (6th c.) — oldest surviving cartographic mosaic of the Holy Land",
+          "Mount Nebo & Umm ar-Rasas — UNESCO-listed mosaic floors",
+          "Umayyad Desert Castles (Qasr Amra, Kharana, Hallabat) — frescoes, baths, early Islamic art",
+          "Continuity of craft: Roman → Byzantine → Islamic aesthetics"
+        ],
+        "layout": "split-screen",
+        "visualIdea": "Left: close-up of Madaba Map mosaic tesserae, rich in #8B0000, #C17F59, #D4AF37. Right: clean layout on #1B1B1B with gold typography. Mosaic pattern extends as a subtle watermark across both sides. Montserrat body, Cinzel headings."
+      },
+      {
+        "slideNumber": 6,
+        "title": "Crusader Castles & Ottoman Caravan Routes",
+        "purpose": "Illustrate medieval military architecture and trade heritage",
+        "content": [
+          "Karak & Shobak — formidable Crusader fortresses (12th c.)",
+          "Strategic control of King's Highway and pilgrimage routes",
+          "Ottoman Hejaz Railway — connecting Damascus to Medina",
+          "Layered history: each stone tells multiple empires' stories"
+        ],
+        "layout": "offset-asymmetric",
+        "visualIdea": "Background: dramatic low-angle shot of Karak Castle against stormy sky, desaturated to near #1B1B1B with terracotta highlights. Floating card (rgba(245,240,225,0.95)) top-left with content in #1B1B1B. Gold accent bar left of bullets. Thin gold line traces a stylized caravan route across the slide."
+      },
+      {
+        "slideNumber": 7,
+        "title": "The Modern Hashemite Kingdom",
+        "purpose": "Connect ancient legacy to today's stable, welcoming nation",
+        "content": [
+          "1921: Emirate of Transjordan under Abdullah I",
+          "1946: Independence — Hashemite Kingdom of Jordan",
+          "Guardian of holy sites, refuge for millions, beacon of moderation",
+          "Amman: ancient citadel meets vibrant modern capital"
+        ],
+        "layout": "center-hero",
+        "visualIdea": "Split composition: top half — modern Amman skyline at blue hour with Citadel illuminated; bottom half — historic Hejaz Railway station. Centered vertical gold divider. Title in Cinzel across middle in #D4AF37. Body text in Montserrat on semi-transparent #F5F0E1 panels. Subtle mosaic pattern in corners."
+      },
+      {
+        "slideNumber": 8,
+        "title": "Your Journey Begins Now",
+        "purpose": "Inspire immediate action with a compelling call to adventure",
+        "content": [
+          "Walk where Nabataeans, Romans, and pilgrims walked",
+          "Sleep under desert stars in Wadi Rum",
+          "Float in the Dead Sea, explore mosaics, taste Bedouin hospitality",
+          "Book your trip to Jordan today"
+        ],
+        "layout": "center-hero",
+        "visualIdea": "Full-bleed cinematic montage: Wadi Rum dunes, Dead Sea salt formations, Petra by candlelight, Amman rainbow street — blended in a seamless panoramic collage. Overlay: large centered CTA in Cinzel, #F5F0E1 with gold stroke, pulsing gently. 'Book your trip to Jordan today' in Montserrat Bold, #D4AF37. Bottom: PitchForge logo, QR code stylized with mosaic tesserae in gold on #1B1B1B."
+      }
+    ]
+  },
+  "slides": [
+    {
+      "slideNumber": 1,
+      "slideTitle": "Slide 1",
+      "componentName": "Slide1",
+      "code": "",
+      "status": "pending"
+    },
+    {
+      "slideNumber": 2,
+      "slideTitle": "Slide 2",
+      "componentName": "Slide2",
+      "code": "",
+      "status": "pending"
+    },
+    {
+      "slideNumber": 3,
+      "slideTitle": "Slide 3",
+      "componentName": "Slide3",
+      "code": "",
+      "status": "pending"
+    },
+    {
+      "slideNumber": 4,
+      "slideTitle": "Slide 4",
+      "componentName": "Slide4",
+      "code": "",
+      "status": "pending"
+    },
+    {
+      "slideNumber": 5,
+      "slideTitle": "Slide 5",
+      "componentName": "Slide5",
+      "code": "",
+      "status": "pending"
+    },
+    {
+      "slideNumber": 6,
+      "slideTitle": "Slide 6",
+      "componentName": "Slide6",
+      "code": "",
+      "status": "pending"
+    },
+    {
+      "slideNumber": 7,
+      "slideTitle": "Slide 7",
+      "componentName": "Slide7",
+      "code": "",
+      "status": "pending"
+    },
+    {
+      "slideNumber": 8,
+      "slideTitle": "Slide 8",
+      "componentName": "Slide8",
+      "code": "",
+      "status": "pending"
+    }
+  ],
+  "currentStep": "plan"
+}

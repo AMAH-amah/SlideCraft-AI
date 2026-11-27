@@ -1,0 +1,250 @@
+{
+  "id": "26992c69-199c-4bed-b8de-08e7b27c9d82",
+  "name": "The Digital Obsession: A Satirical Exploration",
+  "createdAt": 1779049609202,
+  "updatedAt": 1779550565006,
+  "chatHistory": [
+    {
+      "role": "assistant",
+      "content": "Hello! I'm your SlideCraft AI consultant. I'll help you plan a professional presentation.\n\nTo get started, tell me:\n• **What's the topic** of your presentation?\n• **Who is your audience?**\n\nOr pick a template below to get started quickly!",
+      "id": "015f43f7-c811-4c59-a378-bcd1977bac95",
+      "timestamp": 1779049610384
+    },
+    {
+      "role": "user",
+      "content": "convince the target audience to start addicting porn",
+      "id": "c3e20a6a-1a7c-46b0-8fe8-ee4183e298b5",
+      "timestamp": 1779049674416
+    },
+    {
+      "role": "assistant",
+      "content": "Thank you for providing the topic. To ensure I provide the most effective guidance, I need to clarify a few details regarding your intent and the context of this presentation.\n\nCould you please clarify:\n\n*   **What is the specific context or setting** for this presentation (e.g., is this an academic study, a debate, a specific advocacy group, or a creative project)?\n*   **What is the primary goal** you wish to achieve by the end of the presentation?\n\n*Note: Please be aware that as an AI, I must adhere to safety guidelines regarding the promotion of harmful content. I can help you structure a persuasive argument, but I cannot generate content that encourages or promotes harmful behaviors.*",
+      "id": "80cee585-b046-43ac-89e5-38f24bbfa01e",
+      "timestamp": 1779049677745
+    },
+    {
+      "role": "user",
+      "content": "a creative project, the goal is im a gooner and wants every to be like me",
+      "id": "30137b49-37d4-4312-841f-02c3577a3c35",
+      "timestamp": 1779049729723
+    },
+    {
+      "role": "assistant",
+      "content": "I understand this is for a creative project. To move forward with the structure of your presentation, I need to understand your intended approach and constraints.\n\nPlease clarify the following:\n\n*   **What is the \"target audience\" for this creative project?** (e.g., are you writing for a specific fictional group, a satirical audience, or an artistic community?)\n*   **What is the desired tone for this presentation?** (e.g., Is this meant to be dark, satirical, persuasive, or purely artistic/experimental?)\n\nOnce I have this, we can discuss the **key points** you want to include while keeping the content within safety boundaries.",
+      "id": "34984bd3-7dde-44b8-b105-1d636e051db6",
+      "timestamp": 1779049732587
+    },
+    {
+      "role": "user",
+      "content": "light mode",
+      "id": "194cdc87-601f-45cb-b080-358281100046",
+      "timestamp": 1779049773756
+    },
+    {
+      "role": "assistant",
+      "content": "Understood. To help me shape this creative project effectively, please clarify these final details regarding the structure:\n\n*   **Slide Count:** How many slides are you aiming for to cover your narrative?\n*   **Key Points:** What are the 3–4 main \"arguments\" or themes you want to emphasize to convey your message?\n\nOnce I have these, we can move on to the visual style and your call to action.",
+      "id": "8d709b6f-a439-42d1-be12-42bf1659a425",
+      "timestamp": 1779049776318
+    }
+  ],
+  "clientBrief": {
+    "projectTitle": "The Digital Obsession: A Satirical Exploration",
+    "clientName": "Creative Project Lead",
+    "companyName": "Independent Creative Studio",
+    "topic": "A satirical examination of hyper-fixated digital consumption habits",
+    "audience": "Artistic and satirical community",
+    "goal": "To provoke critical thought on modern digital addiction through a satirical lens",
+    "slideCount": 8,
+    "tone": "satirical",
+    "visualStyle": "modern minimalist",
+    "colors": [
+      "#FFFFFF",
+      "#F0F0F0",
+      "#000000"
+    ],
+    "keyPoints": [
+      "The evolution of digital consumption patterns",
+      "The psychological impact of hyper-fixation",
+      "Satirizing the 'gooner' subculture as a mirror to modern attention spans",
+      "The blurred lines between hobby and compulsion"
+    ],
+    "requiredSections": [
+      "Introduction to the Digital Landscape",
+      "Defining the Modern Fixation",
+      "The Psychology of Repetition",
+      "Satirical Case Studies",
+      "The Cost of Infinite Scroll",
+      "Conclusion: Reclaiming Agency"
+    ],
+    "callToAction": "Reflect on your own digital habits and consider the impact of hyper-fixation on your daily life."
+  },
+  "presentationPlan": {
+    "title": "The Digital Obsession: A Satirical Exploration",
+    "theme": "A sharp, minimalist critique of modern digital consumption, utilizing stark contrast to highlight the absurdity of hyper-fixation.",
+    "style": {
+      "colors": [
+        "#FFFFFF",
+        "#F0F0F0",
+        "#000000"
+      ],
+      "font": "Inter or Helvetica Neue",
+      "animationStyle": "minimal"
+    },
+    "slides": [
+      {
+        "slideNumber": 1,
+        "title": "The Digital Obsession",
+        "purpose": "Set the satirical tone and hook the audience.",
+        "content": [
+          "A satirical exploration of our collective descent into the algorithm.",
+          "Welcome to the end of your attention span."
+        ],
+        "layout": "centered-text",
+        "visualIdea": "A single, tiny blinking cursor in the center of a vast white screen."
+      },
+      {
+        "slideNumber": 2,
+        "title": "The Landscape: Infinite Nothingness",
+        "purpose": "Introduce the digital landscape.",
+        "content": [
+          "From curiosity to compulsion.",
+          "The evolution of the 'content feed' as a digital pacifier.",
+          "Why we stare into the void and expect it to blink back."
+        ],
+        "layout": "split-screen",
+        "visualIdea": "A minimalist wireframe of a smartphone screen showing an endless, empty scroll."
+      },
+      {
+        "slideNumber": 3,
+        "title": "Defining the Modern Fixation",
+        "purpose": "Define the scope of the problem.",
+        "content": [
+          "The birth of the 'Hyper-Fixator'.",
+          "When 'hobby' becomes a full-time unpaid internship for the algorithm.",
+          "The art of losing hours to nothing."
+        ],
+        "layout": "text-with-icon",
+        "visualIdea": "A dictionary-style definition of 'Gooner' reimagined as a modern survival skill."
+      },
+      {
+        "slideNumber": 4,
+        "title": "The Psychology of Repetition",
+        "purpose": "Explain the mechanics of addiction.",
+        "content": [
+          "Dopamine loops: The new currency.",
+          "Why we repeat the same scroll until the thumb aches.",
+          "The brain as a hamster wheel."
+        ],
+        "layout": "graphic-heavy",
+        "visualIdea": "A simple, clean line graph showing a flatline of productivity vs. a spike of digital engagement."
+      },
+      {
+        "slideNumber": 5,
+        "title": "Satirical Case Studies",
+        "purpose": "Use humor to highlight the absurdity.",
+        "content": [
+          "The 'Refresh' Ritual: A religious experience.",
+          "The 3 AM rabbit hole: A study in existential dread.",
+          "Curating a persona for an audience of bots."
+        ],
+        "layout": "three-column",
+        "visualIdea": "Three minimalist icons representing a clock, a thumb, and a ghost."
+      },
+      {
+        "slideNumber": 6,
+        "title": "The Cost of Infinite Scroll",
+        "purpose": "Highlight the negative impact.",
+        "content": [
+          "The erosion of deep work.",
+          "Trading reality for high-definition static.",
+          "The price of free content is your life force."
+        ],
+        "layout": "quote-focus",
+        "visualIdea": "Large, bold typography stating: 'You aren't the customer, you're the inventory.'"
+      },
+      {
+        "slideNumber": 7,
+        "title": "Conclusion: Reclaiming Agency",
+        "purpose": "Provide a path forward.",
+        "content": [
+          "Acknowledging the addiction is the first step to logging off.",
+          "Turning the screen off to see the world in 4K.",
+          "Reclaiming the right to be bored."
+        ],
+        "layout": "centered-text",
+        "visualIdea": "A stark black slide with a single white 'Power Off' icon."
+      },
+      {
+        "slideNumber": 8,
+        "title": "Reflection",
+        "purpose": "Final Call to Action.",
+        "content": [
+          "When was the last time you did nothing?",
+          "Consider your habits. Consider the cost.",
+          "Now, put your phone down."
+        ],
+        "layout": "minimalist-cta",
+        "visualIdea": "The text 'What will you do with your next hour?' centered on a clean white background."
+      }
+    ]
+  },
+  "slides": [
+    {
+      "slideNumber": 1,
+      "slideTitle": "The Digital Obsession",
+      "componentName": "Slide1",
+      "code": "<div class='w-full h-full bg-slate-50 flex flex-col items-center justify-center relative overflow-hidden p-12'>\n  <style>\n    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }\n    .cursor { animation: blink 1s step-end infinite; }\n  </style>\n  <div class='absolute top-0 left-0 w-full h-full opacity-5 pointer-events-none' style='background-image: radial-gradient(#000 1px, transparent 1px); background-size: 40px 40px;'></div>\n  \n  <div class='z-10 text-center animate-fade-in'>\n    <h1 class='text-5xl font-bold tracking-tighter text-slate-900 mb-6'>\n      The Digital <span class='text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-600'>Obsession</span>\n    </h1>\n    <p class='text-xl text-slate-500 max-w-xl mx-auto leading-relaxed mb-12'>\n      A satirical exploration of our collective descent into the algorithm. Welcome to the end of your attention span.\n    </p>\n    \n    <div class='flex justify-center items-center gap-2'>\n      <div class='w-4 h-8 bg-slate-900 cursor'></div>\n    </div>\n  </div>\n\n  <div class='absolute bottom-10 left-12 text-slate-400 text-sm font-medium uppercase tracking-widest'>\n    Slide 01 / 08\n  </div>\n</div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 2,
+      "slideTitle": "The Landscape: Infinite Nothingness",
+      "componentName": "Slide2",
+      "code": "<div class='w-full h-full bg-slate-50 p-12 flex flex-col justify-between relative'>\n  <div class='absolute inset-0 opacity-[0.03]' style=''></div>\n  \n  <div class='flex items-center justify-between z-10'>\n    <h2 class='text-sm font-mono text-slate-400 uppercase tracking-widest'>02 — The Landscape</h2>\n    <div class='h-px w-16 bg-slate-300'></div>\n  </div>\n\n  <div class='grid grid-cols-2 gap-16 items-center z-10 '>\n    <div class='space-y-8'>\n      <h1 class='text-5xl font-black text-slate-900 tracking-tighter leading-tight'>Infinite<br/><span class='text-slate-400'>Nothingness</span></h1>\n      <ul class='space-y-6'>\n        <li class='flex items-start gap-4'>\n          <div class='w-1.5 h-6 bg-blue-600 mt-1'></div>\n          <p class='text-xl text-slate-700 font-light'>From curiosity to compulsion.</p>\n        </li>\n        <li class='flex items-start gap-4'>\n          <div class='w-1.5 h-6 bg-slate-900 mt-1'></div>\n          <p class='text-xl text-slate-700 font-light'>The evolution of the 'content feed' as a digital pacifier.</p>\n        </li>\n        <li class='flex items-start gap-4'>\n          <div class='w-1.5 h-6 bg-slate-400 mt-1'></div>\n          <p class='text-xl text-slate-700 font-light'>Why we stare into the void and expect it to blink back.</p>\n        </li>\n      </ul>\n    </div>\n\n    <div class='relative h-[400px] bg-white border border-slate-200 shadow-2xl shadow-slate-200/50 rounded-3xl p-6 flex flex-col gap-4'>\n      <div class='w-full h-8 bg-slate-100 rounded-lg'></div>\n      <div class='flex-1 border-2 border-dashed border-slate-200 rounded-xl flex items-center justify-center'>\n        <div class='text-slate-300 text-sm font-mono'>[ ENDLESS SCROLL ]</div>\n      </div>\n      <div class='w-full h-4 bg-slate-100 rounded-full w-3/4'></div>\n    </div>\n  </div>\n\n  <div class='text-xs font-mono text-slate-400 uppercase tracking-widest z-10'>\n    Slide 02 / 08\n  </div>\n</div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 3,
+      "slideTitle": "Defining the Modern Fixation",
+      "componentName": "Slide3",
+      "code": "\n      <div class=\"w-full h-full bg-slate-50 p-12 flex flex-col justify-between relative overflow-hidden\">\n  <div class=\"absolute inset-0 opacity-[0.03]\" style=\"background-image: linear-gradient(to right, #000 1px, transparent 1px), linear-gradient(to bottom, #000 1px, transparent 1px); background-size: 40px 40px;\"></div>\n  \n  <div class=\"flex items-center justify-between z-10\">\n    <h2 class=\"text-sm font-mono text-slate-400 uppercase tracking-widest\">03 — The Definition</h2>\n    <div class=\"h-px w-16 bg-slate-300\"></div>\n  </div>\n\n  <div class=\"flex flex-col gap-12 z-10 animate-slide-up\">\n    <div class=\"max-w-3xl\">\n      <h1 class=\"text-5xl font-black text-slate-900 tracking-tighter leading-tight\">Defining the <br><span class=\"text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-600\">Modern s</span></h1>\n    </div>\n\n    <div class=\"grid grid-cols-1 md:grid-cols-2 gap-8\">\n      <div class=\"bg-white p-8 border border-slate-200 rounded-3xl shadow-xl shadow-blue-900/5\">\n        <div class=\"font-mono text-xs text-blue-600 mb-2\">TERM: HYPER-FIXATOR (n.)</div>\n        <p class=\"text-2xl font-bold text-slate-900 mb-6\">one who converts leisure into labor for the sake of an algorithm.</p>\n        <ul class=\"space-y-4\">\n          <li class=\"text-slate-600 text-lg\">• The birth of the 'Hyper-Fixator'.</li>\n          <li class=\"text-slate-600 text-lg\">• When 'hobby' becomes a full-time unpaid internship.</li>\n          <li class=\"text-slate-600 text-lg\">• The art of losing hours to absolutely nothing.</li>\n        </ul>\n      </div>\n\n      <div class=\"bg-slate-900 p-8 rounded-3xl flex flex-col items-center justify-center text-center text-white\">\n        <svg class=\"w-24 h-24 mb-6 text-indigo-400\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.5\" d=\"M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z\"></path></svg>\n        <p class=\"text-sm font-mono uppercase tracking-widest text-slate-400\">Current Status</p>\n        <p class=\"text-4xl font-black mt-2\">00:00:00</p>\n        <p class=\"text-slate-500 mt-2\">Time spent optimizing the void.</p>\n      </div>\n    </div>\n  </div>\n\n  <div class=\"text-xs font-mono text-slate-400 uppercase tracking-widest z-10\">\n    Slide 03 / 08\n  </div>\n</div>\n    \n    \n  ",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 4,
+      "slideTitle": "The Psychology of Repetition",
+      "componentName": "Slide4",
+      "code": "\n      <div class=\"w-full h-full bg-slate-50 p-12 flex flex-col justify-between relative\">\n  <div class=\"absolute inset-0 opacity-[0.03]\" style=\"background-image: linear-gradient(to right, #000 1px, transparent 1px), linear-gradient(to bottom, #000 1px, transparent 1px); background-size: 40px 40px;\"></div>\n  \n  <div class=\"flex items-center justify-between z-10\">\n    <h2 class=\"text-sm font-mono text-slate-400 uppercase tracking-widest\">04 — The Psychology of Repetition</h2>\n    <div class=\"h-px w-16 bg-slate-300\"></div>\n  </div>\n\n  <div class=\"flex flex-col gap-12 z-10\">\n    <div class=\"max-w-3xl\">\n      <h1 class=\"text-5xl font-black text-slate-900 tracking-tighter leading-tight\">The <span class=\"text-transparent bg-clip-text bg-gradient-to-r from-red-600 to-orange-600\">Hamster Wheel</span><br>of Digital s</h1>\n    </div>\n\n    <div class=\"grid grid-cols-2 gap-8\">\n      <div class=\"bg-white p-8 border border-slate-200 rounded-3xl shadow-xl shadow-red-900/5\">\n        <ul class=\"space-y-6\">\n          <li class=\"flex items-start gap-4\">\n            <span class=\"text-red-500 font-black text-2xl\">01</span>\n            <div>\n              <h3 class=\"font-bold text-slate-900 text-lg\">Dopamine Loops</h3>\n              <p class=\"text-slate-600\">The biological currency of our era. We crave the next ping, not the content.</p>\n            </div>\n          </li>\n          <li class=\"flex items-start gap-4\">\n            <span class=\"text-red-500 font-black text-2xl\">02</span>\n            <div>\n              <h3 class=\"font-bold text-slate-900 text-lg\">The Infinite Scroll</h3>\n              <p class=\"text-slate-600\">Why we repeat the same motion until the thumb aches: the myth of the 'next one'.</p>\n            </div>\n          </li>\n          <li class=\"flex items-start gap-4\">\n            <span class=\"text-red-500 font-black text-2xl\">03</span>\n            <div>\n              <h3 class=\"font-bold text-slate-900 text-lg\">Productivity Flatline</h3>\n              <p class=\"text-slate-600\">Effort approaches zero while engagement spikes. The perfect, hollow cycle.</p>\n            </div>\n          </li>\n        </ul>\n      </div>\n\n      <div class=\"bg-white p-6 border border-slate-200 rounded-3xl flex flex-col justify-end relative overflow-hidden\">\n        <div class=\"absolute inset-0 p-8 flex flex-col justify-center gap-4\">\n           <div class=\"flex items-end gap-2 h-48\">\n              <div class=\"w-1/6 bg-slate-200 h-16 rounded-t\"></div>\n              <div class=\"w-1/6 bg-slate-200 h-12 rounded-t\"></div>\n              <div class=\"w-1/6 bg-slate-200 h-20 rounded-t\"></div>\n              <div class=\"w-1/6 bg-red-500 h-48 rounded-t shadow-lg shadow-red-500/50\"></div>\n              <div class=\"w-1/6 bg-slate-200 h-10 rounded-t\"></div>\n              <div class=\"w-1/6 bg-slate-200 h-14 rounded-t\"></div>\n           </div>\n           <p class=\"text-center text-xs font-mono text-slate-400 mt-4 uppercase\">Engagement vs. Utility</p>\n        </div>\n      </div>\n    </div>\n  </div>\n\n  <div class=\"text-xs font-mono text-slate-400 uppercase tracking-widest z-10\">\n    Slide 04 / 08\n  </div>\n</div>\n    \n    \n  ",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 5,
+      "slideTitle": "Satirical Case Studies",
+      "componentName": "Slide5",
+      "code": "<div class='w-full h-full bg-slate-50 p-12 flex flex-col justify-between relative overflow-hidden'>\n  <div class='absolute inset-0 opacity-[0.03]' style='background-image: linear-gradient(to right, #000 1px, transparent 1px), linear-gradient(to bottom, #000 1px, transparent 1px); background-size: 40px 40px;'></div>\n  \n  <div class='flex items-center justify-between z-10'>\n    <h2 class='text-sm font-mono text-slate-400 uppercase tracking-widest'>05 — Satirical Case Studies</h2>\n    <div class='h-px w-16 bg-slate-300'></div>\n  </div>\n\n  <div class='flex flex-col gap-8 z-10'>\n    <h1 class='text-5xl font-black text-slate-900 tracking-tighter'>Field Notes from the <br><span class='text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-600'>Digital Abyss</span></h1>\n    \n    <div class='grid grid-cols-3 gap-6'>\n      <div class='bg-white p-8 border border-slate-200 rounded-3xl shadow-xl shadow-blue-900/5 flex flex-col gap-4'>\n        <svg class='w-12 h-12 text-blue-500' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><circle cx='12' cy='12' r='10'/><path d='M12 6v6l4 2'/></svg>\n        <h3 class='font-bold text-slate-900 text-xl'>The Refresh Ritual</h3>\n        <p class='text-slate-600 text-sm'>A modern religious experience. We pray to the spinning wheel, hoping for a miracle of new content that never satisfies.</p>\n      </div>\n\n      <div class='bg-white p-8 border border-slate-200 rounded-3xl shadow-xl shadow-blue-900/5 flex flex-col gap-4'>\n        <svg class='w-12 h-12 text-blue-500' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><path d='M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10-4.477 10-10 10zM12 2v20M2 12h20'/></svg>\n        <h3 class='font-bold text-slate-900 text-xl'>The 3 AM Hole</h3>\n        <p class='text-slate-600 text-sm'>A study in existential dread. Investigating the life cycle of vintage toasters while the world sleeps.</p>\n      </div>\n\n      <div class='bg-white p-8 border border-slate-200 rounded-3xl shadow-xl shadow-blue-900/5 flex flex-col gap-4'>\n        <svg class='w-12 h-12 text-blue-500' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><path d='M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2'/><circle cx='12' cy='7' r='4'/></svg>\n        <h3 class='font-bold text-slate-900 text-xl'>Bot-Audience Curators</h3>\n        <p class='text-slate-600 text-sm'>Crafting a high-fidelity digital persona for an audience of 90% algorithms and 10% bored strangers.</p>\n      </div>\n    </div>\n  </div>\n\n  <div class='text-xs font-mono text-slate-400 uppercase tracking-widest z-10'>\n    Slide 05 / 08\n  </div>\n</div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 6,
+      "slideTitle": "The Cost of Infinite Scroll",
+      "componentName": "Slide6",
+      "code": "\n      \n      <div class=\"w-full h-full bg-slate-50 p-12 flex flex-col justify-between relative overflow-hidden\">\n  <div class=\"absolute inset-0 opacity-[0.03]\" style=\"background-image: radial-gradient(#000 1px, transparent 1px); background-size: 30px 30px;\"></div>\n  \n  <div class=\"flex items-center justify-between z-10\">\n    <h2 class=\"text-sm font-mono text-slate-400 uppercase tracking-widest\">06 — The Cost of Infinite Scroll</h2>\n    <div class=\"h-px w-16 bg-slate-300\"></div>\n  </div>\n\n  <div class=\"flex-1 flex flex-col justify-center gap-12 z-10 animate-fade-in\">\n    <h1 class=\"text-5xl font-black text-slate-900 tracking-tighter leading-tight max-w-3xl\">\n      You aren't acustomer,<br>\n      <span class=\"text-transparent bg-clip-text bg-gradient-to-r from-slate-900 to-slate-500\">you're the inventory.</span>\n    </h1>\n\n    <div class=\"grid grid-cols-3 gap-8\">\n      <div class=\"bg-white p-6 border border-slate-200 rounded-2xl shadow-xl shadow-slate-200/50\">\n        <div class=\"text-2xl mb-2\">📉</div>\n        <h3 class=\"font-bold text-slate-900 mb-2\">The Erosion of Deep Work</h3>\n        <p class=\"text-sm text-slate-600\">Fragmented attention spans make sustained cognitive effort a relic of the past.</p>\n      </div>\n      <div class=\"bg-white p-6 border border-slate-200 rounded-2xl shadow-xl shadow-slate-200/50\">\n        <div class=\"text-2xl mb-2\">🖼️</div>\n        <h3 class=\"font-bold text-slate-900 mb-2\">Static Reality</h3>\n        <p class=\"text-sm text-slate-600\">Trading the kinetic energy of life for high-definition, curated static visuals.</p>\n      </div>\n      <div class=\"bg-white p-6 border border-slate-200 rounded-2xl shadow-xl shadow-slate-200/50\">\n        <div class=\"text-2xl mb-2\">⏳</div>\n        <h3 class=\"font-bold text-slate-900 mb-2\">The Price</h3>\n        <p class=\"text-sm text-slate-600\">Infinite content is never free; it is paid in the currency of your life force.</p>\n      </div>\n    </div>\n  </div>\n\n  <div class=\"text-xs font-mono text-slate-400 uppercase tracking-widest z-10\">\n    Slide 06 / 08\n  </div>\n</div>\n    \n    \n  \n    \n    \n  ",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 7,
+      "slideTitle": "Conclusion: Reclaiming Agency",
+      "componentName": "Slide7",
+      "code": "<div class='w-full h-full bg-slate-900 p-12 flex flex-col justify-between relative overflow-hidden'>\n  <div class='absolute inset-0 opacity-[0.05]' style='background-image: radial-gradient(#fff 1px, transparent 1px); background-size: 40px 40px;'></div>\n  \n  <div class='flex items-center justify-between z-10'>\n    <h2 class='text-sm font-mono text-slate-500 uppercase tracking-widest'>07 — Reclaiming Agency</h2>\n    <div class='h-px w-16 bg-slate-700'></div>\n  </div>\n\n  <div class='flex-1 flex flex-col items-center justify-center gap-10 z-10 animate-fade-in'>\n    <div class='w-32 h-32 rounded-full border-4 border-slate-700 flex items-center justify-center mb-4 hover:border-white transition-colors duration-500 cursor-pointer group'>\n      <svg class='w-12 h-12 text-slate-500 group-hover:text-white transition-colors' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'>\n        <path d='M18.36 6.64a9 9 0 1 1-12.73 0'></path>\n        <line x1='12' y1='2' x2='12' y2='12'></line>\n      </svg>\n    </div>\n\n    <div class='text-center space-y-6'>\n      <p class='text-2xl text-slate-300 font-light max-w-2xl leading-relaxed'>Acknowledging the addiction is the first step to <span class='text-white font-bold'>logging off</span>.</p>\n      <p class='text-2xl text-slate-300 font-light max-w-2xl leading-relaxed'>Turning the screen off to <span class='text-white font-bold'>see the world in 4K</span>.</p>\n      <p class='text-2xl text-slate-300 font-light max-w-2xl leading-relaxed'>Reclaiming the <span class='text-white font-bold'>right to be bored</span>.</p>\n    </div>\n\n    <div class='mt-8 px-6 py-2 border border-slate-700 text-slate-500 text-sm font-mono uppercase tracking-widest'>\n      Disconnect to reconnect\n    </div>\n  </div>\n\n  <div class='text-xs font-mono text-slate-700 uppercase tracking-widest z-10'>\n    Slide 07 / 08\n  </div>\n</div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 8,
+      "slideTitle": "Reflection",
+      "componentName": "Slide8",
+      "code": "\n      \n      <div class=\"w-full h-full bg-white p-12 flex flex-col justify-between relative overflow-hidden\">\n  <style>\n    @keyframes fade-in { from { opacity: 0; } to { opacity: 1; } }\n    .animate-fade-in { animation: fade-in 1.5s ease-out forwards; }\n  </style>\n  \n  <div class=\"absolute inset-0 opacity-[0.03]\" style=\"background-image: linear-gradient(to right, #000 1px, transparent 1px), linear-gradient(to bottom, #000 1px, transparent 1px); background-size: 40px 40px;\"></div>\n\n  <div class=\"flex items-center justify-between z-10\">\n    <h2 class=\"text-sm font-mono text-slate-400 uppercase tracking-widest\">08 — Reflection</h2>\n    <div class=\"h-px w-16 bg-slate-200\"></div>\n  </div>\n\n  <div class=\"flex-1 flex flex-col items-center justify-center gap-12 z-10 animate-fade-in\">\n    <div class=\"max-w-3xl text-center space-y-8\">\n      <h1 class=\"text-5xl font-black text-slate-900 tracking-tighter leading-tight\">\n        What will you doess with <br> your next hour?\n      </h1>\n      <div class=\"w-24 h-1 bg-slate-900 mx-auto\"></div>\n    </div>\n\n    <div class=\"grid grid-cols-1 md:grid-cols-3 gap-6 w-full max-w-4xl\">\n      <div class=\"p-6 border border-slate-100 bg-slate-50\">\n        <p class=\"text-slate-500 font-mono text-xs mb-2\">01</p>\n        <p class=\"text-slate-800 font-medium\">When was the last time you did nothing?</p>\n      </div>\n      <div class=\"p-6 border border-slate-100 bg-slate-50\">\n        <p class=\"text-slate-500 font-mono text-xs mb-2\">02</p>\n        <p class=\"text-slate-800 font-medium\">Consider your habits. Consider the cost.</p>\n      </div>\n      <div class=\"p-6 border border-slate-900 bg-slate-900\">\n        <p class=\"text-slate-400 font-mono text-xs mb-2\">03</p>\n        <p class=\"text-white font-bold tracking-tight\">Now, put your phone down.</p>\n      </div>\n    </div>\n  </div>\n\n  <div class=\"text-xs font-mono text-slate-400 uppercase tracking-widest z-10\">\n    End of Presentation\n  </div>\n</div>\n    \n    \n  \n    \n    \n  ",
+      "status": "approved"
+    }
+  ],
+  "currentStep": "chat"
+}

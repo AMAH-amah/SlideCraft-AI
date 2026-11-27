@@ -1,0 +1,370 @@
+{
+  "id": "dd81a720-e6b2-4535-8ac9-9187ffe68d46",
+  "name": "Mastering the Past Simple: Engaging Young Learners",
+  "createdAt": 1779048632699,
+  "updatedAt": 1783978261242,
+  "chatHistory": [
+    {
+      "role": "assistant",
+      "content": "Hello! I'm your SlideCraft AI consultant. I'll help you plan a professional presentation.\n\nTo get started, tell me:\n• **What's the topic** of your presentation?\n• **Who is your audience?**\n\nOr pick a template below to get started quickly!",
+      "id": "a91930d7-ea94-4a0a-9c37-ed938c68d1b1",
+      "timestamp": 1779048067139
+    },
+    {
+      "role": "user",
+      "content": "I need an educational presentation about a technical topic for a conference.",
+      "id": "fbb592e4-5420-402d-8407-cd8f6df921e4",
+      "timestamp": 1779048073049
+    },
+    {
+      "role": "assistant",
+      "content": "That sounds like a great project. To help me refine the narrative and structure, could you tell me:\n\n*   **What is the specific technical topic** you are presenting?\n*   **What is your primary goal?** (e.g., Do you want to teach them a new skill, convince them to adopt a specific technology, or provide a high-level overview of a trend?)",
+      "id": "aacd0bfc-22ec-451b-952e-6c871b6059b1",
+      "timestamp": 1779048076014
+    },
+    {
+      "role": "user",
+      "content": "i wanna explain past simple",
+      "id": "272dd2ca-5304-4da3-bafd-b391826c7f23",
+      "timestamp": 1779048082417
+    },
+    {
+      "role": "assistant",
+      "content": "Got it. Teaching the **Past Simple** tense is a great challenge, as it requires balancing clear rules with practical usage.\n\nTo help me tailor the structure for your conference audience, could you tell me:\n\n*   **Who exactly is the audience?** (e.g., Are they fellow language teachers, ESL students, or professionals looking to polish their communication skills?)\n*   **What is the desired tone?** (e.g., Should it be academic and formal, or interactive and high-energy?)",
+      "id": "52eae005-e095-4bc3-b2ab-0857e7346029",
+      "timestamp": 1779048084327
+    },
+    {
+      "role": "user",
+      "content": "lang teacher,",
+      "id": "f58ad2f5-e8de-4060-a146-7f0edad09db1",
+      "timestamp": 1779048105927
+    },
+    {
+      "role": "assistant",
+      "content": "Excellent. Since your audience consists of **fellow language teachers**, we can focus on pedagogical strategies, common pitfalls, and effective classroom activities rather than just the grammar rules themselves.\n\nTo continue planning, please let me know:\n\n*   **Slide Count:** About how many slides are you aiming for to fit your time slot?\n*   **Key Points:** What are the 2–3 \"must-have\" takeaways you want your peers to leave with? (e.g., specific teaching frameworks, error correction tips, or engagement tactics?)",
+      "id": "542382ee-de83-4c38-b7a5-68765d2785a0",
+      "timestamp": 1779048108479
+    },
+    {
+      "role": "user",
+      "content": "11 slide",
+      "id": "e8653c82-44bc-4cad-b83d-5a10bb2a27ec",
+      "timestamp": 1779048146443
+    },
+    {
+      "role": "assistant",
+      "content": "Got it—**11 slides** is a perfect length to keep a pedagogical session focused and punchy.\n\nTo round out our strategy, could you let me know:\n\n*   **Key Points:** What are the 2–3 \"must-have\" takeaways you want your peers to leave with? (e.g., a specific teaching framework, a new way to handle irregular verb memorization, or a favorite classroom game?)\n*   **Visual Style:** Since this is for a teacher conference, are you aiming for a clean, minimalist look, or something more colorful and illustrative that mimics classroom materials?",
+      "id": "3bcf2bbd-1069-4ac3-a36d-0706f63dfcad",
+      "timestamp": 1779048149214
+    },
+    {
+      "role": "user",
+      "content": "a favorite classroom game",
+      "id": "818a72ac-4e88-46a6-b96f-165fde4b5ece",
+      "timestamp": 1779048185014
+    },
+    {
+      "role": "assistant",
+      "content": "Got it. Let’s lock in those takeaways and the look of the deck.\n\n*   **Key Points:** We have \"a favorite classroom game\" as a must-have. What are the other **1–2 key pedagogical takeaways**? (e.g., perhaps a specific strategy for teaching irregular verbs or a method for error correction?)\n*   **Visual Style:** Are you aiming for a **clean, minimalist look** (professional and academic) or something **colorful and illustrative** (mimicking classroom materials/posters)? \n\nOnce we have these, we can discuss the **required sections** and your **Call to Action**.",
+      "id": "71a22c8e-3e96-4774-b404-31ea37384dd7",
+      "timestamp": 1779048187609
+    },
+    {
+      "role": "user",
+      "content": "something colorful and illustrative (mimicking classroom materials/posters)",
+      "id": "57ecbde7-8949-4968-bf3f-176d39eb5223",
+      "timestamp": 1779048218311
+    },
+    {
+      "role": "assistant",
+      "content": "Great choice. A **colorful, classroom-inspired aesthetic** will definitely resonate with teachers and keep the energy high.\n\nTo wrap up our planning, let's nail down the final details:\n\n*   **Key Points:** We have the \"favorite classroom game.\" What are the **other 1–2 pedagogical takeaways** you want to emphasize? (e.g., *a strategy for teaching irregular verbs*, *common student misconceptions*, or *effective error correction techniques*?)\n*   **Call to Action (CTA):** At the end of the presentation, what do you want your colleagues to do? (e.g., *download your lesson plan handout*, *join a mailing list for more resources*, or *try the game in their next class*?)\n\nOnce I have these, I can draft your **11-slide outline**!",
+      "id": "afc3cfeb-597a-44e2-9489-dd1e10c4fbfc",
+      "timestamp": 1779048220877
+    },
+    {
+      "role": "user",
+      "content": "i want it for children",
+      "id": "aed1f407-1274-4582-9f09-a633270b8d89",
+      "timestamp": 1779048664262
+    },
+    {
+      "role": "assistant",
+      "content": "That is an important clarification! Since the audience is **language teachers who work with children**, the focus shifts from purely academic theory to **engagement, gamification, and keeping young learners motivated.**\n\nTo finalize our strategy, let’s refine these last two points:\n\n*   **Key Points:** Since we are focusing on children, should we include **a strategy for teaching irregular verbs in a child-friendly way** (e.g., using storytelling or visual mnemonics) and **tips for managing common misconceptions**? Or do you have other specific pedagogical priorities?\n*   **Call to Action (CTA):** What is the one thing you want these teachers to do immediately after the session? (e.g., *Download a \"Past Simple Game Kit\" PDF*, *sign up for a newsletter of weekly classroom activities*, or *commit to testing your specific game in their next lesson*?)\n\nOnce you confirm these, I will generate your **11-slide outline**!",
+      "id": "0cbaf196-39eb-480d-a349-60d4731c8014",
+      "timestamp": 1779048667452
+    },
+    {
+      "role": "user",
+      "content": "i want it in light mode",
+      "id": "a9329b94-69c1-4e10-ac80-580cf7ad3cd1",
+      "timestamp": 1779048729611
+    },
+    {
+      "role": "assistant",
+      "content": "Understood! We will go with a **bright, high-contrast Light Mode design** to ensure the visuals are crisp, readable, and mimic a vibrant, well-lit classroom environment.\n\nTo finalize our strategy and get to your 11-slide outline, please confirm the following:\n\n*   **Key Points:** Are you happy with the strategy of **(1) Child-friendly irregular verb storytelling/mnemonics**, **(2) Managing common misconceptions**, and **(3) Your favorite classroom game** as the core takeaways?\n*   **Call to Action (CTA):** Which of these would be most valuable for the teachers? (e.g., *Downloading a \"Past Simple Game Kit\" PDF* or *committing to testing the game in their next class*?)\n\nOnce you confirm these, I will generate your full 11-slide deck structure!",
+      "id": "05e85662-b064-471d-a117-ed6ff741b460",
+      "timestamp": 1779048732497
+    }
+  ],
+  "clientBrief": {
+    "projectTitle": "Mastering the Past Simple: Engaging Young Learners",
+    "clientName": "Language Teacher",
+    "companyName": "Shokhro School",
+    "topic": "Pedagogical strategies for teaching Past Simple to children",
+    "audience": "children",
+    "goal": "Equip teachers with effective, engaging methods to teach Past Simple through storytelling, misconception management, and gamification.",
+    "slideCount": 11,
+    "tone": "inspirational",
+    "visualStyle": "colorful and illustrative (classroom-inspired)",
+    "colors": [
+      "#FFD700",
+      "#FF6B6B",
+      "#4ECDC4",
+      "#FFFFFF",
+      "#45B7D1"
+    ],
+    "keyPoints": [
+      "Child-friendly irregular verb storytelling and mnemonics",
+      "Strategies for managing common student misconceptions",
+      "Implementation of a favorite interactive classroom game"
+    ],
+    "requiredSections": [
+      "Introduction to Past Simple for Young Learners",
+      "The Power of Storytelling for Irregular Verbs",
+      "Identifying and Addressing Common Misconceptions",
+      "Gamification: The Classroom Game Showcase",
+      "Practical Application and Q&A"
+    ],
+    "callToAction": "Download the 'Past Simple Game Kit' PDF to use in your next class."
+  },
+  "presentationPlan": {
+    "title": "Mastering the Past Simple: Engaging Young Learners",
+    "theme": "Vibrant, hand-drawn classroom illustration style with playful characters, bold color blocks, and interactive visual metaphors to make grammar engaging for young learners.",
+    "style": {
+      "colors": [
+        "#FFD700",
+        "#FF6B6B",
+        "#4ECDC4",
+        "#FFFFFF",
+        "#45B7D1"
+      ],
+      "font": "Fredoka One & Inter",
+      "animationStyle": "smooth"
+    },
+    "slides": [
+      {
+        "slideNumber": 1,
+        "title": "Mastering the Past Simple: Engaging Young Learners",
+        "purpose": "Set the tone, introduce the workshop, and spark curiosity with a cheerful classroom scene.",
+        "content": [
+          "Shokhro School Teacher Workshop",
+          "Storytelling • Misconception Fixes • Gamification",
+          "Download the 'Past Simple Game Kit' at the end!"
+        ],
+        "layout": "center-hero",
+        "visualIdea": "A large, friendly chalkboard background with hand-drawn doodles: a clock turning backward, verb cards, and smiling child characters. Title in bold Fredoka One with gold (#FFD700) highlight. Subtitle in Inter. Animated confetti burst in coral (#FF6B6B) and teal (#4ECDC4) on load."
+      },
+      {
+        "slideNumber": 2,
+        "title": "Why Past Simple Matters for Young Learners",
+        "purpose": "Establish relevance: connect past tense to children's daily storytelling and cognitive development.",
+        "content": [
+          "Foundation for narrative skills",
+          "Builds confidence in expressing experiences",
+          "Gateway to more complex tenses"
+        ],
+        "layout": "split-screen",
+        "visualIdea": "Left side: illustrated child telling a story to peers (speech bubbles with simple past verbs). Right side: three icon cards (brain, speech bubble, ladder) in teal, coral, gold. Soft watercolor wash background in pale blue (#45B7D1 at 10% opacity)."
+      },
+      {
+        "slideNumber": 3,
+        "title": "Top Challenges in Teaching Past Simple",
+        "purpose": "Acknowledge teacher pain points to build empathy before offering solutions.",
+        "content": [
+          "Irregular verb overload",
+          "Overgeneralization errors (e.g., 'goed')",
+          "Low engagement with drill-based methods"
+        ],
+        "layout": "3-column-grid",
+        "visualIdea": "Three illustrated sticky notes on a corkboard, each with a challenge icon: tangled verb vines, a broken ruler (overgeneralization), a sleeping student. Colors: coral, teal, gold. Pushpins cast subtle shadows."
+      },
+      {
+        "slideNumber": 4,
+        "title": "The Power of Storytelling for Irregular Verbs",
+        "purpose": "Introduce storytelling as a brain-friendly framework for memorizing irregular forms.",
+        "content": [
+          "Contextualizes verbs in memorable narratives",
+          "Leverages episodic memory",
+          "Encourages emotional connection"
+        ],
+        "layout": "offset-asymmetric",
+        "visualIdea": "A winding story path across the slide: stepping stones labeled with verb pairs (go/went, eat/ate). A child character hops along, leaving glitter trails in gold. Background: soft gradient from white to pale teal. Hand-drawn stars and thought bubbles."
+      },
+      {
+        "slideNumber": 5,
+        "title": "Child-Friendly Irregular Verb Stories & Mnemonics",
+        "purpose": "Provide ready-to-use mini-stories and memory hooks for the trickiest verbs.",
+        "content": [
+          "‘The Mouse Who Ate the Clock’ → ate",
+          "‘The Bird That Flew to the Moon’ → flew",
+          "‘The Boy Who Caught a Cloud’ → caught"
+        ],
+        "layout": "card-grid",
+        "visualIdea": "Three portrait cards like storybook covers. Each shows a whimsical scene (mouse eating a clock, bird in space, boy jumping). Titles in Fredoka One, verb highlighted in coral. Hover/tap reveals the past form in gold with a sparkle animation."
+      },
+      {
+        "slideNumber": 6,
+        "title": "Live Storytelling Activity: ‘Verb Adventure’",
+        "purpose": "Demonstrate a collaborative classroom activity where students build a story using target verbs.",
+        "content": [
+          "Teacher starts with a prompt",
+          "Each child adds a sentence with an irregular verb",
+          "Class illustrates the final story"
+        ],
+        "layout": "split-screen",
+        "visualIdea": "Left: teacher holding a 'Story Starter' card. Right: a growing comic strip with blank panels, each waiting for a verb. Speech bubbles show example sentences. Color-coded verb cards (gold for regular, teal for irregular) float at bottom."
+      },
+      {
+        "slideNumber": 7,
+        "title": "Identifying Common Misconceptions",
+        "purpose": "Equip teachers to spot and name frequent errors before they fossilize.",
+        "content": [
+          "Adding -ed to irregulars (runned, swimmed)",
+          "Confusing past with present (I go yesterday)",
+          "Omitting auxiliary in questions (Where you went?)"
+        ],
+        "layout": "3-column-grid",
+        "visualIdea": "Three 'error monster' characters: a red -ed suffix monster, a time-travel confused clock, a question mark with a missing piece. Each labeled with the misconception. Playful, not scary. Background: subtle graph paper pattern."
+      },
+      {
+        "slideNumber": 8,
+        "title": "Strategies to Address Misconceptions",
+        "purpose": "Give concrete, positive correction techniques that preserve confidence.",
+        "content": [
+          "‘Verb Detective’: students hunt for errors in funny sentences",
+          "‘Time Machine’ gestures: point back for past, forward for future",
+          "‘Question Builder’ manipulatives: physical word cards"
+        ],
+        "layout": "offset-asymmetric",
+        "visualIdea": "Three strategy stations connected by a dotted teacher path. Station 1: magnifying glass over a sentence. Station 2: child making a backward gesture with a glowing trail. Station 3: hands arranging colorful word cards. Icons in coral, teal, gold."
+      },
+      {
+        "slideNumber": 9,
+        "title": "Gamification Showcase: ‘Past Simple Game Show’",
+        "purpose": "Reveal the flagship interactive game: a quiz-show format that drills verbs joyfully.",
+        "content": [
+          "Teams spin a verb wheel → act out or say past form",
+          "Bonus rounds: ‘Mime the Verb’, ‘Fix the Sentence’",
+          "Scoreboard with star stickers, not points"
+        ],
+        "layout": "center-hero",
+        "visualIdea": "A vibrant game show set: spinning wheel divided into verb categories (gold, teal, coral). Host microphone, team podiums with child avatars. Confetti explosion when correct. UI elements mimic the Game Kit PDF preview."
+      },
+      {
+        "slideNumber": 10,
+        "title": "Practical Application: Bringing It All Together",
+        "purpose": "Synthesize storytelling, correction, and gamification into a weekly lesson flow.",
+        "content": [
+          "Monday: Story Introduction + Verb Mnemonics",
+          "Wednesday: Misconception Hunt + Mini-Game",
+          "Friday: Full Game Show + Reflection Journal"
+        ],
+        "layout": "split-screen",
+        "visualIdea": "A weekly planner spread with illustrated days. Monday: storybook. Wednesday: detective hat. Friday: trophy. Arrows flow between days. Small icons of the game kit components (cards, wheel, stickers) tucked in corners."
+      },
+      {
+        "slideNumber": 11,
+        "title": "Q&A & Your Past Simple Game Kit",
+        "purpose": "Open floor for questions and deliver the call to action with a tangible resource.",
+        "content": [
+          "Ask anything about implementation",
+          "Download the free ‘Past Simple Game Kit’ PDF",
+          "Includes: verb cards, wheel template, story prompts, scoreboard"
+        ],
+        "layout": "center-hero",
+        "visualIdea": "A large gift box wrapped in teal paper with a gold bow. Lid open, spilling out game components (cards, spinner, stickers) in 3D. QR code on the box side for download. Floating particles in coral and gold. Text: ‘Your turn to play!’ in Fredoka One."
+      }
+    ]
+  },
+  "slides": [
+    {
+      "slideNumber": 1,
+      "slideTitle": "Slide 1",
+      "componentName": "Slide1",
+      "code": "",
+      "status": "pending"
+    },
+    {
+      "slideNumber": 2,
+      "slideTitle": "Slide 2",
+      "componentName": "Slide2",
+      "code": "",
+      "status": "pending"
+    },
+    {
+      "slideNumber": 3,
+      "slideTitle": "Slide 3",
+      "componentName": "Slide3",
+      "code": "",
+      "status": "pending"
+    },
+    {
+      "slideNumber": 4,
+      "slideTitle": "Slide 4",
+      "componentName": "Slide4",
+      "code": "",
+      "status": "pending"
+    },
+    {
+      "slideNumber": 5,
+      "slideTitle": "Slide 5",
+      "componentName": "Slide5",
+      "code": "",
+      "status": "pending"
+    },
+    {
+      "slideNumber": 6,
+      "slideTitle": "Slide 6",
+      "componentName": "Slide6",
+      "code": "",
+      "status": "pending"
+    },
+    {
+      "slideNumber": 7,
+      "slideTitle": "Slide 7",
+      "componentName": "Slide7",
+      "code": "",
+      "status": "pending"
+    },
+    {
+      "slideNumber": 8,
+      "slideTitle": "Slide 8",
+      "componentName": "Slide8",
+      "code": "",
+      "status": "pending"
+    },
+    {
+      "slideNumber": 9,
+      "slideTitle": "Slide 9",
+      "componentName": "Slide9",
+      "code": "",
+      "status": "pending"
+    },
+    {
+      "slideNumber": 10,
+      "slideTitle": "Slide 10",
+      "componentName": "Slide10",
+      "code": "",
+      "status": "pending"
+    },
+    {
+      "slideNumber": 11,
+      "slideTitle": "Slide 11",
+      "componentName": "Slide11",
+      "code": "",
+      "status": "pending"
+    }
+  ],
+  "currentStep": "plan"
+}

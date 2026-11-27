@@ -1,0 +1,183 @@
+{
+  "id": "aae74976-2fdd-41a5-9767-0f5ec0295edf",
+  "name": "مبادرة التثقيف المعرفي",
+  "createdAt": 1779997685414,
+  "updatedAt": 1779998278798,
+  "chatHistory": [
+    {
+      "role": "assistant",
+      "content": "Hello! I'm your SlideCraft AI consultant. I'll help you plan a professional presentation.\n\nTo get started, tell me:\n• **What's the topic** of your presentation?\n• **Who is your audience?**\n\nOr pick a template below to get started quickly!",
+      "id": "582ab40a-7fb3-4e24-b25c-40bb810ee8dd",
+      "timestamp": 1779997686834
+    },
+    {
+      "role": "user",
+      "content": "احكي معي بالعربي",
+      "id": "a69a1aa7-32c9-4a17-bb9e-184f0b9ec289",
+      "timestamp": 1779997717130
+    },
+    {
+      "role": "assistant",
+      "content": "أهلاً بك! يسعدني جداً أن أساعدك في إعداد عرضك التقديمي باللغة العربية.\n\nلنبدأ بالأساسيات:\n\n*   **ما هو موضوع العرض التقديمي؟**\n*   **من هو جمهورك المستهدف؟** (مثلاً: زملاء عمل، مستثمرون، طلاب، أو عملاء محتملون)",
+      "id": "365f110e-b6ba-4ec1-9118-c6eeeb4515d3",
+      "timestamp": 1779997720164
+    },
+    {
+      "role": "user",
+      "content": "ثقفثقف",
+      "id": "1f97aea1-091d-4563-8dd1-825e22dee1df",
+      "timestamp": 1779997746641
+    },
+    {
+      "role": "assistant",
+      "content": "أهلاً بك! يبدو أنك كتبت \"ثقفثقف\" - هل تقصد أن موضوع العرض يدور حول **التثقيف** أو **نشر المعرفة** في مجال معين؟\n\nلمساعدتك بشكل أدق، يرجى توضيح:\n\n1. **ما هو المجال أو الموضوع المحدد الذي ترغب في التثقيف حوله؟**\n2. **من هم الأشخاص الذين ستوجه لهم هذا العرض؟** (مثلاً: موظفون جدد، عامة الناس، أو فئة عمرية محددة؟)\n\nبانتظار إجابتك لننتقل للخطوة التالية!",
+      "id": "3d6fde68-3142-4904-affc-29ca8018263a",
+      "timestamp": 1779997749185
+    }
+  ],
+  "clientBrief": {
+    "projectTitle": "مبادرة التثقيف المعرفي",
+    "clientName": "غير محدد",
+    "companyName": "غير محدد",
+    "topic": "نشر المعرفة والتثقيف العام",
+    "audience": "عامة الناس",
+    "goal": "رفع مستوى الوعي والمعرفة حول موضوع محدد",
+    "slideCount": 2,
+    "tone": "professional",
+    "visualStyle": "modern minimalist",
+    "colors": [
+      "#2C3E50",
+      "#3498DB",
+      "#ECF0F1"
+    ],
+    "keyPoints": [
+      "أهمية المعرفة في العصر الحديث",
+      "تحديات الوصول إلى المعلومة الصحيحة",
+      "استراتيجيات التعلم المستمر",
+      "تطبيق المعرفة في الحياة اليومية"
+    ],
+    "requiredSections": [
+      "المقدمة",
+      "تعريف المشكلة",
+      "الحلول المقترحة",
+      "النتائج المتوقعة",
+      "الخاتمة"
+    ],
+    "callToAction": "ابدأ رحلة التعلم اليوم"
+  },
+  "presentationPlan": {
+    "title": "مبادرة التثقيف المعرفي",
+    "theme": "Modern minimalist educational awareness",
+    "style": {
+      "colors": [
+        "#2C3E50",
+        "#3498DB",
+        "#ECF0F1"
+      ],
+      "font": "Cairo",
+      "animationStyle": "smooth"
+    },
+    "slides": [
+      {
+        "slideNumber": 1,
+        "title": "المعرفة: بوصلة العصر الحديث",
+        "purpose": "المقدمة وتعريف المشكلة",
+        "content": [
+          "أهمية المعرفة في العصر الرقمي المتسارع",
+          "تحديات التضليل وصعوبة الوصول إلى المعلومة الصحيحة"
+        ],
+        "layout": "split",
+        "visualIdea": "Iconography representing information flow with a clean, high-contrast background."
+      },
+      {
+        "slideNumber": 2,
+        "title": "طريقك نحو التميز المعرفي",
+        "purpose": "تقديم الحلول والنتائج والدعوة للعمل",
+        "content": [
+          "استراتيجيات التعلم المستمر وتطبيقها في الحياة اليومية",
+          "النتائج المتوقعة: بناء مجتمع واعٍ ومتمكن",
+          "ابدأ رحلة التعلم اليوم"
+        ],
+        "layout": "centered",
+        "visualIdea": "A minimalist graphic showing a path leading to a light bulb icon, symbolizing enlightenment."
+      }
+    ]
+  },
+  "slides": [
+    {
+      "slideNumber": 1,
+      "slideTitle": "مستقبل التعليم الرقمي: استراتيجية التحول",
+      "componentName": "Slide1",
+      "code": "<style>@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;700;900&display=swap');body{font-family:'Cairo',sans-serif;}</style><div class='w-full h-full relative overflow-hidden bg-slate-50 flex flex-col justify-center items-center p-12 text-center'><div class='absolute top-0 left-0 w-full h-full opacity-[0.03]' style='background-image: radial-gradient(#0056b3 1px, transparent 1px); background-size: 30px 30px;'></div><div class='absolute -top-20 -right-20 w-96 h-96 bg-blue-200 rounded-full blur-[120px] opacity-30'></div><div class='z-10 animate-fade-in'><div class='inline-flex items-center justify-center p-4 bg-white rounded-2xl shadow-xl shadow-blue-900/10 mb-8 border border-slate-100'><svg class='w-16 h-16 text-blue-600' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'><path d='M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5'></path></svg></div><h1 class='text-5xl font-black text-slate-900 tracking-tight mb-6'>مستقبل التعليم الرقمي:<br/><span class='text-transparent bg-clip-text bg-gradient-to-r from-blue-700 to-blue-500'>استراتيجية التحول</span></h1><div class='w-24 h-1.5 bg-blue-600 mx-auto rounded-full mb-8'></div><div class='space-y-3 text-slate-600 text-xl font-light'><p>تمكين الأجيال القادمة عبر الابتكار</p><p>رؤية استراتيجية للتحول الرقمي التعليمي</p></div></div><div class='absolute bottom-10 left-10 text-slate-400 text-sm font-medium'>01 / 10</div></div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 2,
+      "slideTitle": "رؤية التحول",
+      "componentName": "Slide2",
+      "code": "<style>@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700;900&display=swap');body{font-family:'Cairo',sans-serif;}</style><div class='w-full h-full p-12 flex flex-col justify-between bg-slate-50 relative overflow-hidden'><div class='absolute top-0 left-0 w-full h-full opacity-[0.03]' style='background-image: radial-gradient(#0056b3 1px, transparent 1px); background-size: 30px 30px;'></div><div class='absolute -bottom-20 -left-20 w-80 h-80 bg-blue-100 rounded-full blur-[100px] opacity-50'></div><header class='flex justify-between items-center z-10'><h2 class='text-2xl font-bold text-slate-800 tracking-tight'>رؤية التحول</h2><div class='text-blue-600 font-bold'>02 / 10</div></header><main class='grid grid-cols-2 gap-12 items-center flex-grow py-8 z-10'><div class='space-y-8'><div class='flex items-start gap-5 p-6 bg-white rounded-2xl shadow-xl shadow-blue-900/5 border border-slate-100'><div class='w-12 h-12 flex items-center justify-center bg-blue-50 text-blue-600 rounded-xl font-bold text-xl'>01</div><div><h3 class='text-xl font-bold text-slate-900 mb-1'>التعليم كركيزة أساسية</h3><p class='text-slate-600'>بناء نظام تعليمي مرن يدعم التنمية المستدامة.</p></div></div><div class='flex items-start gap-5 p-6 bg-white rounded-2xl shadow-xl shadow-blue-900/5 border border-slate-100'><div class='w-12 h-12 flex items-center justify-center bg-blue-50 text-blue-600 rounded-xl font-bold text-xl'>02</div><div><h3 class='text-xl font-bold text-slate-900 mb-1'>دمج التقنية</h3><p class='text-slate-600'>تعزيز مخرجات التعلم عبر أدوات رقمية متطورة.</p></div></div><div class='flex items-start gap-5 p-6 bg-white rounded-2xl shadow-xl shadow-blue-900/5 border border-slate-100'><div class='w-12 h-12 flex items-center justify-center bg-blue-50 text-blue-600 rounded-xl font-bold text-xl'>03</div><div><h3 class='text-xl font-bold text-slate-900 mb-1'>سوق العمل المستقبلي</h3><p class='text-slate-600'>إعداد جيل يمتلك مهارات القرن الحادي والعشرين.</p></div></div></div><div class='flex justify-center items-center h-full'><div class='w-full aspect-square bg-gradient-to-br from-blue-600 to-blue-400 rounded-3xl flex items-center justify-center relative overflow-hidden'><svg class='w-48 h-48 text-white opacity-90' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'><path d='M4 19.5A2.5 2.5 0 0 1 6.5 17H20'></path><path d='M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z'></path><path d='M12 6v12'></path><path d='M9 9h6'></path></svg></div></div></main></div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 3,
+      "slideTitle": "تحليل الوضع الراهن",
+      "componentName": "Slide3",
+      "code": "<style>@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700;900&display=swap');body{font-family:'Cairo',sans-serif;}</style><div class='w-full h-full p-12 flex flex-col justify-between bg-slate-50 relative overflow-hidden'><div class='absolute top-0 right-0 w-full h-full opacity-[0.03]' style='background-image: radial-gradient(#0056b3 1px, transparent 1px); background-size: 30px 30px;'></div><div class='absolute -top-20 -right-20 w-96 h-96 bg-blue-100 rounded-full blur-[100px] opacity-40'></div><header class='flex justify-between items-center z-10'><h2 class='text-2xl font-bold text-slate-800 tracking-tight'>تحليل الوضع الراهن</h2><div class='text-blue-600 font-bold'>03 / 10</div></header><main class='grid grid-cols-2 gap-12 items-center flex-grow py-8 z-10'><div class='space-y-6'><div class='p-6 bg-white rounded-2xl shadow-xl shadow-blue-900/5 border border-slate-100'><h3 class='text-lg font-bold text-blue-600 mb-2'>1. الأساليب التقليدية</h3><p class='text-slate-600'>هيمنة التلقين على التفاعل، مع محدودية في الوصول للمصادر التفاعلية خارج القاعات الدراسية.</p></div><div class='p-6 bg-white rounded-2xl shadow-xl shadow-blue-900/5 border border-slate-100'><h3 class='text-lg font-bold text-blue-600 mb-2'>2. التبني الرقمي</h3><p class='text-slate-600'>تفاوت في المهارات التقنية بين الكوادر التعليمية، مع وجود فجوة في البنية التحتية الداعمة للتحول الكامل.</p></div><div class='p-6 bg-white rounded-2xl shadow-xl shadow-blue-900/5 border border-slate-100'><h3 class='text-lg font-bold text-blue-600 mb-2'>3. فرص التحسين</h3><p class='text-slate-600'>إعادة هندسة العمليات التعليمية لتكون أكثر مرونة، واعتماد أنظمة ذكية تدعم التخصيص في التعلم.</p></div></div><div class='flex flex-col items-center justify-center h-full gap-8'><div class='w-full bg-white p-8 rounded-3xl shadow-lg border border-slate-100'><div class='flex justify-between mb-2 text-sm font-bold text-slate-500'><span>الواقع الحالي</span><span>المستهدف</span></div><div class='w-full h-6 bg-slate-100 rounded-full overflow-hidden'><div class='h-full bg-blue-600 w-1/3 animate-pulse'></div></div><div class='mt-4 text-center'><p class='text-4xl font-black text-blue-900'>35%</p><p class='text-slate-500 text-sm'>نسبة التحول الرقمي الفعال</p></div></div><div class='text-center space-y-2'><p class='text-slate-600'>الفجوة الاستراتيجية تتطلب تدخلاً عاجلاً</p><div class='w-16 h-1 bg-blue-500 rounded-full mx-auto'></div></div></div></main></div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 4,
+      "slideTitle": "تحديات الفجوة الرقمية",
+      "componentName": "Slide4",
+      "code": "<style>@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700;900&display=swap');body{font-family:'Cairo',sans-serif;}</style><div class='w-full h-full p-12 flex flex-col justify-between bg-slate-50 relative overflow-hidden'><div class='absolute top-0 right-0 w-full h-full opacity-[0.03]' style='background-image: radial-gradient(#0056b3 1px, transparent 1px); background-size: 30px 30px;'></div><div class='absolute top-0 left-0 w-96 h-96 bg-blue-50 rounded-full blur-[120px] opacity-60'></div><header class='flex justify-between items-center z-10'><h2 class='text-2xl font-bold text-slate-800 tracking-tight'>تحديات الفجوة الرقمية</h2><div class='text-blue-600 font-bold'>04 / 10</div></header><main class='flex flex-col justify-center flex-grow py-8 z-10'><div class='grid grid-cols-3 gap-8'><div class='p-8 bg-white rounded-3xl shadow-xl shadow-blue-900/5 border border-slate-100 flex flex-col items-center text-center animate-fade-in'><div class='w-20 h-20 bg-blue-50 text-blue-600 rounded-full flex items-center justify-center mb-6'><svg class='w-10 h-10' fill='none' stroke='currentColor' viewBox='0 0 24 24'><path stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z'/></svg></div><h3 class='text-xl font-bold text-slate-800 mb-4'>تباين الوصول</h3><p class='text-slate-600'>تفاوت في توفر الأجهزة والاتصال بالإنترنت، مما يخلق عدم تكافؤ في الفرص التعليمية.</p></div><div class='p-8 bg-white rounded-3xl shadow-xl shadow-blue-900/5 border border-slate-100 flex flex-col items-center text-center animate-fade-in' style='animation-delay: 0.2s'><div class='w-20 h-20 bg-blue-50 text-blue-600 rounded-full flex items-center justify-center mb-6'><svg class='w-10 h-10' fill='none' stroke='currentColor' viewBox='0 0 24 24'><path stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.253'/></svg></div><h3 class='text-xl font-bold text-slate-800 mb-4'>تمكين المعلمين</h3><p class='text-slate-600'>الحاجة الماسة لبرامج تطوير مهني ترفع الكفاءة الرقمية وتغير أنماط التدريس التقليدية.</p></div><div class='p-8 bg-white rounded-3xl shadow-xl shadow-blue-900/5 border border-slate-100 flex flex-col items-center text-center animate-fade-in' style='animation-delay: 0.4s'><div class='w-20 h-20 bg-blue-50 text-blue-600 rounded-full flex items-center justify-center mb-6'><svg class='w-10 h-10' fill='none' stroke='currentColor' viewBox='0 0 24 24'><path stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2'/></svg></div><h3 class='text-xl font-bold text-slate-800 mb-4'>البنية التحتية</h3><p class='text-slate-600'>تحديات تقنية في الاستدامة وتكامل الأنظمة الرقمية لدعم بيئة تعليمية ذكية وشاملة.</p></div></div></main></div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 5,
+      "slideTitle": "الذكاء الاصطناعي في الفصول",
+      "componentName": "Slide5",
+      "code": "<style>@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700;900&display=swap');body{font-family:'Cairo',sans-serif;} .animate-fade-in{animation: fadeIn 0.8s ease-out forwards;} @keyframes fadeIn{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}</style><div class='w-full h-full p-12 flex flex-col justify-between bg-slate-50 relative overflow-hidden'><div class='absolute bottom-0 left-0 w-full h-[1px] bg-slate-200'></div><div class='absolute top-0 right-[-100px] w-96 h-96 bg-blue-100 rounded-full blur-[150px] opacity-50'></div><header class='flex justify-between items-center z-10'><h2 class='text-3xl font-black text-slate-900 tracking-tight'>الذكاء الاصطناعي في الفصول</h2><div class='text-blue-600 font-bold bg-blue-50 px-4 py-1 rounded-full'>05 / 10</div></header><main class='flex flex-col justify-center flex-grow py-10 z-10'><div class='grid grid-cols-1 md:grid-cols-3 gap-8'><div class='p-8 bg-white rounded-3xl border border-slate-100 shadow-xl shadow-blue-900/5 animate-fade-in'><div class='w-16 h-16 bg-blue-600 text-white rounded-2xl flex items-center justify-center mb-6 shadow-lg shadow-blue-500/30'><svg class='w-8 h-8' fill='none' stroke='currentColor' viewBox='0 0 24 24'><path stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M13 10V3L4 14h7v7l9-11h-7z'/></svg></div><h3 class='text-xl font-bold text-slate-900 mb-3'>تخصيص التعلم</h3><p class='text-slate-600 text-sm leading-relaxed'>تصميم مسارات تعليمية فريدة تتناسب مع سرعة وقدرات كل طالب على حدة.</p></div><div class='p-8 bg-white rounded-3xl border border-slate-100 shadow-xl shadow-blue-900/5 animate-fade-in' style='animation-delay: 0.2s'><div class='w-16 h-16 bg-indigo-600 text-white rounded-2xl flex items-center justify-center mb-6 shadow-lg shadow-indigo-500/30'><svg class='w-8 h-8' fill='none' stroke='currentColor' viewBox='0 0 24 24'><path stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2'/></svg></div><h3 class='text-xl font-bold text-slate-900 mb-3'>دعم المعلمين</h3><p class='text-slate-600 text-sm leading-relaxed'>أدوات ذكية لأتمتة المهام الإدارية، مما يتيح للمعلم التركيز على الإرشاد والتوجيه.</p></div><div class='p-8 bg-white rounded-3xl border border-slate-100 shadow-xl shadow-blue-900/5 animate-fade-in' style='animation-delay: 0.4s'><div class='w-16 h-16 bg-emerald-600 text-white rounded-2xl flex items-center justify-center mb-6 shadow-lg shadow-emerald-500/30'><svg class='w-8 h-8' fill='none' stroke='currentColor' viewBox='0 0 24 24'><path stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M7 12l3-3 3 3 4-4M8 21l4-4 4 4M3 4h18M4 4h16v12a1 1 0 01-1 1H5a1 1 0 01-1-1V4z'/></svg></div><h3 class='text-xl font-bold text-slate-900 mb-3'>تحليلات فورية</h3><p class='text-slate-600 text-sm leading-relaxed'>رؤى لحظية حول أداء الطلاب تساعد في اتخاذ قرارات تعليمية مبنية على البيانات.</p></div></div></main><footer class='z-10 text-slate-400 text-sm font-light'>استراتيجية التحول الرقمي للتعليم - 2024</footer></div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 6,
+      "slideTitle": "خارطة طريق التنفيذ",
+      "componentName": "Slide6",
+      "code": "<style>@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700;900&display=swap');body{font-family:'Cairo',sans-serif;} .animate-fade-in{animation: fadeIn 0.8s ease-out forwards;} @keyframes fadeIn{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}</style><div class='w-full h-full p-12 flex flex-col justify-between bg-slate-50 relative overflow-hidden text-right' dir='rtl'><div class='absolute top-0 left-0 w-full h-[1px] bg-slate-200'></div><div class='absolute top-[-100px] left-[-100px] w-96 h-96 bg-blue-100 rounded-full blur-[150px] opacity-50'></div><header class='flex justify-between items-center z-10'><h2 class='text-3xl font-black text-slate-900 tracking-tight'>خارطة طريق التنفيذ</h2><div class='text-blue-600 font-bold bg-blue-50 px-4 py-1 rounded-full'>06 / 10</div></header><main class='flex flex-col justify-center flex-grow py-10 z-10'><div class='flex justify-between items-center relative'><div class='absolute top-1/2 left-0 w-full h-1 bg-slate-200 -z-10'></div><div class='flex flex-col items-center animate-fade-in'><div class='w-20 h-20 bg-blue-600 text-white rounded-full flex items-center justify-center text-2xl font-bold mb-6 shadow-xl shadow-blue-500/30'>01</div><h3 class='text-lg font-bold text-slate-900'>البنية التحتية</h3><p class='text-slate-500 text-sm mt-2'>تجهيز الشبكات والأجهزة</p></div><div class='flex flex-col items-center animate-fade-in' style='animation-delay: 0.2s'><div class='w-20 h-20 bg-blue-500 text-white rounded-full flex items-center justify-center text-2xl font-bold mb-6 shadow-xl shadow-blue-500/30'>02</div><h3 class='text-lg font-bold text-slate-900'>التأهيل والتدريب</h3><p class='text-slate-500 text-sm mt-2'>رفع كفاءة الكوادر التعليمية</p></div><div class='flex flex-col items-center animate-fade-in' style='animation-delay: 0.4s'><div class='w-20 h-20 bg-blue-400 text-white rounded-full flex items-center justify-center text-2xl font-bold mb-6 shadow-xl shadow-blue-400/30'>03</div><h3 class='text-lg font-bold text-slate-900'>التطبيق الشامل</h3><p class='text-slate-500 text-sm mt-2'>تفعيل المنظومة رقمياً</p></div></div></main><footer class='z-10 text-slate-400 text-sm font-light'>استراتيجية التحول الرقمي للتعليم - 2024</footer></div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 7,
+      "slideTitle": "قياس الأثر والنتائج",
+      "componentName": "Slide7",
+      "code": "<style>@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700;900&display=swap');body{font-family:'Cairo',sans-serif;}.animate-fade-in{animation: fadeIn 0.8s ease-out forwards;}@keyframes fadeIn{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}</style><div class='w-full h-full p-12 flex flex-col bg-slate-50 relative overflow-hidden text-right' dir='rtl'><div class='absolute top-[-100px] right-[-100px] w-96 h-96 bg-blue-100 rounded-full blur-[150px] opacity-70'></div><header class='flex justify-between items-center z-10'><h2 class='text-3xl font-black text-slate-900 tracking-tight'>قياس الأثر والنتائج</h2><div class='text-blue-600 font-bold bg-blue-50 px-4 py-1 rounded-full'>07 / 10</div></header><main class='grid grid-cols-3 gap-8 py-12 z-10'><div class='bg-white p-8 rounded-3xl border border-slate-100 shadow-xl shadow-slate-200/50 animate-fade-in'><div class='w-16 h-16 bg-blue-600 rounded-2xl mb-6 flex items-center justify-center text-white text-3xl font-bold'>%</div><h3 class='text-xl font-bold text-slate-900 mb-2'>مؤشرات الأداء (KPIs)</h3><p class='text-slate-500 text-sm leading-relaxed'>تتبع دقيق لمعدلات الاستخدام والوصول للمنصات الرقمية لضمان الامتثال الاستراتيجي.</p></div><div class='bg-white p-8 rounded-3xl border border-slate-100 shadow-xl shadow-slate-200/50 animate-fade-in' style='animation-delay: 0.2s'><div class='w-16 h-16 bg-blue-500 rounded-2xl mb-6 flex items-center justify-center text-white text-3xl font-bold'>📈</div><h3 class='text-xl font-bold text-slate-900 mb-2'>التحصيل الدراسي</h3><p class='text-slate-500 text-sm leading-relaxed'>تحليل نمو مستويات الطلاب وقياس الفجوة التعليمية المردومة عبر الأدوات الذكية.</p></div><div class='bg-white p-8 rounded-3xl border border-slate-100 shadow-xl shadow-slate-200/50 animate-fade-in' style='animation-delay: 0.4s'><div class='w-16 h-16 bg-blue-400 rounded-2xl mb-6 flex items-center justify-center text-white text-3xl font-bold'>⚙️</div><h3 class='text-xl font-bold text-slate-900 mb-2'>كفاءة العملية</h3><p class='text-slate-500 text-sm leading-relaxed'>تحسين الوقت المستغرق في المهام الإدارية والتعليمية ورفع جودة المخرجات التعليمية.</p></div></main><footer class='z-10 text-slate-400 text-sm font-light'>استراتيجية التحول الرقمي للتعليم - 2024</footer></div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 8,
+      "slideTitle": "الاستدامة والنمو",
+      "componentName": "Slide8",
+      "code": "<style>@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700;900&display=swap');body{font-family:'Cairo',sans-serif;}.animate-fade-in{animation: fadeIn 0.8s ease-out forwards;}@keyframes fadeIn{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}</style><div class='w-full h-full p-12 flex flex-col bg-slate-50 relative overflow-hidden text-right' dir='rtl'><div class='absolute bottom-[-100px] left-[-100px] w-96 h-96 bg-blue-100 rounded-full blur-[150px] opacity-70'></div><header class='flex justify-between items-center z-10'><h2 class='text-3xl font-black text-slate-900 tracking-tight'>الاستدامة والنمو</h2><div class='text-blue-600 font-bold bg-blue-50 px-4 py-1 rounded-full'>08 / 10</div></header><main class='flex-grow flex items-center justify-between py-8 z-10'><div class='w-1/2 space-y-8'><div class='bg-white p-6 rounded-3xl border border-slate-100 shadow-xl shadow-slate-200/50 animate-fade-in'><h3 class='text-2xl font-bold text-blue-600 mb-2'>تحديث المناهج</h3><p class='text-slate-600'>مراجعة دورية للمحتوى الرقمي لمواكبة التغيرات المعرفية والتقنية المتسارعة.</p></div><div class='bg-white p-6 rounded-3xl border border-slate-100 shadow-xl shadow-slate-200/50 animate-fade-in' style='animation-delay: 0.2s'><h3 class='text-2xl font-bold text-blue-600 mb-2'>الشراكات الاستراتيجية</h3><p class='text-slate-600'>بناء تحالفات مع القطاع التقني لضمان توفير أحدث البنى التحتية والأدوات.</p></div><div class='bg-white p-6 rounded-3xl border border-slate-100 shadow-xl shadow-slate-200/50 animate-fade-in' style='animation-delay: 0.4s'><h3 class='text-2xl font-bold text-blue-600 mb-2'>بيئة الابتكار</h3><p class='text-slate-600'>توفير حاضنات داخلية لدعم الأفكار الإبداعية للمعلمين والطلاب بشكل مستمر.</p></div></div><div class='w-5/12 flex items-center justify-center animate-fade-in' style='animation-delay: 0.6s'><div class='relative w-80 h-80 bg-blue-600 rounded-full flex items-center justify-center'><svg viewBox='0 0 24 24' class='w-40 h-40 text-white' fill='none' stroke='currentColor' stroke-width='2'><path d='M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6'/></svg><div class='absolute -top-4 -right-4 w-20 h-20 bg-blue-400 rounded-full animate-pulse'></div></div></div></main><footer class='z-10 text-slate-400 text-sm font-light'>استراتيجية التحول الرقمي للتعليم - 2024</footer></div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 9,
+      "slideTitle": "التوصيات",
+      "componentName": "Slide9",
+      "code": "<style>@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700;900&display=swap');body{font-family:'Cairo',sans-serif;}.animate-fade-in{animation:fadeIn 0.8s ease-out forwards;}@keyframes fadeIn{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}</style><div class='w-full h-full p-12 flex flex-col bg-slate-50 relative overflow-hidden text-right' dir='rtl'><div class='absolute top-[-100px] right-[-100px] w-96 h-96 bg-blue-100 rounded-full blur-[150px] opacity-70'></div><header class='flex justify-between items-center z-10'><h2 class='text-3xl font-black text-slate-900 tracking-tight'>التوصيات النهائية</h2><div class='text-blue-600 font-bold bg-blue-50 px-4 py-1 rounded-full'>09 / 10</div></header><main class='flex-grow flex flex-col items-center justify-center py-10 z-10'><div class='w-full max-w-4xl space-y-6'><div class='group bg-white p-8 rounded-3xl border border-slate-100 shadow-xl shadow-slate-200/50 animate-fade-in flex items-center gap-6'><div class='w-16 h-16 flex items-center justify-center bg-blue-600 text-white rounded-2xl text-2xl font-bold'>01</div><div><h3 class='text-2xl font-bold text-slate-900'>اعتماد الاستراتيجية</h3><p class='text-slate-600 text-lg'>المصادقة الرسمية على خارطة الطريق والمبادئ التوجيهية للتحول الرقمي.</p></div></div><div class='group bg-white p-8 rounded-3xl border border-slate-100 shadow-xl shadow-slate-200/50 animate-fade-in flex items-center gap-6' style='animation-delay: 0.2s'><div class='w-16 h-16 flex items-center justify-center bg-blue-500 text-white rounded-2xl text-2xl font-bold'>02</div><div><h3 class='text-2xl font-bold text-slate-900'>تخصيص الموارد</h3><p class='text-slate-600 text-lg'>تأمين الميزانيات اللازمة للمرحلة التجريبية وضمان استدامة البنية التحتية.</p></div></div><div class='group bg-white p-8 rounded-3xl border border-slate-100 shadow-xl shadow-slate-200/50 animate-fade-in flex items-center gap-6' style='animation-delay: 0.4s'><div class='w-16 h-16 flex items-center justify-center bg-blue-400 text-white rounded-2xl text-2xl font-bold'>03</div><div><h3 class='text-2xl font-bold text-slate-900'>فريق العمل القيادي</h3><p class='text-slate-600 text-lg'>تشكيل لجنة إشرافية متخصصة لمتابعة التنفيذ وضمان تحقيق المستهدفات.</p></div></div></div></main><footer class='z-10 text-slate-400 text-sm font-light'>استراتيجية التحول الرقمي للتعليم - 2024</footer></div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 10,
+      "slideTitle": "دعوة للعمل: لنبدأ التحول",
+      "componentName": "Slide10",
+      "code": "<div class='w-full h-full p-12 flex flex-col bg-slate-900 relative overflow-hidden text-right animate-fade-in' dir='rtl'><style>.animate-fade-in{animation:fadeIn 0.8s ease-out forwards}@keyframes fadeIn{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}</style><div class='absolute bottom-[-100px] left-[-100px] w-96 h-96 bg-blue-600 rounded-full blur-[150px] opacity-30'></div><header class='flex justify-between items-center z-10'><h2 class='text-3xl font-black text-white tracking-tight'>دعوة للعمل</h2><div class='text-blue-400 font-bold bg-slate-800 px-4 py-1 rounded-full'>10 / 10</div></header><main class='flex-grow flex flex-col items-center justify-center z-10'><div class='text-center space-y-8'><div class='inline-block p-4 rounded-full bg-blue-600/20 mb-6'><svg xmlns='http://www.w3.org/2000/svg' class='w-16 h-16 text-blue-400' fill='none' viewBox='0 0 24 24' stroke='currentColor'><path stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M13 10V3L4 14h7v7l9-11h-7z'/></svg></div><h1 class='text-5xl font-black text-white leading-tight'>لنبدأ رحلة التحول نحو<br><span class='text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-blue-200'>مستقبل تعليمي مشرق</span></h1><div class='flex flex-col gap-4 mt-12'><button class='px-12 py-6 bg-blue-600 text-white rounded-2xl text-2xl font-bold shadow-2xl shadow-blue-900/50'>الموافقة على بدء المرحلة التجريبية</button><p class='text-slate-400 text-lg mt-4'>شكراً لثقتكم في بناء مستقبل التعليم الرقمي</p></div></div></main><footer class='z-10 text-slate-500 text-sm font-light'>استراتيجية التحول الرقمي للتعليم - 2024</footer></div>",
+      "status": "approved",
+      "issues": [
+        "External font import via @import is forbidden in the sandbox environment.",
+        "The use of <style> block with external URL violates the 'no external assets' rule."
+      ]
+    }
+  ],
+  "currentStep": "chat"
+}

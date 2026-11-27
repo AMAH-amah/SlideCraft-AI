@@ -1,0 +1,345 @@
+{
+  "id": "a3e194cd-83fc-4cfe-b468-db1c39a421f5",
+  "name": "Past Simple 1",
+  "createdAt": 1779048066389,
+  "updatedAt": 1779048629647,
+  "chatHistory": [
+    {
+      "role": "assistant",
+      "content": "Hello! I'm your SlideCraft AI consultant. I'll help you plan a professional presentation.\n\nTo get started, tell me:\n• **What's the topic** of your presentation?\n• **Who is your audience?**\n\nOr pick a template below to get started quickly!",
+      "id": "a91930d7-ea94-4a0a-9c37-ed938c68d1b1",
+      "timestamp": 1779048067139
+    },
+    {
+      "role": "user",
+      "content": "I need an educational presentation about a technical topic for a conference.",
+      "id": "fbb592e4-5420-402d-8407-cd8f6df921e4",
+      "timestamp": 1779048073049
+    },
+    {
+      "role": "assistant",
+      "content": "That sounds like a great project. To help me refine the narrative and structure, could you tell me:\n\n*   **What is the specific technical topic** you are presenting?\n*   **What is your primary goal?** (e.g., Do you want to teach them a new skill, convince them to adopt a specific technology, or provide a high-level overview of a trend?)",
+      "id": "aacd0bfc-22ec-451b-952e-6c871b6059b1",
+      "timestamp": 1779048076014
+    },
+    {
+      "role": "user",
+      "content": "i wanna explain past simple",
+      "id": "272dd2ca-5304-4da3-bafd-b391826c7f23",
+      "timestamp": 1779048082417
+    },
+    {
+      "role": "assistant",
+      "content": "Got it. Teaching the **Past Simple** tense is a great challenge, as it requires balancing clear rules with practical usage.\n\nTo help me tailor the structure for your conference audience, could you tell me:\n\n*   **Who exactly is the audience?** (e.g., Are they fellow language teachers, ESL students, or professionals looking to polish their communication skills?)\n*   **What is the desired tone?** (e.g., Should it be academic and formal, or interactive and high-energy?)",
+      "id": "52eae005-e095-4bc3-b2ab-0857e7346029",
+      "timestamp": 1779048084327
+    },
+    {
+      "role": "user",
+      "content": "lang teacher,",
+      "id": "f58ad2f5-e8de-4060-a146-7f0edad09db1",
+      "timestamp": 1779048105927
+    },
+    {
+      "role": "assistant",
+      "content": "Excellent. Since your audience consists of **fellow language teachers**, we can focus on pedagogical strategies, common pitfalls, and effective classroom activities rather than just the grammar rules themselves.\n\nTo continue planning, please let me know:\n\n*   **Slide Count:** About how many slides are you aiming for to fit your time slot?\n*   **Key Points:** What are the 2–3 \"must-have\" takeaways you want your peers to leave with? (e.g., specific teaching frameworks, error correction tips, or engagement tactics?)",
+      "id": "542382ee-de83-4c38-b7a5-68765d2785a0",
+      "timestamp": 1779048108479
+    },
+    {
+      "role": "user",
+      "content": "11 slide",
+      "id": "e8653c82-44bc-4cad-b83d-5a10bb2a27ec",
+      "timestamp": 1779048146443
+    },
+    {
+      "role": "assistant",
+      "content": "Got it—**11 slides** is a perfect length to keep a pedagogical session focused and punchy.\n\nTo round out our strategy, could you let me know:\n\n*   **Key Points:** What are the 2–3 \"must-have\" takeaways you want your peers to leave with? (e.g., a specific teaching framework, a new way to handle irregular verb memorization, or a favorite classroom game?)\n*   **Visual Style:** Since this is for a teacher conference, are you aiming for a clean, minimalist look, or something more colorful and illustrative that mimics classroom materials?",
+      "id": "3bcf2bbd-1069-4ac3-a36d-0706f63dfcad",
+      "timestamp": 1779048149214
+    },
+    {
+      "role": "user",
+      "content": "a favorite classroom game",
+      "id": "818a72ac-4e88-46a6-b96f-165fde4b5ece",
+      "timestamp": 1779048185014
+    },
+    {
+      "role": "assistant",
+      "content": "Got it. Let’s lock in those takeaways and the look of the deck.\n\n*   **Key Points:** We have \"a favorite classroom game\" as a must-have. What are the other **1–2 key pedagogical takeaways**? (e.g., perhaps a specific strategy for teaching irregular verbs or a method for error correction?)\n*   **Visual Style:** Are you aiming for a **clean, minimalist look** (professional and academic) or something **colorful and illustrative** (mimicking classroom materials/posters)? \n\nOnce we have these, we can discuss the **required sections** and your **Call to Action**.",
+      "id": "71a22c8e-3e96-4774-b404-31ea37384dd7",
+      "timestamp": 1779048187609
+    },
+    {
+      "role": "user",
+      "content": "something colorful and illustrative (mimicking classroom materials/posters)",
+      "id": "57ecbde7-8949-4968-bf3f-176d39eb5223",
+      "timestamp": 1779048218311
+    },
+    {
+      "role": "assistant",
+      "content": "Great choice. A **colorful, classroom-inspired aesthetic** will definitely resonate with teachers and keep the energy high.\n\nTo wrap up our planning, let's nail down the final details:\n\n*   **Key Points:** We have the \"favorite classroom game.\" What are the **other 1–2 pedagogical takeaways** you want to emphasize? (e.g., *a strategy for teaching irregular verbs*, *common student misconceptions*, or *effective error correction techniques*?)\n*   **Call to Action (CTA):** At the end of the presentation, what do you want your colleagues to do? (e.g., *download your lesson plan handout*, *join a mailing list for more resources*, or *try the game in their next class*?)\n\nOnce I have these, I can draft your **11-slide outline**!",
+      "id": "afc3cfeb-597a-44e2-9489-dd1e10c4fbfc",
+      "timestamp": 1779048220877
+    }
+  ],
+  "clientBrief": {
+    "projectTitle": "Mastering the Past Simple: Pedagogical Strategies for the Classroom",
+    "clientName": "Language Educator",
+    "companyName": "N/A",
+    "topic": "Teaching the Past Simple tense to ESL students",
+    "audience": "Language teachers",
+    "goal": "Equip teachers with effective pedagogical strategies and engaging activities for teaching the Past Simple tense.",
+    "slideCount": 11,
+    "tone": "Inspirational and interactive",
+    "visualStyle": "Colorful and illustrative, mimicking classroom materials and posters",
+    "colors": [
+      "#FFD700",
+      "#40E0D0",
+      "#FF6B6B",
+      "#7B68EE",
+      "#FFFFFF"
+    ],
+    "keyPoints": [
+      "A high-energy classroom game for practicing past tense verbs",
+      "Effective strategies for teaching irregular verb patterns",
+      "Techniques for identifying and correcting common student misconceptions"
+    ],
+    "requiredSections": [
+      "Introduction to Past Simple challenges",
+      "Pedagogical framework for verb conjugation",
+      "Addressing irregular verb memorization",
+      "Interactive classroom game demonstration",
+      "Error correction best practices",
+      "Q&A and Resource Sharing"
+    ],
+    "callToAction": "Implement the demonstrated classroom game in your next lesson and share your feedback via the provided resource link."
+  },
+  "presentationPlan": {
+    "title": "Mastering the Past Simple: Pedagogical Strategies for the Classroom",
+    "theme": "Vibrant, classroom-inspired design using playful typography and bold, primary-leaning colors to evoke an engaging learning environment.",
+    "style": {
+      "colors": [
+        "#FFD700",
+        "#40E0D0",
+        "#FF6B6B",
+        "#7B68EE",
+        "#FFFFFF"
+      ],
+      "font": "Comic Neue or Montserrat",
+      "animationStyle": "smooth"
+    },
+    "slides": [
+      {
+        "slideNumber": 1,
+        "title": "Mastering the Past Simple",
+        "purpose": "Hook the audience and set the tone.",
+        "content": [
+          "Strategies for effective ESL instruction",
+          "Transforming grammar into engagement"
+        ],
+        "layout": "Title Slide",
+        "visualIdea": "Hand-drawn doodle elements like stars and speech bubbles on a chalkboard background."
+      },
+      {
+        "slideNumber": 2,
+        "title": "The Past Simple Challenge",
+        "purpose": "Acknowledge common hurdles in teaching the past tense.",
+        "content": [
+          "The 'ed' pronunciation trap",
+          "Irregular verb fatigue",
+          "Over-generalization errors"
+        ],
+        "layout": "Two-Column",
+        "visualIdea": "An illustration of a student looking confused at a mountain of verb flashcards."
+      },
+      {
+        "slideNumber": 3,
+        "title": "Pedagogical Framework",
+        "purpose": "Introduce the structural approach to teaching conjugation.",
+        "content": [
+          "Concept Checking Questions (CCQs)",
+          "Form vs. Meaning vs. Use",
+          "Guided discovery techniques"
+        ],
+        "layout": "Process Flow",
+        "visualIdea": "A colorful flowchart showing the progression from meaning to form."
+      },
+      {
+        "slideNumber": 4,
+        "title": "Conquering Irregular Verbs",
+        "purpose": "Provide strategies for memorization.",
+        "content": [
+          "Grouping by sound patterns",
+          "The 'Verb Family' strategy",
+          "Contextual storytelling"
+        ],
+        "layout": "List with Icons",
+        "visualIdea": "Icons representing different verb groups (e.g., ring/rang/rung)."
+      },
+      {
+        "slideNumber": 5,
+        "title": "The 'Verb Detective' Game",
+        "purpose": "Introduce the high-energy classroom activity.",
+        "content": [
+          "Game objective: Find the hidden past tense",
+          "Setup: Scavenger hunt style",
+          "Rules for teams"
+        ],
+        "layout": "Feature Slide",
+        "visualIdea": "A magnifying glass icon over a list of mixed-tense verbs."
+      },
+      {
+        "slideNumber": 6,
+        "title": "Game in Action",
+        "purpose": "Provide a step-by-step guide for the activity.",
+        "content": [
+          "Step 1: Prep the cards",
+          "Step 2: The race",
+          "Step 3: Peer checking"
+        ],
+        "layout": "Numbered List",
+        "visualIdea": "A diagram of a classroom layout with movement arrows."
+      },
+      {
+        "slideNumber": 7,
+        "title": "Identifying Misconceptions",
+        "purpose": "Help teachers spot common errors.",
+        "content": [
+          "The 'Double Past' error (did + went)",
+          "Negation and question formation struggles",
+          "Silent vs. voiced 'ed'"
+        ],
+        "layout": "Comparison Table",
+        "visualIdea": "A 'Correct vs. Incorrect' side-by-side comparison chart."
+      },
+      {
+        "slideNumber": 8,
+        "title": "Error Correction Best Practices",
+        "purpose": "Provide actionable feedback techniques.",
+        "content": [
+          "Delayed correction vs. immediate feedback",
+          "Peer-correction circles",
+          "Self-correction prompts"
+        ],
+        "layout": "Bulleted List",
+        "visualIdea": "A red pen icon with a checkmark overlay."
+      },
+      {
+        "slideNumber": 9,
+        "title": "Resources for Your Classroom",
+        "purpose": "Share tangible assets.",
+        "content": [
+          "Printable verb lists",
+          "Game templates",
+          "Digital quiz links"
+        ],
+        "layout": "Grid",
+        "visualIdea": "A collection of colorful 'sticky note' graphics containing links."
+      },
+      {
+        "slideNumber": 10,
+        "title": "Q&A: Let's Discuss",
+        "purpose": "Foster interaction.",
+        "content": [
+          "Open floor for questions",
+          "Sharing your own past-tense success stories"
+        ],
+        "layout": "Centered Text",
+        "visualIdea": "A speech bubble graphic with a question mark."
+      },
+      {
+        "slideNumber": 11,
+        "title": "Your Next Lesson",
+        "purpose": "Call to action.",
+        "content": [
+          "Implement the Verb Detective game",
+          "Share your feedback via the link below",
+          "Thank you!"
+        ],
+        "layout": "Call to Action",
+        "visualIdea": "A large, bold button graphic with a QR code placeholder."
+      }
+    ]
+  },
+  "slides": [
+    {
+      "slideNumber": 1,
+      "slideTitle": "Mastering the Past Simple",
+      "componentName": "Slide1",
+      "code": "<div class='w-full h-full bg-slate-900 text-white p-12 flex flex-col justify-center items-center relative overflow-hidden font-sans'>\n  <div class='absolute inset-0 opacity-20' style='background-image: radial-gradient(#40E0D0 1px, transparent 1px); background-size: 40px 40px;'></div>\n  \n  <div class='absolute top-10 left-10 text-yellow-400 animate-pulse'>\n    <svg width='60' height='60' viewBox='0 0 24 24' fill='currentColor'><path d='M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z'/></svg>\n  </div>\n\n  <div class='z-10 text-center space-y-6 animate-fade-in'>\n    <h1 class='text-6xl font-black tracking-tighter text-transparent bg-clip-text bg-gradient-to-br from-yellow-300 via-teal-300 to-pink-400 drop-shadow-lg'>\n      Mastering the Past Simple\n    </h1>\n    <p class='text-2xl text-slate-300 font-medium tracking-wide'>Pedagogical Strategies for the Modern Classroom</p>\n    \n    <div class='flex gap-4 justify-center mt-12'>\n      <div class='px-6 py-3 bg-teal-500 rounded-full font-bold text-slate-900 shadow-xl shadow-teal-500/20'>ESL Instruction</div>\n      <div class='px-6 py-3 bg-pink-500 rounded-full font-bold text-white shadow-xl shadow-pink-500/20'>Grammar Engagement</div>\n    </div>\n  </div>\n\n  <div class='absolute bottom-10 right-10 text-purple-400 rotate-12'>\n    <div class='px-4 py-2 bg-white/10 backdrop-blur-md rounded-2xl border border-white/20 font-bold text-lg'>Let's dive in!</div>\n  </div>\n\n  <div class='absolute -bottom-20 -left-20 w-80 h-80 bg-purple-600 rounded-full mix-blend-screen filter blur-3xl opacity-30'></div>\n  <div class='absolute -top-20 -right-20 w-80 h-80 bg-teal-500 rounded-full mix-blend-screen filter blur-3xl opacity-30'></div>\n</div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 2,
+      "slideTitle": "The Past Simple Challenge",
+      "componentName": "Slide2",
+      "code": "<div class='w-full h-full bg-slate-900 text-white p-12 flex flex-col justify-between relative overflow-hidden font-sans'>\n  <div class='absolute inset-0 opacity-10' style='background-image: radial-gradient(#FFD700 1px, transparent 1px); background-size: 30px 30px;'></div>\n  \n  <header class='flex justify-between items-center z-10'>\n    <h2 class='text-4xl font-black text-transparent bg-clip-text bg-gradient-to-r from-yellow-300 to-teal-300'>The Past Simple Challenge</h2>\n    <div class='text-slate-500 font-bold tracking-widest uppercase text-sm'>02 / 11</div>\n  </header>\n\n  <div class='grid grid-cols-2 gap-12 items-center flex-grow z-10 py-8'>\n    <div class='space-y-8'>\n      <div class='bg-white/5 p-6 rounded-3xl border border-white/10 backdrop-blur-lg hover:scale-105 transition-transform duration-300'>\n        <div class='text-teal-400 font-bold mb-2'>01. Phonetic Hurdles</div>\n        <p class='text-lg text-slate-300'>The 'ed' pronunciation trap (/t/, /d/, /ɪd/) often confuses learners during oral production.</p>\n      </div>\n      <div class='bg-white/5 p-6 rounded-3xl border border-white/10 backdrop-blur-lg hover:scale-105 transition-transform duration-300'>\n        <div class='text-yellow-400 font-bold mb-2'>02. Irregular Fatigue</div>\n        <p class='text-lg text-slate-300'>Memorizing high-frequency irregular verbs remains the single most taxing cognitive load.</p>\n      </div>\n      <div class='bg-white/5 p-6 rounded-3xl border border-white/10 backdrop-blur-lg hover:scale-105 transition-transform duration-300'>\n        <div class='text-pink-400 font-bold mb-2'>03. Over-Generalization</div>\n        <p class='text-lg text-slate-300'>Applying regular rules to irregular verbs (e.g., 'goed', 'eated') indicates a need for deeper integration.</p>\n      </div>\n    </div>\n\n    <div class='flex justify-center items-center'>\n      <div class='relative w-80 h-80 bg-gradient-to-tr from-purple-600 to-pink-500 rounded-3xl rotate-3 shadow-2xl flex items-center justify-center'>\n        <svg viewBox='0 0 100 100' class='w-48 h-48 text-white'><path d='M80 20H20c-5 0-10 5-10 10v40c0 5 5 10 10 10h60c5 0 10-5 10-10V30c0-5-5-10-10-10zM30 40h40M30 55h40' stroke='currentColor' stroke-width='6' fill='none' stroke-linecap='round'/></svg>\n        <div class='absolute -bottom-6 -right-6 bg-white text-slate-900 p-4 rounded-xl font-black rotate-6 shadow-xl'>Why so hard?</div>\n      </div>\n    </div>\n  </div>\n\n  <div class='absolute top-0 right-0 w-96 h-96 bg-teal-500/20 rounded-full blur-[128px] pointer-events-none'></div>\n</div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 3,
+      "slideTitle": "Pedagogical Framework",
+      "componentName": "Slide3",
+      "code": "<div class='w-full h-full bg-slate-900 text-white p-12 flex flex-col justify-between relative overflow-hidden font-sans'>\n  <div class='absolute inset-0 opacity-10' style='background-image: radial-gradient(#40E0D0 1px, transparent 1px); background-size: 40px 40px;'></div>\n  \n  <header class='flex justify-between items-center z-10'>\n    <h2 class='text-4xl font-black text-transparent bg-clip-text bg-gradient-to-r from-teal-300 to-indigo-400'>Pedagogical Framework</h2>\n    <div class='text-slate-500 font-bold tracking-widest uppercase text-sm'>03 / 11</div>\n  </header>\n\n  <div class='flex-grow flex items-center justify-between gap-8 z-10 py-10'>\n    <div class='flex flex-col items-center group'>\n      <div class='w-24 h-24 rounded-full bg-gradient-to-br from-teal-400 to-teal-600 flex items-center justify-center text-3xl font-black mb-6 shadow-lg shadow-teal-500/20'>1</div>\n      <h3 class='text-xl font-bold mb-2'>Meaning</h3>\n      <p class='text-slate-400 text-center max-w-[200px]'>Contextualize through storytelling and imagery.</p>\n    </div>\n    <div class='h-1 w-24 bg-slate-700 rounded-full'></div>\n    <div class='flex flex-col items-center group'>\n      <div class='w-24 h-24 rounded-full bg-gradient-to-br from-yellow-400 to-yellow-600 flex items-center justify-center text-3xl font-black mb-6 shadow-lg shadow-yellow-500/20'>2</div>\n      <h3 class='text-xl font-bold mb-2'>Form</h3>\n      <p class='text-slate-400 text-center max-w-[200px]'>Guided discovery of patterns and structures.</p>\n    </div>\n    <div class='h-1 w-24 bg-slate-700 rounded-full'></div>\n    <div class='flex flex-col items-center group'>\n      <div class='w-24 h-24 rounded-full bg-gradient-to-br from-pink-400 to-red-500 flex items-center justify-center text-3xl font-black mb-6 shadow-lg shadow-pink-500/20'>3</div>\n      <h3 class='text-xl font-bold mb-2'>Use</h3>\n      <p class='text-slate-400 text-center max-w-[200px]'>CCQs and communicative practice tasks.</p>\n    </div>\n  </div>\n\n  <div class='bg-white/5 p-8 rounded-3xl border border-white/10 z-10 flex gap-8'>\n    <div class='flex-1'>\n      <h4 class='text-teal-400 font-bold mb-2'>Key Strategy</h4>\n      <p class='text-slate-300'>Using Concept Checking Questions (CCQs) ensures students grasp the 'why' before the 'how'.</p>\n    </div>\n    <div class='flex-1'>\n      <h4 class='text-yellow-400 font-bold mb-2'>Guided Discovery</h4>\n      <p class='text-slate-300'>Allowing students to deduce rules from text builds stronger long-term retention.</p>\n    </div>\n  </div>\n\n  <div class='absolute -bottom-20 -left-20 w-96 h-96 bg-indigo-500/20 rounded-full blur-[128px] pointer-events-none'></div>\n</div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 4,
+      "slideTitle": "Conquering Irregular Verbs",
+      "componentName": "Slide4",
+      "code": "<div class='w-full h-full bg-slate-900 text-white p-12 flex flex-col relative overflow-hidden font-sans'>\n  <div class='absolute inset-0 opacity-10' style='background-image: linear-gradient(to right, #40E0D0 1px, transparent 1px), linear-gradient(to bottom, #40E0D0 1px, transparent 1px); background-size: 60px 60px;'></div>\n  \n  <header class='flex justify-between items-center z-10 mb-12'>\n    <h2 class='text-4xl font-black text-transparent bg-clip-text bg-gradient-to-r from-yellow-300 to-red-400'>Conquering Irregular Verbs</h2>\n    <div class='text-slate-500 font-bold tracking-widest uppercase text-sm'>04 / 11</div>\n  </header>\n\n  <div class='grid grid-cols-3 gap-8 z-10 flex-grow'>\n    <div class='bg-white/5 p-8 rounded-3xl border border-white/10 flex flex-col items-center text-center hover:bg-white/10 transition-colors'>\n      <div class='w-20 h-20 mb-6 rounded-2xl bg-yellow-400/20 flex items-center justify-center text-4xl'>🎵</div>\n      <h3 class='text-2xl font-bold mb-4 text-yellow-300'>Sound Patterns</h3>\n      <p class='text-slate-400'>Group verbs by auditory similarity (e.g., sing/sang/sung, ring/rang/rung) to aid recall.</p>\n    </div>\n    <div class='bg-white/5 p-8 rounded-3xl border border-white/10 flex flex-col items-center text-center hover:bg-white/10 transition-colors'>\n      <div class='w-20 h-20 mb-6 rounded-2xl bg-teal-400/20 flex items-center justify-center text-4xl'>🏠</div>\n      <h3 class='text-2xl font-bold mb-4 text-teal-300'>Verb Families</h3>\n      <p class='text-slate-400'>Cluster verbs with identical forms (hit/hit/hit) or shared vowel shifts to build mental maps.</p>\n    </div>\n    <div class='bg-white/5 p-8 rounded-3xl border border-white/10 flex flex-col items-center text-center hover:bg-white/10 transition-colors'>\n      <div class='w-20 h-20 mb-6 rounded-2xl bg-pink-400/20 flex items-center justify-center text-4xl'>📖</div>\n      <h3 class='text-2xl font-bold mb-4 text-pink-300'>Contextual Storytelling</h3>\n      <p class='text-slate-400'>Embed irregular verbs within narrative arcs to transform rote memorization into meaningful usage.</p>\n    </div>\n  </div>\n\n  <div class='absolute -top-20 -right-20 w-96 h-96 bg-yellow-500/10 rounded-full blur-[128px] pointer-events-none'></div>\n  <div class='absolute -bottom-20 left-20 w-80 h-80 bg-pink-500/10 rounded-full blur-[128px] pointer-events-none'></div>\n</div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 5,
+      "slideTitle": "The 'Verb Detective' Game",
+      "componentName": "Slide5",
+      "code": "<div class='w-full h-full bg-slate-900 text-white p-12 flex flex-col relative overflow-hidden font-sans'>\n  <div class='absolute inset-0 opacity-10' style='background-image: radial-gradient(#FFD700 1px, transparent 1px); background-size: 40px 40px;'></div>\n  \n  <header class='flex justify-between items-center z-10 mb-12'>\n    <h2 class='text-4xl font-black text-transparent bg-clip-text bg-gradient-to-r from-teal-300 to-emerald-400'>The 'Verb Detective' Game</h2>\n    <div class='text-slate-500 font-bold tracking-widest uppercase text-sm'>05 / 11</div>\n  </header>\n\n  <div class='grid grid-cols-2 gap-12 z-10 flex-grow items-center'>\n    <div class='bg-white/5 p-10 rounded-3xl border border-white/10 backdrop-blur-sm'>\n      <div class='flex items-center gap-6 mb-8'>\n        <div class='w-24 h-24 bg-teal-500/20 rounded-full flex items-center justify-center text-5xl'>🔍</div>\n        <h3 class='text-3xl font-bold text-teal-300'>Mission Brief</h3>\n      </div>\n      <ul class='space-y-6 text-lg text-slate-300'>\n        <li class='flex items-start gap-4'>\n          <span class='text-teal-400 font-bold'>01.</span>\n          <span><strong>Objective:</strong> Locate hidden past-tense verbs scattered throughout the classroom environment.</span>\n        </li>\n        <li class='flex items-start gap-4'>\n          <span class='text-teal-400 font-bold'>02.</span>\n          <span><strong>Setup:</strong> A high-energy scavenger hunt where every clue is a sentence containing a targeted verb.</span>\n        </li>\n        <li class='flex items-start gap-4'>\n          <span class='text-teal-400 font-bold'>03.</span>\n          <span><strong>Rules:</strong> Teams must record the infinitive form and the past tense found to claim their points.</span>\n        </li>\n      </ul>\n    </div>\n    \n    <div class='flex flex-col gap-6'>\n      <div class='bg-gradient-to-br from-yellow-400 to-orange-500 p-8 rounded-3xl text-slate-900 shadow-2xl shadow-yellow-500/20'>\n        <h4 class='text-xl font-black uppercase tracking-wider mb-2'>Pro-Tip</h4>\n        <p class='font-medium'>Use 'Mystery Cards' to add extra challenge—students must correctly identify if the verb is regular or irregular to win the bonus!</p>\n      </div>\n      <div class='grid grid-cols-2 gap-4'>\n        <div class='bg-white/5 p-6 rounded-2xl border border-white/10 text-center'>\n          <div class='text-3xl font-black text-pink-400'>15</div>\n          <div class='text-xs uppercase text-slate-400 tracking-widest'>Minutes</div>\n        </div>\n        <div class='bg-white/5 p-6 rounded-2xl border border-white/10 text-center'>\n          <div class='text-3xl font-black text-blue-400'>4+</div>\n          <div class='text-xs uppercase text-slate-400 tracking-widest'>Teams</div>\n        </div>\n      </div>\n    </div>\n  </div>\n\n  <div class='absolute top-0 right-0 w-96 h-96 bg-teal-500/20 rounded-full blur-[128px] pointer-events-none'></div>\n  <div class='absolute bottom-0 left-0 w-96 h-96 bg-blue-500/20 rounded-full blur-[128px] pointer-events-none'></div>\n</div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 6,
+      "slideTitle": "Game in Action",
+      "componentName": "Slide6",
+      "code": "<div class='w-full h-full bg-slate-900 text-white p-12 flex flex-col relative overflow-hidden font-sans'>\n  <div class='absolute inset-0 opacity-10' style='background-image: linear-gradient(45deg, #40E0D0 25%, transparent 25%, transparent 75%, #40E0D0 75%), linear-gradient(45deg, #40E0D0 25%, transparent 25%, transparent 75%, #40E0D0 75%); background-size: 80px 80px; background-position: 0 0, 40px 40px;'></div>\n  \n  <header class='flex justify-between items-center z-10 mb-10'>\n    <h2 class='text-4xl font-black text-transparent bg-clip-text bg-gradient-to-r from-yellow-300 to-pink-400'>Game in Action</h2>\n    <div class='text-slate-500 font-bold tracking-widest uppercase text-sm'>06 / 11</div>\n  </header>\n\n  <div class='grid grid-cols-3 gap-8 z-10 flex-grow'>\n    <div class='bg-white/5 p-8 rounded-3xl border border-white/10 flex flex-col gap-4'>\n      <div class='text-6xl font-black text-yellow-400'>01</div>\n      <h3 class='text-2xl font-bold'>Prep the Cards</h3>\n      <p class='text-slate-300'>Distribute Past Simple verb cards at designated stations around the room. Ensure a mix of regular and irregular forms.</p>\n      <div class='mt-auto h-24 bg-gradient-to-tr from-yellow-500 to-orange-400 rounded-xl opacity-80'></div>\n    </div>\n\n    <div class='bg-white/5 p-8 rounded-3xl border border-white/10 flex flex-col gap-4'>\n      <div class='text-6xl font-black text-teal-400'>02</div>\n      <h3 class='text-2xl font-bold'>The Race</h3>\n      <p class='text-slate-300'>On the whistle, students dash to stations to identify the base form of the verbs they find. Speed meets accuracy.</p>\n      <div class='mt-auto h-24 bg-gradient-to-tr from-teal-500 to-cyan-400 rounded-xl opacity-80'></div>\n    </div>\n\n    <div class='bg-white/5 p-8 rounded-3xl border border-white/10 flex flex-col gap-4'>\n      <div class='text-6xl font-black text-pink-400'>03</div>\n      <h3 class='text-2xl font-bold'>Peer Checking</h3>\n      <p class='text-slate-300'>Teams swap answer sheets. Final verification happens together to ensure all spelling and conjugation rules are met.</p>\n      <div class='mt-auto h-24 bg-gradient-to-tr from-pink-500 to-rose-400 rounded-xl opacity-80'></div>\n    </div>\n  </div>\n\n  <div class='mt-10 p-6 bg-slate-800/50 rounded-2xl border border-slate-700 flex items-center justify-between z-10'>\n    <p class='text-lg font-medium text-slate-200'>Movement Tip: Create a one-way traffic flow to prevent crowding at popular verb stations.</p>\n    <div class='flex gap-2'>\n      <div class='w-4 h-4 bg-yellow-400 rounded-full animate-pulse'></div>\n      <div class='w-4 h-4 bg-teal-400 rounded-full animate-pulse delay-150'></div>\n      <div class='w-4 h-4 bg-pink-400 rounded-full animate-pulse delay-300'></div>\n    </div>\n  </div>\n\n  <div class='absolute bottom-0 right-0 w-64 h-64 bg-pink-500/20 rounded-full blur-[100px]'></div>\n</div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 7,
+      "slideTitle": "Identifying Misconceptions",
+      "componentName": "Slide7",
+      "code": "<div class='w-full h-full bg-slate-900 text-white p-12 flex flex-col relative overflow-hidden font-sans'>\n  <div class='absolute inset-0 opacity-5' style='background-image: radial-gradient(#FFFFFF 1px, transparent 1px); background-size: 30px 30px;'></div>\n  \n  <header class='flex justify-between items-center z-10 mb-10'>\n    <h2 class='text-4xl font-black text-transparent bg-clip-text bg-gradient-to-r from-yellow-300 to-teal-400'>Identifying Misconceptions</h2>\n    <div class='text-slate-500 font-bold tracking-widest uppercase text-sm'>07 / 11</div>\n  </header>\n\n  <div class='flex-grow flex flex-col gap-6 z-10'>\n    <div class='grid grid-cols-2 gap-4 text-sm uppercase font-bold text-slate-400 px-4'>\n      <div>Common Error (The Pitfall)</div>\n      <div>Correct Pedagogical Approach</div>\n    </div>\n    \n    <div class='flex flex-col gap-4'>\n      <div class='grid grid-cols-2 gap-4 items-center bg-white/5 p-6 rounded-2xl border border-white/10'>\n        <div class='text-xl font-semibold text-rose-400'>\"Did + went\" (Double Past)</div>\n        <div class='text-slate-200'>Reinforce that the auxiliary 'did' carries the past tense mark; the main verb reverts to base form.</div>\n      </div>\n      \n      <div class='grid grid-cols-2 gap-4 items-center bg-white/5 p-6 rounded-2xl border border-white/10'>\n        <div class='text-xl font-semibold text-yellow-400'>Negation & Question Struggles</div>\n        <div class='text-slate-200'>Use visual 'switch' drills: Subject + DID + NOT + Base Form. Consistency is key.</div>\n      </div>\n      \n      <div class='grid grid-cols-2 gap-4 items-center bg-white/5 p-6 rounded-2xl border border-white/10'>\n        <div class='text-xl font-semibold text-teal-400'>Silent vs. Voiced 'ed'</div>\n        <div class='text-slate-200'>Use tactile cues: touch throat to feel vibration (voiced) vs. soft breath (unvoiced).</div>\n      </div>\n    </div>\n  </div>\n\n  <div class='mt-10 p-6 bg-gradient-to-r from-purple-900/50 to-indigo-900/50 rounded-2xl border border-indigo-500/30 flex items-center gap-6 z-10'>\n    <div class='flex-shrink-0 w-12 h-12 flex items-center justify-center bg-indigo-500 rounded-full text-white font-black text-xl'>!</div>\n    <p class='text-lg text-slate-200'><strong>Teacher Insight:</strong> Address these errors early through error-correction games rather than formal grammar lectures to keep classroom energy high.</p>\n  </div>\n\n  <div class='absolute top-0 right-0 w-96 h-96 bg-purple-500/10 rounded-full blur-[120px]'></div>\n</div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 8,
+      "slideTitle": "Error Correction Best Practices",
+      "componentName": "Slide8",
+      "code": "<div class='w-full h-full bg-slate-900 text-white p-12 flex flex-col relative overflow-hidden font-sans'>\n  <div class='absolute inset-0 opacity-5' style='background-image: radial-gradient(#FFD700 1px, transparent 1px); background-size: 30px 30px;'></div>\n  \n  <header class='flex justify-between items-center z-10 mb-12'>\n    <h2 class='text-4xl font-black text-transparent bg-clip-text bg-gradient-to-r from-yellow-300 to-teal-400'>Error Correction Best Practices</h2>\n    <div class='text-slate-500 font-bold tracking-widest uppercase text-sm'>08 / 11</div>\n  </header>\n\n  <div class='flex-grow grid grid-cols-3 gap-8 z-10'>\n    <div class='flex flex-col gap-4 bg-white/5 p-8 rounded-3xl border border-white/10 hover:border-yellow-500/50 transition-all'>\n      <div class='w-16 h-16 bg-yellow-500/20 rounded-2xl flex items-center justify-center text-yellow-400 mb-4'>\n        <svg class='w-8 h-8' fill='none' stroke='currentColor' viewBox='0 0 24 24'><path stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z'></path></svg>\n      </div>\n      <h3 class='text-2xl font-bold'>Delayed Correction</h3>\n      <p class='text-slate-400'>Prioritize fluency during speaking tasks. Save corrections for the end to build student confidence and maintain flow.</p>\n    </div>\n\n    <div class='flex flex-col gap-4 bg-white/5 p-8 rounded-3xl border border-white/10 hover:border-teal-500/50 transition-all'>\n      <div class='w-16 h-16 bg-teal-500/20 rounded-2xl flex items-center justify-center text-teal-400 mb-4'>\n        <svg class='w-8 h-8' fill='none' stroke='currentColor' viewBox='0 0 24 24'><path stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M17 8h2a2 2 0 012 2v6a2 2 0 01-2 2h-2v4l-4-4H9a1.994 1.994 0 01-1.414-.586m0 0L11 14h4a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2v4l.586-.586z'></path></svg>\n      </div>\n      <h3 class='text-2xl font-bold'>Peer-Correction</h3>\n      <p class='text-slate-400'>Create 'Correction Circles'. Encouraging students to help each other fosters a collaborative, low-stakes learning ecosystem.</p>\n    </div>\n\n    <div class='flex flex-col gap-4 bg-white/5 p-8 rounded-3xl border border-white/10 hover:border-rose-500/50 transition-all'>\n      <div class='w-16 h-16 bg-rose-500/20 rounded-2xl flex items-center justify-center text-rose-400 mb-4'>\n        <svg class='w-8 h-8' fill='none' stroke='currentColor' viewBox='0 0 24 24'><path stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.572L16.732 3.732z'></path></svg>\n      </div>\n      <h3 class='text-2xl font-bold'>Self-Correction</h3>\n      <p class='text-slate-400'>Use prompts like 'Are you sure?' or 'Check the tense'. Empower students to identify their own errors before intervention.</p>\n    </div>\n  </div>\n\n  <div class='mt-10 p-6 bg-gradient-to-r from-teal-900/50 to-blue-900/50 rounded-2xl border border-teal-500/30 flex items-center gap-6 z-10'>\n    <div class='flex-shrink-0 w-12 h-12 flex items-center justify-center bg-teal-500 rounded-full text-slate-900 font-black text-xl'>?</div>\n    <p class='text-lg text-slate-200'><strong>Pro Tip:</strong> Always balance correction with positive reinforcement. Highlight what they got right before fixing the 'Past Simple' slip-ups!</p>\n  </div>\n\n  <div class='absolute bottom-0 left-0 w-96 h-96 bg-teal-500/10 rounded-full blur-[120px]'></div>\n</div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 9,
+      "slideTitle": "Resources for Your Classroom",
+      "componentName": "Slide9",
+      "code": "<div class='w-full h-full bg-slate-900 text-white p-12 flex flex-col relative overflow-hidden font-sans'><div class='absolute inset-0 opacity-5' style='background-image: radial-gradient(#FFD700 1px, transparent 1px); background-size: 30px 30px;'></div><header class='flex justify-between items-center z-10 mb-12'><h2 class='text-4xl font-black text-transparent bg-clip-text bg-gradient-to-r from-yellow-300 to-teal-400'>Resources for Your Classroom</h2><div class='text-slate-500 font-bold tracking-widest uppercase text-sm'>09 / 11</div></header><div class='flex-grow grid grid-cols-3 gap-8 z-10'><div class='flex flex-col items-center justify-center p-8 bg-yellow-400 rounded-sm shadow-2xl rotate-2 transition-transform hover:rotate-0'><div class='w-20 h-20 bg-white/20 rounded-full flex items-center justify-center mb-6'><svg class='w-10 h-10' fill='none' stroke='currentColor' viewBox='0 0 24 24'><path stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z'></path></svg></div><h3 class='text-2xl font-black text-slate-900'>Printable Lists</h3><p class='text-slate-800 text-center mt-2'>Comprehensive irregular verb cheat sheets.</p></div><div class='flex flex-col items-center justify-center p-8 bg-teal-400 rounded-sm shadow-2xl -rotate-2 transition-transform hover:rotate-0'><div class='w-20 h-20 bg-white/20 rounded-full flex items-center justify-center mb-6'><svg class='w-10 h-10' fill='none' stroke='currentColor' viewBox='0 0 24 24'><path stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z'></path></svg></div><h3 class='text-2xl font-black text-slate-900'>Game Templates</h3><p class='text-slate-800 text-center mt-2'>Customizable boards for Verb Detective.</p></div><div class='flex flex-col items-center justify-center p-8 bg-rose-400 rounded-sm shadow-2xl rotate-1 transition-transform hover:rotate-0'><div class='w-20 h-20 bg-white/20 rounded-full flex items-center justify-center mb-6'><svg class='w-10 h-10' fill='none' stroke='currentColor' viewBox='0 0 24 24'><path stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1'></path></svg></div><h3 class='text-2xl font-black text-slate-900'>Digital Quizzes</h3><p class='text-slate-800 text-center mt-2'>Interactive links for instant feedback.</p></div></div><div class='absolute bottom-0 right-0 w-96 h-96 bg-rose-500/10 rounded-full blur-[120px]'></div></div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 10,
+      "slideTitle": "Q&A: Let's Discuss",
+      "componentName": "Slide10",
+      "code": "<div class='w-full h-full bg-slate-900 text-white p-12 flex flex-col relative overflow-hidden font-sans'><div class='absolute inset-0 opacity-5' style='background-image: radial-gradient(#40E0D0 1px, transparent 1px); background-size: 30px 30px;'></div><header class='flex justify-between items-center z-10 mb-12'><h2 class='text-4xl font-black text-transparent bg-clip-text bg-gradient-to-r from-yellow-300 to-teal-400'>Q&A: Let's Discuss</h2><div class='text-slate-500 font-bold tracking-widest uppercase text-sm'>10 / 11</div></header><div class='flex-grow flex flex-col items-center justify-center text-center z-10'><div class='relative animate-bounce w-48 h-48 bg-white rounded-full flex items-center justify-center mb-12 shadow-[0_0_50px_rgba(255,215,0,0.3)]'><svg class='w-24 h-24 text-rose-500' fill='none' stroke='currentColor' viewBox='0 0 24 24'><path stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='M8.228 7.228a4 4 0 115.544 5.544c-.75.75-1.5 1.5-1.5 2.5V16m0 4h.01M12 21a9 9 0 100-18 9 9 0 000 18z'></path></svg></div><h3 class='text-5xl font-black text-white mb-6'>Got Questions?</h3><p class='text-2xl text-slate-300 max-w-2xl'>Open floor for questions and sharing your own past-tense success stories from the classroom.</p><div class='mt-12 flex gap-4'><span class='px-6 py-2 bg-rose-500 text-white font-bold rounded-full'>Ask Anything</span><span class='px-6 py-2 border-2 border-teal-400 text-teal-400 font-bold rounded-full'>Share Stories</span></div></div><div class='absolute -bottom-20 -left-20 w-80 h-80 bg-yellow-500/20 rounded-full blur-[100px]'></div></div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 11,
+      "slideTitle": "Your Next Lesson",
+      "componentName": "Slide11",
+      "code": "<div class='w-full h-full bg-slate-900 text-white p-12 flex flex-col relative overflow-hidden font-sans'><style>.animate-fade-in { animation: fadeIn 1s ease-out; } @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }</style><div class='absolute inset-0 opacity-10' style='background-image: linear-gradient(45deg, #FF6B6B 25%, transparent 25%, transparent 75%, #FF6B6B 75%, #FF6B6B), linear-gradient(45deg, #FF6B6B 25%, transparent 25%, transparent 75%, #FF6B6B 75%, #FF6B6B); background-size: 60px 60px; background-position: 0 0, 30px 30px;'></div><header class='flex justify-between items-center z-10 mb-12'><h2 class='text-4xl font-black text-transparent bg-clip-text bg-gradient-to-r from-yellow-300 to-teal-400'>Your Next Lesson</h2><div class='text-slate-500 font-bold tracking-widest uppercase text-sm'>11 / 11</div></header><div class='flex-grow flex flex-col items-center justify-center z-10 animate-fade-in'><div class='bg-slate-800/80 backdrop-blur-xl p-10 rounded-3xl border border-slate-700 shadow-2xl flex flex-col items-center text-center max-w-lg w-full'><div class='w-32 h-32 bg-white rounded-2xl p-4 mb-8 flex items-center justify-center'><div class='w-full h-full bg-slate-900 rounded-lg flex items-center justify-center'><span class='text-xs text-white text-center'>QR CODE<br>PLACEHOLDER</span></div></div><h3 class='text-3xl font-bold mb-8'>Ready to get started?</h3><ul class='space-y-4 mb-10 w-full'><li class='flex items-center gap-3 text-lg text-slate-300'><span class='text-teal-400'>✓</span> Implement the 'Verb Detective' game</li><li class='flex items-center gap-3 text-lg text-slate-300'><span class='text-teal-400'>✓</span> Share your feedback via the link</li><li class='flex items-center gap-3 text-lg text-slate-300'><span class='text-teal-400'>✓</span> Thank you for your participation!</li></ul><button class='w-full py-4 bg-gradient-to-r from-rose-500 to-purple-600 rounded-xl font-black text-xl hover:scale-105 transition-transform'>Access Resources & Feedback</button></div></div><div class='absolute top-0 right-0 w-96 h-96 bg-purple-500/20 rounded-full blur-[120px]'></div></div>",
+      "status": "approved"
+    }
+  ],
+  "currentStep": "preview"
+}

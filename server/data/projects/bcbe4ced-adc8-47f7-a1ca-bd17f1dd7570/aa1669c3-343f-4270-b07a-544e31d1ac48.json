@@ -1,0 +1,355 @@
+{
+  "id": "aa1669c3-343f-4270-b07a-544e31d1ac48",
+  "name": "final 1",
+  "createdAt": 1779154294617,
+  "updatedAt": 1783978513235,
+  "chatHistory": [
+    {
+      "role": "assistant",
+      "content": "Hello! I'm your SlideCraft AI consultant. I'll help you plan a professional presentation.\n\nTo get started, tell me:\n• **What's the topic** of your presentation?\n• **Who is your audience?**\n\nOr pick a template below to get started quickly!",
+      "id": "05407fa0-f2fb-463b-9c24-42a70cf51c42",
+      "timestamp": 1779150147858
+    },
+    {
+      "role": "user",
+      "content": "I'm launching a new product and need a presentation for the press event.",
+      "id": "4a246c43-000d-4f15-a5f2-ca554333e801",
+      "timestamp": 1779150515174
+    },
+    {
+      "role": "assistant",
+      "content": "Great — a product launch for a press event! Let's get the details.\n\nA couple of quick questions:\n\n1. **Who is the audience?** (e.g., tech journalists, industry analysts, mainstream media, investors?)\n2. **What's the main goal** of the presentation? (e.g., generate media coverage, drive pre-orders, position the brand, educate reporters?)",
+      "id": "4d7c1f9e-6e8b-4e72-9e4c-b363b301434f",
+      "timestamp": 1779150520121
+    },
+    {
+      "role": "user",
+      "content": "first of all, who are you ?",
+      "id": "ce662296-04ee-44a8-9232-94379ae52ae3",
+      "timestamp": 1779150534350
+    },
+    {
+      "role": "assistant",
+      "content": "Hi there! I'm **SlideCraft AI** — your presentation consultant. I help people plan and structure compelling presentations, from the big picture down to the slide-by-slide detail.\n\nThink of me as your creative partner for building a presentation that lands with your audience. 😊\n\nNow, back to your product launch — I'd love to help. Could you tell me:\n\n1. **Who is the audience?** (e.g., tech journalists, mainstream media, industry analysts?)\n2. **What's the main goal?** (e.g., generate media coverage, drive pre-orders, brand positioning?)",
+      "id": "ae793a07-1a3f-4c9a-b598-666c14b4250b",
+      "timestamp": 1779150541443
+    },
+    {
+      "role": "user",
+      "content": "i want a presentation about :SlideCraft AI — your presentation consultant. I help people plan and structure compelling presentations, from the big picture down to the slide-by-slide detail.\n\nThink of me as your creative partner for building a presentation that lands with your audience. 😊",
+      "id": "e5d1b5d0-a0b9-4683-bea8-4ec06ecae759",
+      "timestamp": 1779150569331
+    },
+    {
+      "role": "assistant",
+      "content": "Thanks for clarifying! So the presentation is **about SlideCraft AI itself** — essentially a product launch for me, the tool.\n\nLet me ask:\n\n1. **Who is the press audience?** (e.g., tech press like TechCrunch, mainstream media, or a mix?)\n2. **What's the main goal?** (e.g., generate coverage, position PitchForge as the go-to AI presentation tool, drive sign-ups?)",
+      "id": "6593c35b-2428-43e1-a91a-1395ce5f560a",
+      "timestamp": 1779150576293
+    },
+    {
+      "role": "user",
+      "content": "i want the presentation for launching the tool and get clients",
+      "id": "cde11fec-c1ed-4d02-8fe2-65bd2da3ffb6",
+      "timestamp": 1779150637381
+    },
+    {
+      "role": "assistant",
+      "content": "Got it — you're **launching SlideCraft AI** at a press event and want to attract clients.\n\nTwo quick questions:\n\n1. **Who specifically is the audience?** (e.g., tech journalists, startup founders, marketing teams, or a mix?)\n2. **What are the key features or selling points** you want highlighted? (e.g., AI-powered slide design, consulting guidance, speed, etc.)",
+      "id": "1ccd06a1-3b41-41eb-be32-811dbb353cf2",
+      "timestamp": 1779150644784
+    },
+    {
+      "role": "user",
+      "content": "the audience are the universities students",
+      "id": "25f1acac-f01b-4508-9c3f-bb45620253dd",
+      "timestamp": 1779150700965
+    },
+    {
+      "role": "assistant",
+      "content": "Ah, university students! That's a great target — they're future decision-makers and heavy presentation users.\n\nTwo quick questions:\n\n1. **What level of students?** (e.g., undergrads, grad students, or both?)\n2. **What's the typical slide count** you're aiming for? (e.g., 10 slides, 15, 20?)",
+      "id": "a4d376b5-d326-4ecc-9dc9-800dab354177",
+      "timestamp": 1779150706424
+    },
+    {
+      "role": "user",
+      "content": "both, 10 slides",
+      "id": "82300885-dd18-4633-a46c-4f0c471e00a6",
+      "timestamp": 1779150725877
+    },
+    {
+      "role": "assistant",
+      "content": "Perfect — **both undergrad and grad students**, **10 slides**, launching **SlideCraft AI**.\n\nTwo more quick questions:\n\n1. **What tone** are you going for? (e.g., fun and energetic, professional but approachable, bold and disruptive?)\n2. **Any specific key points** you want covered? (e.g., \"AI-powered slide design,\" \"save hours,\" \"no design skills needed,\" \"built for students\")",
+      "id": "447afbb4-3fa6-4a9e-bdab-4b34a113323e",
+      "timestamp": 1779150730806
+    },
+    {
+      "role": "user",
+      "content": "i want it in light mode, fun tone and simi professional, ai powered presentation builder with just chatting",
+      "id": "f4c5a3cd-b2c8-4e72-af15-0fe2b472042e",
+      "timestamp": 1779150792493
+    },
+    {
+      "role": "assistant",
+      "content": "Love it — **light mode**, **fun but semi-professional**, and the hook is **\"just chat to build your presentation.\"**\n\nTwo quick questions:\n\n1. **Any required sections?** (e.g., problem slide, demo/interactive moment, pricing or CTA slide, testimonials?)\n2. **What should the call to action be?** (e.g., sign up for beta, visit a website, download the app?)",
+      "id": "f130393d-f86b-482f-b1ec-01bb12567b45",
+      "timestamp": 1779150807341
+    }
+  ],
+  "clientBrief": {
+    "projectTitle": "SlideCraft AI Launch Presentation",
+    "clientName": "SlideCraft AI",
+    "companyName": "SlideCraft AI",
+    "topic": "Launch of SlideCraft AI, an AI-powered presentation builder",
+    "audience": "University students (undergrad and grad)",
+    "goal": "Attract clients and generate interest in SlideCraft AI among students.",
+    "slideCount": 10,
+    "tone": "Fun but semi-professional",
+    "visualStyle": "Light mode",
+    "colors": [
+      "#FFFFFF",
+      "#000000",
+      "#4A90E2",
+      "#F5A623"
+    ],
+    "keyPoints": [
+      "AI-powered presentation builder",
+      "Create presentations by just chatting",
+      "Save time and effort",
+      "No design skills needed",
+      "Built for students"
+    ],
+    "requiredSections": [
+      "Problem",
+      "Solution (SlideCraft AI)",
+      "How it works (chat interface)",
+      "Key Features",
+      "Benefits for Students",
+      "Demo/Interactive Moment",
+      "Testimonials (if available)",
+      "Call to Action"
+    ],
+    "callToAction": "Sign up for beta / Visit website / Download the app"
+  },
+  "presentationPlan": {
+    "title": "SlideCraft AI: Crafting Your Next Big Idea, Effortlessly",
+    "theme": "Introducing SlideCraft AI, the revolutionary AI-powered presentation builder designed specifically for students.",
+    "style": {
+      "colors": [
+        "#FFFFFF",
+        "#000000",
+        "#4A90E2",
+        "#F5A623"
+      ],
+      "font": "Arial",
+      "animationStyle": "smooth"
+    },
+    "slides": [
+      {
+        "slideNumber": 1,
+        "title": "Tired of Presentation Nightmares?",
+        "purpose": "To introduce the common pain points students face when creating presentations.",
+        "content": [
+          "Endless hours spent on design?",
+          "Struggling to find the right words?",
+          "The dreaded 'blank slide' syndrome?",
+          "Wishing you had a design degree?"
+        ],
+        "layout": "Two-column (image on left, text on right)",
+        "visualIdea": "A split image: one side showing a stressed student surrounded by papers, the other side showing a sleek, modern laptop with a presentation on screen."
+      },
+      {
+        "slideNumber": 2,
+        "title": "Introducing SlideCraft AI: Your Presentation Superpower!",
+        "purpose": "To introduce SlideCraft AI as the solution to the identified problems.",
+        "content": [
+          "The AI-powered presentation builder built for YOU.",
+          "Transform your ideas into stunning presentations, in minutes.",
+          "Say goodbye to stress, hello to success!"
+        ],
+        "layout": "Full-screen title slide with a compelling visual.",
+        "visualIdea": "A dynamic, abstract graphic that suggests AI and creativity, with the SlideCraft AI logo prominently displayed."
+      },
+      {
+        "slideNumber": 3,
+        "title": "How It Works: Just Chat Your Way to a Great Presentation",
+        "purpose": "To explain the core functionality of SlideCraft AI – the chat interface.",
+        "content": [
+          "Simply tell SlideCraft AI what you need.",
+          "Describe your topic, key points, and desired style.",
+          "Our AI does the heavy lifting: content generation, design, and layout."
+        ],
+        "layout": "Three-step process visualization.",
+        "visualIdea": "An animated graphic showing a chat bubble transforming into a presentation slide. Icons representing 'chat', 'AI processing', and 'presentation'."
+      },
+      {
+        "slideNumber": 4,
+        "title": "Key Features: More Than Just Slides",
+        "purpose": "To highlight the specific features that make SlideCraft AI stand out.",
+        "content": [
+          "AI Content Generation: From outlines to compelling narratives.",
+          "Smart Design Engine: Professional layouts and visuals, automatically.",
+          "Customizable Templates: Tailor to your unique style.",
+          "Collaboration Tools: Work with your study group seamlessly."
+        ],
+        "layout": "Icon-based feature showcase.",
+        "visualIdea": "A grid of clean icons, each representing a key feature, with short, punchy text labels."
+      },
+      {
+        "slideNumber": 5,
+        "title": "Built for Students, By Students (Almost!)",
+        "purpose": "To emphasize the relevance and benefits of SlideCraft AI for the student audience.",
+        "content": [
+          "Save precious time for studying (or socializing!).",
+          "Boost your grades with impactful presentations.",
+          "No design skills? No problem!",
+          "Impress your professors and peers."
+        ],
+        "layout": "Benefit-driven bullet points with supporting imagery.",
+        "visualIdea": "Images of happy, successful students using laptops in various academic settings."
+      },
+      {
+        "slideNumber": 6,
+        "title": "See SlideCraft AI in Action!",
+        "purpose": "To provide a live demonstration or interactive moment.",
+        "content": [
+          "Let's create a mini-presentation together, right now!",
+          "What topic should we explore?",
+          "(Audience participation encouraged)"
+        ],
+        "layout": "Interactive demo screen.",
+        "visualIdea": "A live screen share of the SlideCraft AI interface, or a pre-recorded, engaging demo video."
+      },
+      {
+        "slideNumber": 7,
+        "title": "What Our Early Users Are Saying",
+        "purpose": "To build credibility and trust through testimonials.",
+        "content": [
+          "\"SlideCraft AI saved me hours on my thesis presentation!\" - Sarah K., Grad Student",
+          "\"Finally, presentations that look professional without the headache.\" - Ben T., Undergrad",
+          "\"It's like having a personal design assistant!\" - Maya L., Final Year"
+        ],
+        "layout": "Quote cards with student avatars/photos.",
+        "visualIdea": "Clean, visually appealing quote cards featuring the testimonials, perhaps with subtle student-like imagery."
+      },
+      {
+        "slideNumber": 8,
+        "title": "Ready to Revolutionize Your Presentations?",
+        "purpose": "To transition to the call to action.",
+        "content": [
+          "Stop struggling, start creating.",
+          "Join the SlideCraft AI revolution.",
+          "Unlock your presentation potential."
+        ],
+        "layout": "Visually striking, forward-looking slide.",
+        "visualIdea": "An aspirational image of a student confidently presenting, with the SlideCraft AI logo subtly integrated."
+      },
+      {
+        "slideNumber": 9,
+        "title": "Get Started Today!",
+        "purpose": "To clearly state the call to action and provide necessary links/information.",
+        "content": [
+          "Sign up for our exclusive Beta program!",
+          "Visit our website for more information.",
+          "Download the SlideCraft AI app (coming soon!)."
+        ],
+        "layout": "Clear call to action with multiple options.",
+        "visualIdea": "Prominent QR codes and website URLs, with clear buttons or icons for each action."
+      },
+      {
+        "slideNumber": 10,
+        "title": "Questions?",
+        "purpose": "To open the floor for audience questions and provide contact information.",
+        "content": [
+          "Let's chat!",
+          "Connect with us:",
+          "Website: [Your Website]",
+          "Email: [Your Email]",
+          "Social Media: [Your Socials]"
+        ],
+        "layout": "Simple Q&A slide with contact details.",
+        "visualIdea": "A clean background with the SlideCraft AI logo and clear contact information. Perhaps a subtle illustration of a question mark."
+      }
+    ]
+  },
+  "slides": [
+    {
+      "slideNumber": 1,
+      "slideTitle": "Tired of Presentation Nightmares?",
+      "componentName": "Slide1",
+      "code": "\n      <div class=\"w-full h-full relative overflow-hidden\" style=\"background: #F5F2EC;\">\n  <style>\n    @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=DM+Sans:wght@400;500;700&display=swap');\n    .font-display { font-family: 'Space Grotesk', sans-serif; }\n    .font-body { font-family: 'DM Sans', sans-serif; }\n    @keyframes floatPaper1 { 0%,100% { transform: translateY(0) rotate(-12deg); } 50% { transform: translateY(-8px) rotate(-10deg); } }\n    @keyframes floatPaper2 { 0%,100% { transform: translateY(0) rotate(8deg); } 50% { transform: translateY(-6px) rotate(10deg); } }\n    @keyframes floatPaper3 { 0%,100% { transform: translateY(0) rotate(-4deg); } 50% { transform: translateY(-5px) rotate(-2deg); } }\n    @keyframes pulseDot { 0%,100% { transform: scale(1); } 50% { transform: scale(1.25); } }\n    @keyframes slideInLeft { from { opacity:0; transform: translateX(-50px); } to { opacity:1; transform: translateX(0); } }\n    @keyframes slideInRight { from { opacity:0; transform: translateX(50px); } to { opacity:1; transform: translateX(0); } }\n    @keyframes fadeUp { from { opacity:0; transform: translateY(20px); } to { opacity:1; transform: translateY(0); } }\n    .anim-l { animation: slideInLeft 0.9s cubic-bezier(0.16,1,0.3,1) forwards; opacity:0; }\n    .anim-r { animation: slideInRight 0.9s cubic-bezier(0.16,1,0.3,1) forwards; opacity:0; }\n    .anim-u { animation: fadeUp 0.7s ease-out forwards; opacity:0; }\n  </style>\n\n  <div class=\"absolute top-8 left-12 z-20 anim-u\" style=\"animation-delay:0.1s;\">\n    <span class=\"font-display text-xs font-semibold tracking-[0.3em] text-stone-500\">01 / 10</span>\n  </div>\n  <div class=\"absolute top-8 right-12 z-20 anim-u\" style=\"animation-delay:0.1s;\">\n    <span class=\"font-display text-sm font-bold text-black\">PitchForge<span style=\"color:#4A90E2;\">.</span>AI</span>\n  </div>\n\n  <div class=\"flex h-full px-16 pt-20 pb-16 gap-8\">\n\n    <div class=\"w-1/2 relative anim-l\" style=\"animation-delay:0.2s;\">\n      <div class=\"relative w-full h-full\">\n        <div class=\"absolute inset-0 opacity-25\" style=\"background-image: radial-gradient(circle, #1a1a1a 1px, transparent 1px); background-size: 22px 22px;\"></div>\n\n        <div class=\"absolute top-4 left-2 w-36 h-44 bg-white border border-stone-300\" style=\"box-shadow: 0 25px 50px -12px rgba(0,0,0,0.15); animation: floatPaper1 4s ease-in-out infinite;\">\n          <div class=\"p-3 space-y-1.5\">\n            <div class=\"h-1 bg-stone-300 rounded w-full\"></div>\n            <div class=\"h-1 bg-stone-300 rounded w-3/4\"></div>\n            <div class=\"h-1 bg-stone-300 rounded w-5/6\"></div>\n            <div class=\"h-1 bg-stone-300 rounded w-2/3\"></div>\n            <div class=\"h-1 bg-stone-300 rounded w-full\"></div>\n            <div class=\"h-1 bg-stone-300 rounded w-4/5\"></div>\n            <div class=\"h-1 bg-stone-300 rounded w-3/4\"></div>\n            <div class=\"h-1 bg-stone-300 rounded w-5/6\"></div>\n            <div class=\"h-1 bg-stone-300 rounded w-full\"></div>\n            <div class=\"h-1 bg-stone-300 rounded w-2/3\"></div>\n            <div class=\"h-1 bg-stone-300 rounded w-4/5\"></div>\n          </div>\n          <div class=\"absolute top-2 right-2 w-6 h-6 bg-red-500 rounded-full flex items-center justify-center text-white text-xs font-bold\" style=\"animation: pulseDot 1.5s ease-in-out infinite; box-shadow: 0 0 0 4px rgba(239,68,68,0.2);\">!</div>\n        </div>\n\n        <div class=\"absolute top-28 left-40 w-32 h-40 bg-white border border-stone-300\" style=\"box-shadow: 0 25px 50px -12px rgba(0,0,0,0.15); animation: floatPaper2 5s ease-in-out infinite 0.5s;\">\n          <div class=\"p-3 space-y-1.5\">\n            <div class=\"h-1 bg-stone-300 rounded w-full\"></div>\n            <div class=\"h-1 bg-stone-300 rounded w-2/3\"></div>\n            <div class=\"h-1 bg-stone-300 rounded w-5/6\"></div>\n            <div class=\"h-1 bg-stone-300 rounded w-3/4\"></div>\n            <div class=\"h-1 bg-stone-300 rounded w-full\"></div>\n            <div class=\"h-1 bg-stone-300 rounded w-4/5\"></div>\n            <div class=\"h-1 bg-stone-300 rounded w-2/3\"></div>\n          </div>\n        </div>\n\n        <div class=\"absolute top-56 left-20 w-30 h-36 bg-white border border-stone-300\" style=\"box-shadow: 0 20px 40px -8px rgba(0,0,0,0.12); animation: floatPaper3 4.5s ease-in-out infinite 0.8s; width:7.5rem; height:9rem;\">\n          <div class=\"p-3 space-y-1.5\">\n            <div class=\"h-1 bg-stone-300 rounded w-full\"></div>\n            <div class=\"h-1 bg-stone-300 rounded w-3/4\"></div>\n            <div class=\"h-1 bg-stone-300 rounded w-5/6\"></div>\n            <div class=\"h-1 bg-stone-300 rounded w-2/3\"></div>\n          </div>\n        </div>\n\n        <div class=\"absolute bottom-8 right-4 w-32 h-32 bg-black rounded-full flex flex-col items-center justify-center\" style=\"box-shadow: 0 25px 50px -12px rgba(0,0,0,0.4);\">\n          <div class=\"font-display text-3xl font-bold text-white leading-none\">3:47</div>\n          <div class=\"font-body text-[10px] text-stone-400 tracking-[0.3em] mt-1\">AM</div>\n          <div class=\"absolute -top-1 -right-1 w-4 h-4 bg-red-500 rounded-full\" style=\"animation: pulseDot 1s ease-in-out infinite; box-shadow: 0 0 0 4px rgba(239,68,68,0.3);\"></div>\n        </div>\n\n        <svg class=\"absolute top-16 right-16 w-20 h-20\" viewBox=\"0 0 100 100\">\n          <path d=\"M10,80 L25,15 L40,70 L55,10 L70,75 L85,20\" stroke=\"#F5A623\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n        </svg>\n\n        <div class=\"absolute bottom-2 left-4 w-10 h-10 bg-stone-300 rounded-full opacity-70\"></div>\n        <div class=\"absolute top-4 right-1/3 w-8 h-8 bg-stone-300 rounded-full opacity-50\"></div>\n      </div>\n    </div>\n\n    <div class=\"w-1/2 pl-8 flex flex-col justify-center anim-r\" style=\"animation-delay:0.3s;\">\n      <div class=\"anim-u\" style=\"animation-delay:0.5s;\">\n        <div class=\"inline-flex items-center gap-3 mb-5\">\n          <div class=\"w-10 h-[3px]\" style=\"background:#F5A623;\"></div>\n          <span class=\"font-display text-xs font-semibold tracking-[0.3em] uppercase\" style=\"color:#F5A623;\">The Problem</span>\n        </div>\n      </div>\n\n      <h1 class=\"font-display text-5xl font-bold text-black leading-[1.05] mb-8 anim-u\" style=\"animation-delay:0.6s;\">\n        Tired of<br>\n        Presentation<br>\n        <span class=\"relative inline-block\">\n          Nightmares?\n          <svg class=\"absolute -bottom-2 left-0 w-full\" viewBox=\"0 0 320 10\" preserveAspectRatio=\"none\" style=\"overflow:visible;\">\n            <path d=\"M2,6 Q80,2 160,6 T318,6\" stroke=\"#4A90E2\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"></path>\n          </svg>\n        </span>\n      </h1>\n\n      <div class=\"space-y-3.5 anim-u\" style=\"animation-delay:0.8s;\">\n        <div class=\"flex items-start gap-4 group\">\n          <span class=\"font-display text-sm font-bold mt-0.5\" style=\"color:#4A90E2;\">01</span>\n          <p class=\"font-body text-base text-stone-700 leading-snug\">Endless hours spent on design?</p>\n        </div>\n        <div class=\"flex items-start gap-4\">\n          <span class=\"font-display text-sm font-bold mt-0.5\" style=\"color:#4A90E2;\">02</span>\n          <p class=\"font-body text-base text-stone-700 leading-snug\">Struggling to find the right words?</p>\n        </div>\n        <div class=\"flex items-start gap-4\">\n          <span class=\"font-display text-sm font-bold mt-0.5\" style=\"color:#4A90E2;\">03</span>\n          <p class=\"font-body text-base text-stone-700 leading-snug\">The dreaded ‘blank slide’ syndrome?</p>\n        </div>\n        <div class=\"flex items-start gap-4\">\n          <span class=\"font-display text-sm font-bold mt-0.5\" style=\"color:#4A90E2;\">04</span>\n          <p class=\"font-body text-base text-stone-700 leading-snug\">Wishing you had a design degree?</p>\n        </div>\n      </div>\n\n      <div class=\"mt-8 flex items-center gap-2 anim-u\" style=\"animation-delay:1s;\">\n        <div class=\"h-[2px] w-12 bg-black\"></div>\n        <span class=\"font-body text-xs tracking-widest text-stone-500 uppercase\">You’re not alone</span>\n      </div>\n    </div>\n\n  </div>\n\n  <div class=\"absolute bottom-6 left-12 right-12 flex justify-between items-center z-20\">\n    <span class=\"font-body text-xs text-stone-500\">© 2025 SlideCraft AI</span>\n    <span class=\"font-body text-xs text-stone-500\">Designed for students, powered by AI</span>\n  </div>\n</div>\n    \n    \n  ",
+      "status": "approved",
+      "issues": [
+        "Attribute class='w-full text-white' on <div/> is not a valid HTML attribute.",
+        "Attribute className='animate-pulse' on <circle/> is not a valid HTML attribute.",
+        "Attribute className='animate-pulse' on <circle/> is not a valid HTML attribute.",
+        "Attribute xmlns='http://www.w3.org/2000/svg' on <svg/> is not a valid HTML attribute.",
+        "Attribute xmlns='http://www.w3.org/2000/svg' on <path/> is not a valid HTML attribute.",
+        "Attribute xmlns='http://www.w3.org/2000/svg' on <path/> is not a valid HTML attribute."
+      ]
+    },
+    {
+      "slideNumber": 2,
+      "slideTitle": "Introducing SlideCraft AI: Your Presentation Superpower!",
+      "componentName": "Slide2",
+      "code": "<div class='w-full h-full relative overflow-hidden' style='background: #F5F2EC;'>\n  <style>\n    @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=DM+Sans:wght@400;500;700&display=swap');\n    .font-display { font-family: 'Space Grotesk', sans-serif; }\n    .font-body { font-family: 'DM Sans', sans-serif; }\n    @keyframes coreGlow { 0%,100% { transform: scale(1); opacity:0.9; } 50% { transform: scale(1.08); opacity:1; } }\n    @keyframes orbit1 { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }\n    @keyframes orbit2 { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }\n    @keyframes sparkPulse { 0%,100% { opacity:0.4; transform: scale(0.8); } 50% { opacity:1; transform: scale(1.2); } }\n    @keyframes slideFloat { 0%,100% { transform: translateY(0) rotate(2deg); } 50% { transform: translateY(-6px) rotate(3deg); } }\n    @keyframes slideFloat2 { 0%,100% { transform: translateY(0) rotate(-3deg); } 50% { transform: translateY(-8px) rotate(-2deg); } }\n    @keyframes slideInLeft { from { opacity:0; transform: translateX(-50px); } to { opacity:1; transform: translateX(0); } }\n    @keyframes slideInRight { from { opacity:0; transform: translateX(50px); } to { opacity:1; transform: translateX(0); } }\n    @keyframes fadeUp { from { opacity:0; transform: translateY(20px); } to { opacity:1; transform: translateY(0); } }\n    @keyframes lightning { 0%,90%,100% { opacity:0.3; } 92%,96% { opacity:1; } }\n    .anim-l { animation: slideInLeft 0.9s cubic-bezier(0.16,1,0.3,1) forwards; opacity:0; }\n    .anim-r { animation: slideInRight 0.9s cubic-bezier(0.16,1,0.3,1) forwards; opacity:0; }\n    .anim-u { animation: fadeUp 0.7s ease-out forwards; opacity:0; }\n  </style>\n\n  <div class='absolute top-8 left-12 z-20 anim-u' style='animation-delay:0.1s;'>\n    <span class='font-display text-xs font-semibold tracking-[0.3em] text-stone-500'>02 / 10</span>\n  </div>\n  <div class='absolute top-8 right-12 z-20 anim-u' style='animation-delay:0.1s;'>\n    <span class='font-display text-sm font-bold text-black'>PitchForge<span style='color:#4A90E2;'>.</span>AI</span>\n  </div>\n\n  <div class='flex h-full px-16 pt-20 pb-16 gap-8'>\n\n    <div class='w-1/2 relative anim-l' style='animation-delay:0.2s;'>\n      <div class='relative w-full h-full'>\n        <div class='absolute inset-0 opacity-20' style='background-image: radial-gradient(circle, #4A90E2 1px, transparent 1px); background-size: 28px 28px;'></div>\n\n        <div class='absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-48 h-48 rounded-full' style='background: radial-gradient(circle, #4A90E2 0%, rgba(74,144,226,0.4) 40%, transparent 70%); filter: blur(20px); animation: coreGlow 3s ease-in-out infinite;'></div>\n\n        <div class='absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-32 h-32 rounded-full bg-black flex items-center justify-center z-10' style='box-shadow: 0 0 60px rgba(74,144,226,0.6), inset 0 0 30px rgba(74,144,226,0.3); animation: coreGlow 3s ease-in-out infinite;'>\n          <div class='text-center'>\n            <div class='font-display text-[10px] font-bold tracking-[0.3em] text-stone-400'>AI</div>\n            <div class='font-display text-lg font-bold text-white leading-none mt-0.5'>CORE</div>\n          </div>\n        </div>\n\n        <div class='absolute top-1/2 left-1/2 w-56 h-56 -translate-x-1/2 -translate-y-1/2' style='animation: orbit1 12s linear infinite;'>\n          <div class='absolute top-0 left-1/2 -translate-x-1/2 w-3 h-3 rounded-full' style='background:#F5A623; box-shadow: 0 0 15px #F5A623;'></div>\n        </div>\n        <div class='absolute top-1/2 left-1/2 w-72 h-72 -translate-x-1/2 -translate-y-1/2' style='animation: orbit2 18s linear infinite;'>\n          <div class='absolute bottom-0 left-1/2 -translate-x-1/2 w-2.5 h-2.5 rounded-full' style='background:#4A90E2; box-shadow: 0 0 12px #4A90E2;'></div>\n          <div class='absolute top-0 right-0 w-2 h-2 rounded-full' style='background:#F5A623;'></div>\n        </div>\n\n        <div class='absolute top-8 left-4 w-28 h-20 bg-white border-2 border-stone-300' style='box-shadow: 0 20px 40px -8px rgba(0,0,0,0.15); animation: slideFloat 4s ease-in-out infinite;'>\n          <div class='p-2 space-y-1'>\n            <div class='h-1 bg-gradient-to-r' style='background: linear-gradient(90deg, #4A90E2, #F5A623); width: 70%;'></div>\n            <div class='h-0.5 bg-stone-200 rounded w-full'></div>\n            <div class='h-0.5 bg-stone-200 rounded w-4/5'></div>\n            <div class='h-0.5 bg-stone-200 rounded w-3/4'></div>\n          </div>\n          <div class='absolute -top-1 -right-1 w-3 h-3 rounded-full' style='background:#F5A623; box-shadow: 0 0 8px #F5A623; animation: sparkPulse 2s ease-in-out infinite;'></div>\n        </div>\n\n        <div class='absolute bottom-12 right-4 w-32 h-24 bg-white border-2 border-stone-300' style='box-shadow: 0 20px 40px -8px rgba(0,0,0,0.15); animation: slideFloat2 5s ease-in-out infinite 0.5s;'>\n          <div class='p-2.5'>\n            <div class='flex items-center gap-1 mb-1.5'>\n              <div class='w-2 h-2 rounded-full' style='background:#4A90E2;'></div>\n              <div class='h-0.5 bg-stone-300 rounded flex-1'></div>\n            </div>\n            <div class='grid grid-cols-3 gap-1'>\n              <div class='h-5 bg-stone-100 rounded'></div>\n              <div class='h-5 bg-stone-100 rounded'></div>\n              <div class='h-5 rounded' style='background: linear-gradient(135deg, #4A90E2, #F5A623);'></div>\n            </div>\n          </div>\n          <div class='absolute -top-1 -left-1 w-3 h-3 rounded-full' style='background:#4A90E2; box-shadow: 0 0 8px #4A90E2; animation: sparkPulse 2s ease-in-out infinite 0.7s;'></div>\n        </div>\n\n        <div class='absolute top-16 right-8 w-24 h-18 bg-white border-2 border-stone-300' style='box-shadow: 0 15px 30px -6px rgba(0,0,0,0.12); animation: slideFloat 4.5s ease-in-out infinite 0.3s; width:6rem; height:5rem;'>\n          <div class='p-2 space-y-1'>\n            <div class='h-1 rounded w-full' style='background:#F5A623;'></div>\n            <div class='h-0.5 bg-stone-200 rounded w-full'></div>\n            <div class='h-0.5 bg-stone-200 rounded w-2/3'></div>\n            <div class='h-4 bg-stone-100 rounded mt-1'></div>\n          </div>\n        </div>\n\n        <svg class='absolute top-4 left-1/3 w-16 h-16' viewBox='0 0 100 100' style='animation: lightning 3s ease-in-out infinite;'>\n          <path d='M55,10 L40,50 L55,50 L45,90' stroke='#F5A623' stroke-width='4' fill='none' stroke-linecap='round' stroke-linejoin='round'/>\n        </svg>\n        <svg class='absolute bottom-8 left-1/3 w-12 h-12' viewBox='0 0 100 100' style='animation: lightning 3.5s ease-in-out infinite 0.8s;'>\n          <path d='M55,10 L40,50 L55,50 L45,90' stroke='#4A90E2' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/>\n        </svg>\n\n        <div class='absolute top-2 left-2 w-2 h-2 rounded-full' style='background:#4A90E2; animation: sparkPulse 2.5s ease-in-out infinite;'></div>\n        <div class='absolute top-1/3 right-2 w-1.5 h-1.5 rounded-full' style='background:#F5A623; animation: sparkPulse 2s ease-in-out infinite 0.5s;'></div>\n        <div class='absolute bottom-1/4 left-8 w-1.5 h-1.5 rounded-full' style='background:#4A90E2; animation: sparkPulse 3s ease-in-out infinite 1s;'></div>\n        <div class='absolute bottom-2 right-1/3 w-2 h-2 rounded-full' style='background:#F5A623; animation: sparkPulse 2.2s ease-in-out infinite 0.3s;'></div>\n      </div>\n    </div>\n\n    <div class='w-1/2 pl-8 flex flex-col justify-center anim-r' style='animation-delay:0.3s;'>\n      <div class='anim-u' style='animation-delay:0.5s;'>\n        <div class='inline-flex items-center gap-3 mb-5'>\n          <div class='w-10 h-[3px]' style='background:#4A90E2;'></div>\n          <span class='font-display text-xs font-semibold tracking-[0.3em] uppercase' style='color:#4A90E2;'>The Solution</span>\n        </div>\n      </div>\n\n      <h1 class='font-display text-5xl font-bold text-black leading-[1.05] mb-8 anim-u' style='animation-delay:0.6s;'>\n        Meet Your<br/>\n        <span class='relative inline-block'>\n          Presentation\n          <svg class='absolute -bottom-2 left-0 w-full' viewBox='0 0 360 10' preserveAspectRatio='none' style='overflow:visible;'>\n            <path d='M2,6 Q90,2 180,6 T358,6' stroke='#F5A623' stroke-width='4' fill='none' stroke-linecap='round'/>\n          </svg>\n        </span><br/>\n        <span style='color:#4A90E2;'>Superpower.</span>\n      </h1>\n\n      <div class='space-y-4 anim-u' style='animation-delay:0.8s;'>\n        <div class='flex items-start gap-4'>\n          <div class='flex-shrink-0 w-9 h-9 rounded-full flex items-center justify-center' style='background:#4A90E2;'>\n            <svg class='w-4 h-4 text-white' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'>\n              <path d='M13 2L3 14h9l-1 8 10-12h-9l1-8z'/>\n            </svg>\n          </div>\n          <p class='font-body text-base text-stone-700 leading-snug pt-1.5'>The AI-powered presentation builder built for <span class='font-semibold text-black'>YOU.</span></p>\n        </div>\n        <div class='flex items-start gap-4'>\n          <div class='flex-shrink-0 w-9 h-9 rounded-full flex items-center justify-center' style='background:#F5A623;'>\n            <svg class='w-4 h-4 text-white' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'>\n              <path d='M12 2v20M2 12h20'/>\n            </svg>\n          </div>\n          <p class='font-body text-base text-stone-700 leading-snug pt-1.5'>Transform your ideas into <span class='font-semibold text-black'>stunning presentations</span>, in minutes.</p>\n        </div>\n        <div class='flex items-start gap-4'>\n          <div class='flex-shrink-0 w-9 h-9 rounded-full flex items-center justify-center' style='background:#000000;'>\n            <svg class='w-4 h-4 text-white' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'>\n              <path d='M20 6L9 17l-5-5'/>\n            </svg>\n          </div>\n          <p class='font-body text-base text-stone-700 leading-snug pt-1.5'>Say goodbye to stress, <span class='font-semibold text-black'>hello to success!</span></p>\n        </div>\n      </div>\n\n      <div class='mt-8 flex items-center gap-2 anim-u' style='animation-delay:1s;'>\n        <div class='h-[2px] w-12 bg-black'></div>\n        <span class='font-body text-xs tracking-widest text-stone-500 uppercase'>Powered by AI &middot; Built for students</span>\n      </div>\n    </div>\n\n  </div>\n\n  <div class='absolute bottom-6 left-12 right-12 flex justify-between items-center z-20'>\n    <span class='font-body text-xs text-stone-500'>&copy; 2025 SlideCraft AI</span>\n    <span class='font-body text-xs text-stone-500'>Designed for students, powered by AI</span>\n  </div>\n</div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 3,
+      "slideTitle": "How It Works: Just Chat Your Way to a Great Presentation",
+      "componentName": "Slide3",
+      "code": "<div class='w-full h-full p-12 bg-slate-50 flex flex-col justify-between overflow-hidden relative'>\n  <div class='absolute -top-40 -left-20 w-96 h-96 bg-blue-200 rounded-full mix-blend-multiply filter blur-3xl opacity-20'></div>\n  <div class='absolute top-20 -right-20 w-80 h-80 bg-amber-200 rounded-full mix-blend-multiply filter blur-3xl opacity-20'></div>\n\n  <header class='flex justify-between items-center z-10'>\n    <div class='text-blue-600 font-bold tracking-tighter text-xl'>SlideCraft AI</div>\n    <div class='text-slate-400 text-sm'>Slide 3 / 10</div>\n  </header>\n\n  <main class='flex-grow flex flex-col justify-center z-10'>\n    <h1 class='text-4xl font-extrabold text-slate-900 tracking-tight mb-12 text-center'>\n      How It Works: <span class='text-blue-600'>Just Chat</span>\n    </h1>\n\n    <div class='flex justify-center items-center gap-8'>\n      <div class='flex flex-col items-center gap-6 w-full max-w-4xl'>\n        <div class='flex w-full items-center justify-between'>\n          <div class='flex flex-col items-center text-center w-1/3 p-6'>\n            <div class='w-20 h-20 bg-white rounded-full shadow-lg flex items-center justify-center text-3xl mb-4 border-2 border-blue-100'>💬</div>\n            <h3 class='font-bold text-slate-900'>1. Prompt</h3>\n            <p class='text-sm text-slate-500 mt-2'>Simply tell SlideCraft AI what you need.</p>\n          </div>\n          <div class='text-slate-300 text-2xl'>➔</div>\n          <div class='flex flex-col items-center text-center w-1/3 p-6'>\n            <div class='w-20 h-20 bg-white rounded-full shadow-lg flex items-center justify-center text-3xl mb-4 border-2 border-amber-100'>⚙️</div>\n            <h3 class='font-bold text-slate-900'>2. Describe</h3>\n            <p class='text-sm text-slate-500 mt-2'>Define your topic, key points, and style.</p>\n          </div>\n          <div class='text-slate-300 text-2xl'>➔</div>\n          <div class='flex flex-col items-center text-center w-1/3 p-6'>\n            <div class='w-20 h-20 bg-white rounded-full shadow-lg flex items-center justify-center text-3xl mb-4 border-2 border-emerald-100'>✨</div>\n            <h3 class='font-bold text-slate-900'>3. Generate</h3>\n            <p class='text-sm text-slate-500 mt-2'>AI handles the content, design, and layout.</p>\n          </div>\n        </div>\n\n        <div class='mt-8 p-6 bg-white/50 backdrop-blur-sm rounded-2xl border border-slate-200 shadow-sm w-full max-w-2xl text-center'>\n          <p class='text-slate-600 font-medium'>\"Our AI does the heavy lifting so you can focus on the message.\"</p>\n        </div>\n      </div>\n    </div>\n  </main>\n\n  <footer class='z-10 text-center text-slate-400 text-sm italic'>\n    Focus on your ideas, let us handle the design.\n  </footer>\n</div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 4,
+      "slideTitle": "Key Features: More Than Just Slides",
+      "componentName": "Slide4",
+      "code": "<div class='w-full h-full p-12 bg-slate-50 flex flex-col justify-between overflow-hidden relative'>\n  <div class='absolute top-0 right-0 w-96 h-96 bg-blue-100 rounded-full mix-blend-multiply filter blur-3xl opacity-30'></div>\n  <div class='absolute bottom-0 left-0 w-96 h-96 bg-amber-100 rounded-full mix-blend-multiply filter blur-3xl opacity-30'></div>\n\n  <header class='flex justify-between items-center z-10'>\n    <div class='text-blue-600 font-bold tracking-tighter text-xl'>SlideCraft AI</div>\n    <div class='text-slate-400 text-sm'>Slide 4 / 10</div>\n  </header>\n\n  <main class='flex-grow flex flex-col justify-center z-10'>\n    <h1 class='text-4xl font-extrabold text-slate-900 tracking-tight mb-16 text-center'>\n      Key Features: <span class='text-blue-600'>Beyond the Slides</span>\n    </h1>\n\n    <div class='grid grid-cols-2 gap-8 max-w-5xl mx-auto'>\n      <div class='bg-white p-6 rounded-2xl shadow-xl shadow-blue-900/5 border border-slate-100 flex items-start gap-4'>\n        <div class='text-3xl'>✍️</div>\n        <div>\n          <h3 class='font-bold text-slate-900'>AI Content Generation</h3>\n          <p class='text-sm text-slate-500 mt-1'>Transform simple ideas into compelling, research-backed narratives.</p>\n        </div>\n      </div>\n      <div class='bg-white p-6 rounded-2xl shadow-xl shadow-blue-900/5 border border-slate-100 flex items-start gap-4'>\n        <div class='text-3xl'>🎨</div>\n        <div>\n          <h3 class='font-bold text-slate-900'>Smart Design Engine</h3>\n          <p class='text-sm text-slate-500 mt-1'>Professional layouts and visuals generated automatically for you.</p>\n        </div>\n      </div>\n      <div class='bg-white p-6 rounded-2xl shadow-xl shadow-blue-900/5 border border-slate-100 flex items-start gap-4'>\n        <div class='text-3xl'>📋</div>\n        <div>\n          <h3 class='font-bold text-slate-900'>Custom Templates</h3>\n          <p class='text-sm text-slate-500 mt-1'>Tailor every deck to match your unique voice and project needs.</p>\n        </div>\n      </div>\n      <div class='bg-white p-6 rounded-2xl shadow-xl shadow-blue-900/5 border border-slate-100 flex items-start gap-4'>\n        <div class='text-3xl'>🤝</div>\n        <div>\n          <h3 class='font-bold text-slate-900'>Collaboration Tools</h3>\n          <p class='text-sm text-slate-500 mt-1'>Work with your study group in real-time, seamlessly and fast.</p>\n        </div>\n      </div>\n    </div>\n  </main>\n\n  <footer class='z-10 text-center text-slate-400 text-sm italic'>\n    Everything you need to excel in one platform.\n  </footer>\n</div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 5,
+      "slideTitle": "Built for Students, By Students (Almost!)",
+      "componentName": "Slide5",
+      "code": "<div class='w-full h-full p-12 bg-slate-50 flex flex-col justify-between overflow-hidden relative'>\n  <div class='absolute top-0 right-0 w-96 h-96 bg-blue-100 rounded-full mix-blend-multiply filter blur-3xl opacity-30'></div>\n  <div class='absolute bottom-0 left-0 w-96 h-96 bg-amber-100 rounded-full mix-blend-multiply filter blur-3xl opacity-30'></div>\n\n  <header class='flex justify-between items-center z-10'>\n    <div class='text-blue-600 font-bold tracking-tighter text-xl'>SlideCraft AI</div>\n    <div class='text-slate-400 text-sm'>Slide 5 / 10</div>\n  </header>\n\n  <main class='flex-grow flex flex-col justify-center z-10'>\n    <h1 class='text-4xl font-extrabold text-slate-900 tracking-tight mb-12 text-center'>\n      Built for <span class='text-blue-600'>Students</span>, By Students\n    </h1>\n\n    <div class='grid grid-cols-2 gap-10 items-center max-w-5xl mx-auto'>\n      <div class='space-y-6'>\n        <div class='flex items-center gap-4 bg-white p-5 rounded-2xl shadow-lg shadow-blue-900/5 border border-slate-100'>\n          <div class='text-2xl'>⏳</div>\n          <p class='text-slate-700 font-medium'>Save precious time for studying or socializing.</p>\n        </div>\n        <div class='flex items-center gap-4 bg-white p-5 rounded-2xl shadow-lg shadow-blue-900/5 border border-slate-100'>\n          <div class='text-2xl'>🎓</div>\n          <p class='text-slate-700 font-medium'>Boost your grades with impactful, high-quality decks.</p>\n        </div>\n        <div class='flex items-center gap-4 bg-white p-5 rounded-2xl shadow-lg shadow-blue-900/5 border border-slate-100'>\n          <div class='text-2xl'>✨</div>\n          <p class='text-slate-700 font-medium'>No design skills? No problem. It's automated.</p>\n        </div>\n        <div class='flex items-center gap-4 bg-white p-5 rounded-2xl shadow-lg shadow-blue-900/5 border border-slate-100'>\n          <div class='text-2xl'>🚀</div>\n          <p class='text-slate-700 font-medium'>Impress your professors and peers with every click.</p>\n        </div>\n      </div>\n      <div class='bg-gradient-to-br from-blue-500 to-indigo-600 rounded-3xl p-8 h-80 flex flex-col justify-center items-center text-white shadow-2xl relative overflow-hidden'>\n        <svg class='w-24 h-24 text-white/20 absolute rotate-12' viewBox='0 0 24 24' fill='currentColor'><path d='M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5'/></svg>\n        <h2 class='text-2xl font-bold z-10'>Academic Excellence</h2>\n        <p class='text-blue-100 mt-2 z-10'>Your secret weapon for campus success.</p>\n      </div>\n    </div>\n  </main>\n\n  <footer class='z-10 text-center text-slate-400 text-sm italic'>\n    Focus on your ideas, we'll handle the rest.\n  </footer>\n</div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 6,
+      "slideTitle": "See SlideCraft AI in Action!",
+      "componentName": "Slide6",
+      "code": "<div class='w-full h-full p-12 bg-slate-50 flex flex-col justify-between overflow-hidden relative'>\n  <div class='absolute top-20 left-20 w-72 h-72 bg-blue-200 rounded-full mix-blend-multiply filter blur-3xl opacity-20'></div>\n  <div class='absolute bottom-20 right-20 w-72 h-72 bg-amber-200 rounded-full mix-blend-multiply filter blur-3xl opacity-20'></div>\n\n  <header class='flex justify-between items-center z-10'>\n    <div class='text-blue-600 font-bold tracking-tighter text-xl'>SlideCraft AI</div>\n    <div class='text-slate-400 text-sm'>Slide 6 / 10</div>\n  </header>\n\n  <main class='flex-grow flex flex-col justify-center items-center z-10'>\n    <h1 class='text-4xl font-extrabold text-slate-900 tracking-tight mb-8'>\n      See <span class='text-blue-600'>SlideCraft AI</span> in Action!\n    </h1>\n    \n    <div class='w-full max-w-4xl bg-white rounded-3xl shadow-2xl shadow-blue-900/10 border border-slate-100 p-8 flex flex-col items-center animate-slide-up'>\n      <div class='w-full h-64 bg-slate-900 rounded-xl mb-8 overflow-hidden relative flex items-center justify-center'>\n        <div class='absolute inset-0 flex items-center justify-center space-x-4'>\n          <div class='w-16 h-16 bg-blue-500 rounded-2xl animate-pulse'></div>\n          <div class='text-white text-6xl'>✨</div>\n          <div class='w-16 h-16 bg-amber-400 rounded-2xl animate-bounce'></div>\n        </div>\n        <div class='absolute bottom-4 left-4 text-white/50 text-xs tracking-widest uppercase'>Live Demo Interface</div>\n      </div>\n      \n      <div class='text-center space-y-4'>\n        <h3 class='text-2xl font-bold text-slate-800'>Let's create a presentation together!</h3>\n        <p class='text-slate-600 text-lg'>What topic should we explore today?</p>\n        <div class='flex gap-4 justify-center mt-6'>\n          <div class='px-6 py-3 bg-blue-600 text-white rounded-full font-bold shadow-lg shadow-blue-500/30 cursor-pointer hover:scale-105 transition-transform'>Start New Pitch</div>\n          <div class='px-6 py-3 bg-slate-100 text-slate-700 rounded-full font-bold cursor-pointer hover:bg-slate-200'>Suggest a Topic</div>\n        </div>\n      </div>\n    </div>\n  </main>\n\n  <footer class='z-10 text-center text-slate-400 text-sm italic'>\n    Your ideas, transformed in seconds.\n  </footer>\n</div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 7,
+      "slideTitle": "What Our Early Users Are Saying",
+      "componentName": "Slide7",
+      "code": "<div class='w-full h-full p-12 bg-slate-50 flex flex-col justify-between overflow-hidden relative'>\n  <div class='absolute top-20 left-20 w-72 h-72 bg-blue-200 rounded-full mix-blend-multiply filter blur-3xl opacity-20'></div>\n  <div class='absolute bottom-20 right-20 w-72 h-72 bg-amber-200 rounded-full mix-blend-multiply filter blur-3xl opacity-20'></div>\n\n  <header class='flex justify-between items-center z-10'>\n    <div class='text-blue-600 font-bold tracking-tighter text-xl'>SlideCraft AI</div>\n    <div class='text-slate-400 text-sm'>Slide 7 / 10</div>\n  </header>\n\n  <main class='flex-grow flex flex-col justify-center z-10'>\n    <h1 class='text-4xl font-extrabold text-slate-900 tracking-tight mb-12 text-center'>\n      What Our <span class='text-blue-600'>Early Users</span> Are Saying\n    </h1>\n    \n    <div class='grid grid-cols-1 md:grid-cols-3 gap-6 animate-slide-up'>\n      <div class='bg-white p-6 rounded-3xl shadow-xl shadow-blue-900/5 border border-slate-100 flex flex-col'>\n        <div class='text-4xl mb-4'>💬</div>\n        <p class='text-slate-700 italic flex-grow mb-6'>\"SlideCraft AI saved me hours on my thesis presentation!\"</p>\n        <div class='font-bold text-slate-900'>— Sarah K.</div>\n        <div class='text-blue-600 text-sm'>Grad Student</div>\n      </div>\n\n      <div class='bg-white p-6 rounded-3xl shadow-xl shadow-blue-900/5 border border-slate-100 flex flex-col'>\n        <div class='text-4xl mb-4'>🚀</div>\n        <p class='text-slate-700 italic flex-grow mb-6'>\"Finally, presentations that look professional without the headache.\"</p>\n        <div class='font-bold text-slate-900'>— Ben T.</div>\n        <div class='text-blue-600 text-sm'>Undergrad</div>\n      </div>\n\n      <div class='bg-white p-6 rounded-3xl shadow-xl shadow-blue-900/5 border border-slate-100 flex flex-col'>\n        <div class='text-4xl mb-4'>✨</div>\n        <p class='text-slate-700 italic flex-grow mb-6'>\"It's like having a personal design assistant!\"</p>\n        <div class='font-bold text-slate-900'>— Maya L.</div>\n        <div class='text-blue-600 text-sm'>Final Year</div>\n      </div>\n    </div>\n  </main>\n\n  <footer class='z-10 text-center text-slate-400 text-sm italic'>\n    Join thousands of students building smarter.\n  </footer>\n</div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 8,
+      "slideTitle": "Ready to Revolutionize Your Presentations?",
+      "componentName": "Slide8",
+      "code": "<div class='w-full h-full p-12 bg-slate-50 flex flex-col justify-between overflow-hidden relative'>\n  <div class='absolute -top-20 -right-20 w-96 h-96 bg-blue-300 rounded-full mix-blend-multiply filter blur-3xl opacity-20'></div>\n  <div class='absolute -bottom-20 -left-20 w-96 h-96 bg-amber-300 rounded-full mix-blend-multiply filter blur-3xl opacity-20'></div>\n\n  <header class='flex justify-between items-center z-10'>\n    <div class='text-blue-600 font-bold tracking-tighter text-xl'>SlideCraft AI</div>\n    <div class='text-slate-400 text-sm'>Slide 8 / 10</div>\n  </header>\n\n  <main class='flex-grow flex flex-col items-center justify-center z-10 text-center animate-fade-in'>\n    <div class='w-24 h-24 bg-blue-600 rounded-3xl flex items-center justify-center mb-8 shadow-2xl shadow-blue-500/30 rotate-3'>\n      <svg class='w-12 h-12 text-white' fill='none' stroke='currentColor' viewBox='0 0 24 24'><path stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M13 10V3L4 14h7v7l9-11h-7z'></path></svg>\n    </div>\n    \n    <h1 class='text-5xl font-extrabold text-slate-900 tracking-tight mb-8 max-w-3xl'>\n      Ready to <span class='text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-amber-500'>Revolutionize</span> Your Presentations?\n    </h1>\n\n    <div class='flex flex-col gap-4 text-xl text-slate-600 mb-12'>\n      <p>Stop struggling, start creating.</p>\n      <p>Join the SlideCraft AI revolution today.</p>\n      <p class='font-semibold text-slate-800'>Unlock your true presentation potential.</p>\n    </div>\n\n    <button class='px-12 py-4 bg-slate-900 text-white rounded-full font-bold text-lg hover:bg-blue-600 transition-all transform hover:scale-105 shadow-xl shadow-blue-900/10'>\n      Get Started for Free\n    </button>\n  </main>\n\n  <footer class='z-10 text-center text-slate-400 text-sm'>\n    No credit card required • Built for the next generation of students\n  </footer>\n</div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 9,
+      "slideTitle": "Get Started Today!",
+      "componentName": "Slide9",
+      "code": "<div class='w-full h-full p-12 bg-slate-50 flex flex-col justify-between overflow-hidden relative'>\n  <div class='absolute top-0 left-0 w-full h-full overflow-hidden'>\n    <div class='absolute top-10 right-10 w-64 h-64 bg-blue-200 rounded-full mix-blend-multiply filter blur-3xl opacity-30'></div>\n    <div class='absolute bottom-10 left-10 w-64 h-64 bg-amber-200 rounded-full mix-blend-multiply filter blur-3xl opacity-30'></div>\n  </div>\n\n  <header class='flex justify-between items-center z-10'>\n    <div class='text-blue-600 font-bold tracking-tighter text-xl'>SlideCraft AI</div>\n    <div class='text-slate-400 text-sm'>Slide 9 / 10</div>\n  </header>\n\n  <main class='flex-grow flex flex-col justify-center z-10 animate-fade-in'>\n    <h1 class='text-5xl font-extrabold text-slate-900 tracking-tight mb-12 text-center'>Get Started <span class='text-blue-600'>Today!</span></h1>\n    \n    <div class='grid grid-cols-3 gap-6'>\n      <div class='bg-white p-8 rounded-3xl border border-slate-200 shadow-xl shadow-blue-900/5 flex flex-col items-center text-center'>\n        <div class='w-16 h-16 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center mb-6'>\n          <svg class='w-8 h-8' fill='none' stroke='currentColor' viewBox='0 0 24 24'><path stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z'></path></svg>\n        </div>\n        <h3 class='font-bold text-lg mb-2'>Beta Program</h3>\n        <p class='text-slate-500 text-sm mb-6'>Join our exclusive community of early adopters.</p>\n        <button class='mt-auto px-6 py-2 bg-blue-600 text-white rounded-full text-sm font-semibold'>Sign Up</button>\n      </div>\n\n      <div class='bg-white p-8 rounded-3xl border border-slate-200 shadow-xl shadow-blue-900/5 flex flex-col items-center text-center'>\n        <div class='w-16 h-16 bg-amber-100 text-amber-600 rounded-full flex items-center justify-center mb-6'>\n          <svg class='w-8 h-8' fill='none' stroke='currentColor' viewBox='0 0 24 24'><path stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9'></path></svg>\n        </div>\n        <h3 class='font-bold text-lg mb-2'>Visit Site</h3>\n        <p class='text-slate-500 text-sm mb-6'>Explore tutorials, features, and roadmap updates.</p>\n        <button class='mt-auto px-6 py-2 border border-slate-300 text-slate-700 rounded-full text-sm font-semibold hover:bg-slate-50'>Learn More</button>\n      </div>\n\n      <div class='bg-white p-8 rounded-3xl border border-slate-200 shadow-xl shadow-blue-900/5 flex flex-col items-center text-center'>\n        <div class='w-16 h-16 bg-emerald-100 text-emerald-600 rounded-full flex items-center justify-center mb-6'>\n          <svg class='w-8 h-8' fill='none' stroke='currentColor' viewBox='0 0 24 24'><path stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4'></path></svg>\n        </div>\n        <h3 class='font-bold text-lg mb-2'>App Coming</h3>\n        <p class='text-slate-500 text-sm mb-6'>Get notified when our mobile app launches.</p>\n        <button class='mt-auto px-6 py-2 border border-slate-300 text-slate-700 rounded-full text-sm font-semibold'>Notify Me</button>\n      </div>\n    </div>\n  </main>\n\n  <footer class='z-10 text-center text-slate-400 text-sm pt-4'>\n    Questions? Reach out to support@pitchforge.ai\n  </footer>\n</div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 10,
+      "slideTitle": "Questions?",
+      "componentName": "Slide10",
+      "code": "<div class='w-full h-full p-12 bg-slate-50 flex flex-col justify-between overflow-hidden relative'>\n  <div class='absolute top-0 left-0 w-full h-full overflow-hidden'>\n    <div class='absolute -top-20 -right-20 w-96 h-96 bg-blue-200 rounded-full mix-blend-multiply filter blur-3xl opacity-30'></div>\n    <div class='absolute -bottom-20 -left-20 w-96 h-96 bg-amber-200 rounded-full mix-blend-multiply filter blur-3xl opacity-30'></div>\n  </div>\n\n  <header class='flex justify-between items-center z-10'>\n    <div class='text-blue-600 font-bold tracking-tighter text-xl'>SlideCraft AI</div>\n    <div class='text-slate-400 text-sm'>Slide 10 / 10</div>\n  </header>\n\n  <main class='flex-grow flex flex-col items-center justify-center z-10 animate-fade-in'>\n    <div class='w-32 h-32 bg-white rounded-full shadow-2xl shadow-blue-500/20 flex items-center justify-center mb-10 border border-slate-100'>\n      <svg class='w-16 h-16 text-blue-600' fill='none' stroke='currentColor' viewBox='0 0 24 24'><path stroke-linecap='round' stroke-linejoin='round' stroke-width='2.5' d='M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z'></path></svg>\n    </div>\n    <h1 class='text-5xl font-extrabold text-slate-900 tracking-tight mb-8'>Got Questions?</h1>\n    <p class='text-xl text-slate-600 mb-12 max-w-xl text-center'>We'd love to hear your thoughts. Let's build the future of presentations together.</p>\n    \n    <div class='flex gap-8 bg-white p-8 rounded-3xl border border-slate-200 shadow-xl shadow-slate-200/50'>\n      <div class='px-6 border-r border-slate-100'>\n        <p class='text-xs text-slate-400 uppercase tracking-widest font-bold mb-1'>Website</p>\n        <p class='text-slate-900 font-medium'>www.pitchforge.ai</p>\n      </div>\n      <div class='px-6 border-r border-slate-100'>\n        <p class='text-xs text-slate-400 uppercase tracking-widest font-bold mb-1'>Email</p>\n        <p class='text-slate-900 font-medium'>hello@pitchforge.ai</p>\n      </div>\n      <div class='px-6'>\n        <p class='text-xs text-slate-400 uppercase tracking-widest font-bold mb-1'>Social</p>\n        <p class='text-slate-900 font-medium'>@PitchForgeAI</p>\n      </div>\n    </div>\n  </main>\n\n  <footer class='z-10 text-center text-slate-400 text-sm'>\n    Thank you for your time and attention!\n  </footer>\n</div>",
+      "status": "approved"
+    }
+  ],
+  "currentStep": "preview"
+}

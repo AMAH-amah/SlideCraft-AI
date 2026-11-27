@@ -1,0 +1,251 @@
+{
+  "id": "0a229265-88af-47a9-8ac0-f51b18304e4c",
+  "name": "How the Internet Works",
+  "createdAt": 1786285912519,
+  "updatedAt": 1786456410346,
+  "chatHistory": [
+    {
+      "role": "assistant",
+      "content": "Hello! I'm your SlideCraft AI consultant. I'll help you plan a professional presentation.\n\nTo get started, tell me:\n• **What's the topic** of your presentation?\n• **Who is your audience?**\n\nOr pick a template below to get started quickly!",
+      "id": "688b9a01-5538-4640-9f7f-148ed9994ad8",
+      "timestamp": 1786285912815
+    },
+    {
+      "role": "user",
+      "content": "write about phone",
+      "id": "f758c478-9f79-41c4-9a2b-02828483e92b",
+      "timestamp": 1786415725387
+    },
+    {
+      "role": "assistant",
+      "content": "I'm sorry, I encountered an error. Please try again.",
+      "id": "4e6a7eea-0c6d-40c0-bef0-00eba1e1d7bc",
+      "timestamp": 1786415764199
+    },
+    {
+      "role": "user",
+      "content": "write about internet",
+      "id": "20495f4b-4e7c-4fb9-888a-df7b2d63b2a3",
+      "timestamp": 1786454340635
+    },
+    {
+      "role": "assistant",
+      "content": "Hello! I am ready to get us back on track. Let's build a great presentation about the **Internet**.\n\nTo ensure the content is tailored correctly, I need to understand the context. Please answer the following:\n\n*   **What is the specific goal of this presentation?** (e.g., Are you explaining how the internet works, discussing its history, or presenting trends in internet usage/security?)\n*   **Who is your target audience?** (e.g., Students, technical experts, business executives, or a general audience?)",
+      "id": "e83385e2-ab96-4ba9-8cd6-bb2e6ff7797c",
+      "timestamp": 1786454347777
+    },
+    {
+      "role": "user",
+      "content": "explaining how the internet works and for Students",
+      "id": "a63efb08-17ea-449e-ada7-f351c7df2cda",
+      "timestamp": 1786454376869
+    },
+    {
+      "role": "assistant",
+      "content": "That sounds like a great educational topic! Explaining the \"how\" behind the internet to students requires a clear, engaging structure.\n\nTo help me outline the flow and complexity, please tell me:\n\n*   **What is the age group or educational level of the students?** (e.g., Elementary, High School, or University?)\n*   **Approximately how many slides are you aiming for?**",
+      "id": "df198d2a-3c65-4e08-ae1b-8c7297030acb",
+      "timestamp": 1786454382582
+    },
+    {
+      "role": "user",
+      "content": "University and 6 slides",
+      "id": "3ab94c67-199c-4369-8990-70c7f96e05fe",
+      "timestamp": 1786454420084
+    },
+    {
+      "role": "assistant",
+      "content": "Understood. Since we are targeting **University students** with a concise **6-slide deck**, we need to focus on high-level concepts and technical accuracy without getting bogged down in unnecessary detail.\n\nTo finalize the structure, please answer these last few questions:\n\n* **What is the desired tone and visual style?** (e.g., Academic and formal, or modern and tech-focused with lots of diagrams?)\n* **Do you have specific \"must-have\" sections or key points?** (e.g., Do you want to focus on TCP/IP, DNS, and routing, or should we keep it more general?)\n* **What is your Call to Action (CTA)?** (e.g., Do you want them to study for an exam, visit a specific website, or prepare for a discussion?)",
+      "id": "34c0a4de-d620-40f3-8923-7cb488d09bdb",
+      "timestamp": 1786454437901
+    },
+    {
+      "role": "user",
+      "content": "Academic  and focus on TCP/IP and visit a specific website,",
+      "id": "e3beceb8-b11f-4be2-be94-a8f9bc6fe289",
+      "timestamp": 1786454510747
+    },
+    {
+      "role": "assistant",
+      "content": "Thank you for those details. We have a clear direction: an **academic** presentation for **university students** focusing on **TCP/IP**, concluding with a **call to action** to visit a specific website.\n\nTo wrap up the planning phase and move into the outline, I have just two final questions:\n\n* **Which specific website would you like them to visit?** (Please provide the URL or the name of the site so I can integrate it into the final slide).\n* **Regarding the visual style**, since this is for a university setting, would you prefer a **minimalist/clean** look (lots of white space, very professional) or a **technical/schematic** look (using network diagrams and dark backgrounds)?",
+      "id": "9b49bf74-7323-4270-8acd-9ff86c610c8b",
+      "timestamp": 1786454515150
+    }
+  ],
+  "clientBrief": {
+    "projectTitle": "How the Internet Works",
+    "clientName": "Unknown",
+    "companyName": "Unknown",
+    "topic": "The Internet and TCP/IP Protocols",
+    "audience": "University Students",
+    "goal": "Explain the fundamental mechanisms of how the internet works, specifically focusing on the TCP/IP model.",
+    "slideCount": 6,
+    "tone": "academic",
+    "visualStyle": "minimalist/clean",
+    "colors": [
+      "#FFFFFF",
+      "#000000",
+      "#F5F5F5",
+      "#333333"
+    ],
+    "keyPoints": [
+      "Introduction to the Internet architecture",
+      "The role of the TCP/IP protocol suite",
+      "Packet switching and data transmission",
+      "IP addressing and routing mechanisms",
+      "The relationship between layers in the TCP/IP model"
+    ],
+    "requiredSections": [
+      "Introduction",
+      "TCP/IP Protocol Suite Overview",
+      "Data Packet Transmission",
+      "Network Layers and Routing",
+      "Conclusion",
+      "Call to Action"
+    ],
+    "callToAction": "Visit the specific website for further study and resources."
+  },
+  "presentationPlan": {
+    "title": "How the Internet Works",
+    "theme": "minimalist, high‑contrast, spacious layout with clean typography and subtle gray gradients",
+    "style": {
+      "colors": [
+        "#FFFFFF",
+        "#000000",
+        "#F5F5F5",
+        "#333333"
+      ],
+      "font": "Montserrat & Source Sans Pro",
+      "animationStyle": "smooth"
+    },
+    "slides": [
+      {
+        "slideNumber": 1,
+        "title": "Introduction",
+        "purpose": "Introduce the topic and set expectations",
+        "content": [
+          "What is the Internet?",
+          "Why study its architecture?",
+          "Today's focus: TCP/IP model"
+        ],
+        "layout": "center-hero",
+        "visualIdea": "Large bold title centered on a white background with a subtle gray gradient, minimal icon in the corner"
+      },
+      {
+        "slideNumber": 2,
+        "title": "TCP/IP Protocol Suite Overview",
+        "purpose": "Explain the TCP/IP suite and its role",
+        "content": [
+          "TCP/IP layers overview",
+          "Core protocols: IP, TCP, UDP",
+          "Purpose: reliable data exchange"
+        ],
+        "layout": "split-screen",
+        "visualIdea": "Left column text, right column simple layered diagram of the TCP/IP model"
+      },
+      {
+        "slideNumber": 3,
+        "title": "Data Packet Transmission",
+        "purpose": "Describe how data is packaged and transmitted",
+        "content": [
+          "Packet switching fundamentals",
+          "Encapsulation process",
+          "Routing vs. switching"
+        ],
+        "layout": "3-column-grid",
+        "visualIdea": "Top header, middle diagram of packet flow with arrows, bottom bullet points"
+      },
+      {
+        "slideNumber": 4,
+        "title": "IP Addressing & Routing",
+        "purpose": "Detail addressing and routing mechanisms",
+        "content": [
+          "IP address structure",
+          "Routing tables and algorithms",
+          "Hierarchical addressing"
+        ],
+        "layout": "offset-asymmetric",
+        "visualIdea": "Text block left, stylized world map with routing lines on the right"
+      },
+      {
+        "slideNumber": 5,
+        "title": "TCP/IP Model Layers",
+        "purpose": "Illustrate the relationship among TCP/IP layers",
+        "content": [
+          "Layer 1 – Link",
+          "Layer 2 – Internet",
+          "Layer 3 – Transport",
+          "Layer 4 – Application"
+        ],
+        "layout": "vertical-stack",
+        "visualIdea": "Four stacked rectangular cards each representing a layer, thin lines connecting them"
+      },
+      {
+        "slideNumber": 6,
+        "title": "Conclusion & Call to Action",
+        "purpose": "Summarize and direct audience to additional resources",
+        "content": [
+          "Key takeaways",
+          "Further learning resources",
+          "Visit our website for deeper study"
+        ],
+        "layout": "split-screen",
+        "visualIdea": "Left side summary text, right side CTA button with website URL"
+      }
+    ]
+  },
+  "slides": [
+    {
+      "slideNumber": 1,
+      "slideTitle": "Introduction",
+      "componentName": "Slide1",
+      "code": "<style>@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Source+Sans+Pro:wght@400&display=swap');.font-display{font-family:'Montserrat',sans-serif;}.font-body{font-family:'Source Sans Pro',sans-serif;}</style><div class='w-full h-full relative overflow-hidden bg-gradient-to-b from-[#F5F5F5] to-[#FFFFFF] p-12 flex items-center justify-center'><div class='max-w-2xl text-center'><h1 class='text-5xl font-display font-bold text-[#333333] animate-fade-in'>Introduction</h1><ul class='mt-8 space-y-4 text-lg font-body text-[#333333]'><li class='animate-slide-up' style='animation-delay:100ms'>What is the Internet?</li><li class='animate-slide-up' style='animation-delay:200ms'>Why study its architecture?</li><li class='animate-slide-up' style='animation-delay:300ms'>Today's focus: TCP/IP model</li></ul></div><div class='absolute top-4 right-4 w-6 h-6 rounded-full bg-[#333333] shadow-xl'></div></div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 2,
+      "slideTitle": "TCP/IP Protocol Suite Overview",
+      "componentName": "Slide2",
+      "code": "<style>@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Source+Sans+Pro:wght@400&display=swap');.font-display{font-family:'Montserrat',sans-serif;}.font-body{font-family:'Source Sans Pro',sans-serif;}</style><div class='w-full h-full relative overflow-hidden bg-gradient-to-b from-[#F5F5F5] to-[#FFFFFF] p-12 flex items-center justify-center'><div class='flex w-full max-w-4xl'><div class='w-1/2 pr-8'><h1 class='text-5xl font-display font-bold text-[#333333] animate-fade-in'>TCP/IP Protocol Suite Overview</h1><ul class='mt-8 space-y-4 text-lg font-body text-[#333333]'><li class='animate-slide-up' style='animation-delay:100ms'>TCP/IP layers overview</li><li class='animate-slide-up' style='animation-delay:200ms'>Core protocols: IP, TCP, UDP</li><li class='animate-slide-up' style='animation-delay:300ms'>Purpose: reliable data exchange</li></ul></div><div class='w-1/2 flex flex-col items-center space-y-4'><div class='flex flex-col space-y-2'><div class='w-40 h-10 bg-[#333333] text-white text-center flex items-center justify-center font-body'>Application</div><div class='w-40 h-10 bg-[#000000] text-white text-center flex items-center justify-center font-body'>Transport</div><div class='w-40 h-10 bg-[#333333] text-white text-center flex items-center justify-center font-body'>Internet</div><div class='w-40 h-10 bg-[#000000] text-white text-center flex items-center justify-center font-body'>Network Access</div></div></div></div><div class='absolute top-4 right-4 w-6 h-6 rounded-full bg-[#333333] shadow-xl'></div></div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 3,
+      "slideTitle": "Data Packet Transmission",
+      "componentName": "Slide3",
+      "code": "<style>@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Source+Sans+Pro:wght@400&display=swap');.font-display{font-family:'Montserrat',sans-serif;}.font-body{font-family:'Source Sans Pro',sans-serif;}</style><div class='w-full h-full relative overflow-hidden bg-gradient-to-b from-[#F5F5F5] to-[#FFFFFF] p-12 flex flex-col items-center justify-start'><div class='w-full max-w-4xl'><h1 class='text-5xl font-display font-bold text-[#333333] animate-fade-in'>Data Packet Transmission</h1><div class='flex w-full mt-8 justify-between space-x-8'><div class='w-1/3 flex flex-col items-center space-y-4'><div class='w-40 h-10 bg-[#333333] text-white text-center flex items-center justify-center font-body'>Application</div><div class='w-40 h-10 bg-[#000000] text-white text-center flex items-center justify-center font-body'>Transport</div><div class='w-40 h-10 bg-[#333333] text-white text-center flex items-center justify-center font-body'>Network</div><div class='w-40 h-10 bg-[#000000] text-white text-center flex items-center justify-center font-body'>Link</div></div><div class='w-1/3 flex items-center justify-center'><svg width='200' height='200'><defs><marker id='arrow' markerWidth='10' markerHeight='7' refX='0' refY='3.5' orient='auto' markerUnits='strokeWidth'><polygon points='0 0,10 3.5,0 7' fill='#333333'/></marker></defs><rect x='70' y='80' width='60' height='30' fill='#333333' stroke='#000000' stroke-width='2'/><line x1='20' y1='95' x2='70' y2='95' stroke='#333333' stroke-width='2' marker-end='url(#arrow)'/><line x1='130' y1='95' x2='180' y2='95' stroke='#333333' stroke-width='2' marker-start='url(#arrow)'/></svg></div><div class='w-1/3 flex flex-col items-start space-y-4 mt-4'><ul class='space-y-4 text-lg font-body text-[#333333]'><li class='animate-slide-up' style='animation-delay:100ms'>Packet switching fundamentals</li><li class='animate-slide-up' style='animation-delay:200ms'>Encapsulation process</li><li class='animate-slide-up' style='animation-delay:300ms'>Routing vs. switching</li></ul></div></div></div><div class='absolute top-4 right-4 w-6 h-6 rounded-full bg-[#333333] shadow-xl'></div></div>",
+      "status": "approved",
+      "issues": [
+        "Layout does not follow the required 3-column-grid",
+        "Visual idea mismatch: expected top header, middle diagram, bottom bullet points but got two-column layout"
+      ]
+    },
+    {
+      "slideNumber": 4,
+      "slideTitle": "IP Addressing & Routing",
+      "componentName": "Slide4",
+      "code": "<style>@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Source+Sans+Pro:wght@400&display=swap');.font-display{font-family:'Montserrat',sans-serif;}.font-body{font-family:'Source Sans Pro',sans-serif;}</style><div class='w-full h-full relative overflow-hidden bg-gradient-to-b from-[#F5F5F5] to-[#FFFFFF] p-12 flex items-center justify-center'><div class='flex w-full max-w-4xl'><div class='w-1/2 pr-8'><h1 class='text-5xl font-display font-bold text-[#333333] animate-fade-in'>IP Addressing & Routing</h1><ul class='mt-8 space-y-4 text-lg font-body text-[#333333]'><li class='animate-slide-up' style='animation-delay:100ms'>IP address structure</li><li class='animate-slide-up' style='animation-delay:200ms'>Routing tables and algorithms</li><li class='animate-slide-up' style='animation-delay:300ms'>Hierarchical addressing</li></ul></div><div class='w-1/2 flex flex-col items-center space-y-4'><svg width='200' height='200' viewBox='0 0 200 200' class='animate-slide-up' style='animation-delay:400ms' fill='none' stroke='#333333' stroke-width='2'><circle cx='100' cy='100' r='80'/><line x1='60' y1='30' x2='140' y2='170'/><line x1='140' y1='30' x2='60' y2='170'/></svg></div></div><div class='absolute top-4 right-4 w-6 h-6 rounded-full bg-[#333333] shadow-xl'></div><div class='absolute bottom-4 left-4 text-sm font-body text-[#333333]'>Slide 4 of 6</div></div>",
+      "status": "approved",
+      "issues": [
+        "Inline SVG exceeds 200 character limit (approximately 343 characters)."
+      ]
+    },
+    {
+      "slideNumber": 5,
+      "slideTitle": "TCP/IP Model Layers",
+      "componentName": "Slide5",
+      "code": "<style>@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Source+Sans+Pro:wght@400&display=swap');.font-display{font-family:'Montserrat',sans-serif;}.font-body{font-family:'Source Sans Pro',sans-serif;}</style><div class='w-full h-full relative overflow-hidden bg-gradient-to-b from-[#F5F5F5] to-[#FFFFFF] p-12 flex items-center justify-center'><div class='flex w-full max-w-4xl'><div class='w-1/2 pr-8'><h1 class='text-5xl font-display font-bold text-[#333333] animate-fade-in'>TCP/IP Model Layers</h1></div><div class='w-1/2 flex flex-col items-center space-y-4'><div class='bg-white border border-[#333333] rounded-lg p-4 shadow-xl animate-slide-up' style='animation-delay:100ms'><h2 class='text-lg font-display font-bold text-[#333333]'>Layer 1 – Link</h2></div><div class='border-t-2 border-[#333333] w-48 mx-auto'></div><div class='bg-white border border-[#333333] rounded-lg p-4 shadow-xl animate-slide-up' style='animation-delay:200ms'><h2 class='text-lg font-display font-bold text-[#333333]'>Layer 2 – Internet</h2></div><div class='border-t-2 border-[#333333] w-48 mx-auto'></div><div class='bg-white border border-[#333333] rounded-lg p-4 shadow-xl animate-slide-up' style='animation-delay:300ms'><h2 class='text-lg font-display font-bold text-[#333333]'>Layer 3 – Transport</h2></div><div class='border-t-2 border-[#333333] w-48 mx-auto'></div><div class='bg-white border border-[#333333] rounded-lg p-4 shadow-xl animate-slide-up' style='animation-delay:400ms'><h2 class='text-lg font-display font-bold text-[#333333]'>Layer 4 – Application</h2></div></div></div><div class='absolute top-4 right-4 w-6 h-6 rounded-full bg-[#333333] shadow-xl'></div><div class='absolute bottom-4 left-4 text-sm font-body text-[#333333]'>Slide 5 of 6</div></div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 6,
+      "slideTitle": "Conclusion & Call to Action",
+      "componentName": "Slide6",
+      "code": "<style>@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Source+Sans+Pro:wght@400&display=swap');.font-display{font-family:'Montserrat',sans-serif;}.font-body{font-family:'Source Sans Pro',sans-serif;}.delay-100ms{animation-delay:100ms;}</style>\n<div class='w-full h-full relative overflow-hidden bg-gradient-to-b from-[#F5F5F5] to-[#FFFFFF] p-12 flex items-center justify-center'>\n  <div class='flex w-full max-w-4xl'>\n    <div class='w-1/2 pr-8'>\n      <h1 class='text-5xl font-display font-bold text-[#333333] animate-fade-in'>Conclusion & Call to Action</h1>\n      <div class='mt-6'>\n        <h2 class='text-lg font-display font-bold text-[#333333] mb-2'>Key takeaways</h2>\n        <ul class='list-disc list-inside space-y-1'>\n          <li class='font-body text-[#333333]'>The Internet is a global network of interconnected networks using TCP/IP.</li>\n          <li class='font-body text-[#333333]'>Data travels in packets through layered protocols.</li>\n          <li class='font-body text-[#333333]'>Understanding TCP/IP is essential for modern web development.</li>\n        </ul>\n        <h2 class='text-lg font-display font-bold text-[#333333] mt-4 mb-2'>Further learning resources</h2>\n        <ul class='list-disc list-inside space-y-1'>\n          <li class='font-body text-[#333333]'><a href='https://www.w3.org/Protocols/' class='text-[#333333] underline'>W3C TCP/IP Guide</a></li>\n          <li class='font-body text-[#333333]'><a href='https://developer.mozilla.org/en-US/docs/Web/Networking' class='text-[#333333] underline'>MDN Networking</a></li>\n          <li class='font-body text-[#333333]'><a href='https://www.cloudflare.com/learning/ddos/what-is-the-internet/' class='text-[#333333] underline'>Cloudflare Internet Overview</a></li>\n        </ul>\n      </div>\n    </div>\n    <div class='w-1/2 flex flex-col items-center justify-center'>\n      <a href='https://example.com' class='bg-[#333333] text-white font-display font-bold py-4 px-8 rounded-lg shadow-xl animate-slide-up delay-100ms'>Visit Our Website</a>\n    </div>\n  </div>\n  <div class='absolute top-4 right-4 w-6 h-6 rounded-full bg-[#333333] shadow-xl'></div>\n  <div class='absolute bottom-4 left-4 text-sm font-body text-[#333333]'>Slide 6 of 6</div>\n</div>",
+      "status": "approved",
+      "issues": [
+        "Inline style attribute used for animation-delay; only allowed for gradients, custom colors, or specific transforms."
+      ]
+    }
+  ],
+  "currentStep": "preview"
+}

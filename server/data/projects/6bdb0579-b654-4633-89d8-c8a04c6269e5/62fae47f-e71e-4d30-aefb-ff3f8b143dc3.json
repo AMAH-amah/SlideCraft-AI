@@ -1,0 +1,281 @@
+{
+  "id": "62fae47f-e71e-4d30-aefb-ff3f8b143dc3",
+  "name": "Understanding Diabetes: Diagnostic Tests and Normal Ranges",
+  "createdAt": 1779057877954,
+  "updatedAt": 1779057969508,
+  "chatHistory": [
+    {
+      "role": "assistant",
+      "content": "Hello! I'm your SlideCraft AI consultant. I'll help you plan a professional presentation.\n\nTo get started, tell me:\n• **What's the topic** of your presentation?\n• **Who is your audience?**\n\nOr pick a template below to get started quickly!",
+      "id": "56a640f0-5e22-442b-b487-7e597c4a1c81",
+      "timestamp": 1779057879633
+    },
+    {
+      "role": "user",
+      "content": "هاي Tell me about  diabetes and the tests, normal range for them.",
+      "id": "6f6447ad-8cfe-43e2-9bff-8ccf484da3b8",
+      "timestamp": 1779057908470
+    },
+    {
+      "role": "assistant",
+      "content": "Great! Focusing on diabetes, its diagnostic tests, and the normal ranges is a very important and informative topic.\n\nTo help me tailor the structure and depth of the content, could you clarify these two points:\n\n*   **Who is your audience?** (e.g., medical students, patients/general public, or colleagues in a healthcare setting?)\n*   **What is the primary goal?** (e.g., are you trying to educate people on how to monitor their health, or are you providing a clinical summary?)",
+      "id": "09796a0b-e3c3-48ae-b92f-bce008e9c1fd",
+      "timestamp": 1779057911750
+    },
+    {
+      "role": "user",
+      "content": "وخلي الباك قراوند تكون لونها ابيض وحطلي رسومات والوان",
+      "id": "76b30044-e137-4bcf-b3e3-6848536eef4b",
+      "timestamp": 1779057924061
+    },
+    {
+      "role": "assistant",
+      "content": "Got it! We will aim for a **clean, professional aesthetic with a white background and clear, helpful visuals**.\n\nTo finalize the structure, could you please answer these two questions:\n\n1.  **What is the desired slide count?** (e.g., 5-7 slides for a quick overview, or 10-15 for a comprehensive session?)\n2.  **What are the key points you absolutely must include?** (e.g., specific types of tests like HbA1c, Fasting Plasma Glucose, symptoms, etc.)\n\nOnce I have these, I can draft your presentation outline!",
+      "id": "69a17a23-2a9e-400e-8e66-970917942d70",
+      "timestamp": 1779057926809
+    }
+  ],
+  "clientBrief": {
+    "projectTitle": "Understanding Diabetes: Diagnostic Tests and Normal Ranges",
+    "clientName": "Not Specified",
+    "companyName": "General Healthcare Education",
+    "topic": "Diabetes overview, diagnostic testing, and reference ranges",
+    "audience": "General public/Patients",
+    "goal": "Educate the audience on diabetes symptoms, diagnostic testing methods, and understanding normal versus abnormal test results.",
+    "slideCount": 10,
+    "tone": "professional and educational",
+    "visualStyle": "modern minimalist with clear medical illustrations",
+    "colors": [
+      "#FFFFFF",
+      "#005EB8",
+      "#4CAF50",
+      "#FF9800"
+    ],
+    "keyPoints": [
+      "Definition of diabetes mellitus",
+      "Common symptoms to watch for",
+      "Overview of Fasting Plasma Glucose (FPG) test",
+      "Understanding the HbA1c test",
+      "Oral Glucose Tolerance Test (OGTT) explanation",
+      "Breakdown of normal, pre-diabetic, and diabetic ranges",
+      "Importance of regular screening",
+      "Lifestyle management tips"
+    ],
+    "requiredSections": [
+      "Introduction to Diabetes",
+      "Diagnostic Testing Methods",
+      "Interpreting Results (Normal vs. Abnormal)",
+      "Next Steps and Management",
+      "Conclusion and Q&A"
+    ],
+    "callToAction": "Consult your primary care physician to schedule a screening if you exhibit symptoms or are at risk."
+  },
+  "presentationPlan": {
+    "title": "Understanding Diabetes: Diagnostic Tests and Normal Ranges",
+    "theme": "Clean, medical, and accessible healthcare education",
+    "style": {
+      "colors": [
+        "#FFFFFF",
+        "#005EB8",
+        "#4CAF50",
+        "#FF9800"
+      ],
+      "font": "Roboto or Open Sans",
+      "animationStyle": "minimal"
+    },
+    "slides": [
+      {
+        "slideNumber": 1,
+        "title": "Understanding Diabetes",
+        "purpose": "Set the context and welcome the audience",
+        "content": [
+          "General Healthcare Education",
+          "An overview of diagnosis and management"
+        ],
+        "layout": "Title Slide",
+        "visualIdea": "Clean, high-quality icon of a glucose molecule or heart health symbol"
+      },
+      {
+        "slideNumber": 2,
+        "title": "What is Diabetes Mellitus?",
+        "purpose": "Define the condition simply",
+        "content": [
+          "A chronic health condition affecting how your body turns food into energy",
+          "The role of insulin and glucose",
+          "Why blood sugar regulation matters"
+        ],
+        "layout": "Text and Icon",
+        "visualIdea": "Simple infographic showing insulin's role in a cell"
+      },
+      {
+        "slideNumber": 3,
+        "title": "Common Symptoms to Watch For",
+        "purpose": "Encourage self-awareness",
+        "content": [
+          "Increased thirst and frequent urination",
+          "Unexplained weight loss",
+          "Extreme fatigue",
+          "Blurred vision"
+        ],
+        "layout": "Grid",
+        "visualIdea": "Four minimalist icons representing each symptom"
+      },
+      {
+        "slideNumber": 4,
+        "title": "Diagnostic Testing: FPG and HbA1c",
+        "purpose": "Explain core testing methods",
+        "content": [
+          "Fasting Plasma Glucose (FPG): Measures blood sugar after an overnight fast",
+          "HbA1c: Provides an average blood sugar level over the past 2-3 months"
+        ],
+        "layout": "Split Screen",
+        "visualIdea": "Graphic showing a blood drop test vs. a calendar icon"
+      },
+      {
+        "slideNumber": 5,
+        "title": "Oral Glucose Tolerance Test (OGTT)",
+        "purpose": "Explain the diagnostic procedure",
+        "content": [
+          "Measures body's response to sugar",
+          "Involves fasting, a glucose drink, and follow-up blood draws",
+          "Commonly used for gestational diabetes"
+        ],
+        "layout": "Process Flow",
+        "visualIdea": "A 3-step timeline graphic"
+      },
+      {
+        "slideNumber": 6,
+        "title": "Interpreting Your Results",
+        "purpose": "Provide clear reference ranges",
+        "content": [
+          "Normal: FPG < 100 mg/dL, HbA1c < 5.7%",
+          "Prediabetes: FPG 100-125 mg/dL, HbA1c 5.7% - 6.4%",
+          "Diabetes: FPG ≥ 126 mg/dL, HbA1c ≥ 6.5%"
+        ],
+        "layout": "Table",
+        "visualIdea": "Color-coded table using green, orange, and blue"
+      },
+      {
+        "slideNumber": 7,
+        "title": "The Importance of Screening",
+        "purpose": "Motivate action",
+        "content": [
+          "Early detection prevents complications",
+          "Regular screening for high-risk groups",
+          "Know your numbers to take control"
+        ],
+        "layout": "Centered Text",
+        "visualIdea": "Graphic of a shield representing preventative care"
+      },
+      {
+        "slideNumber": 8,
+        "title": "Lifestyle Management Tips",
+        "purpose": "Provide actionable advice",
+        "content": [
+          "Balanced nutrition and portion control",
+          "Regular physical activity",
+          "Maintaining a healthy weight",
+          "Consistent monitoring"
+        ],
+        "layout": "List with Icons",
+        "visualIdea": "Four icons representing healthy food, exercise, and a scale"
+      },
+      {
+        "slideNumber": 9,
+        "title": "Next Steps: Talk to Your Doctor",
+        "purpose": "Call to action",
+        "content": [
+          "Schedule an appointment if you have symptoms",
+          "Discuss your risk factors",
+          "Prepare a list of questions for your physician"
+        ],
+        "layout": "Callout",
+        "visualIdea": "Illustration of a patient speaking with a doctor"
+      },
+      {
+        "slideNumber": 10,
+        "title": "Questions & Answers",
+        "purpose": "Engage with the audience",
+        "content": [
+          "Thank you for your time",
+          "Open floor for questions"
+        ],
+        "layout": "Closing",
+        "visualIdea": "Simple, clean background with contact information"
+      }
+    ]
+  },
+  "slides": [
+    {
+      "slideNumber": 1,
+      "slideTitle": "Slide 1",
+      "componentName": "Slide1",
+      "code": "",
+      "status": "failed"
+    },
+    {
+      "slideNumber": 2,
+      "slideTitle": "Slide 2",
+      "componentName": "Slide2",
+      "code": "",
+      "status": "pending"
+    },
+    {
+      "slideNumber": 3,
+      "slideTitle": "Slide 3",
+      "componentName": "Slide3",
+      "code": "",
+      "status": "pending"
+    },
+    {
+      "slideNumber": 4,
+      "slideTitle": "Slide 4",
+      "componentName": "Slide4",
+      "code": "",
+      "status": "pending"
+    },
+    {
+      "slideNumber": 5,
+      "slideTitle": "Slide 5",
+      "componentName": "Slide5",
+      "code": "",
+      "status": "pending"
+    },
+    {
+      "slideNumber": 6,
+      "slideTitle": "Slide 6",
+      "componentName": "Slide6",
+      "code": "",
+      "status": "pending"
+    },
+    {
+      "slideNumber": 7,
+      "slideTitle": "Slide 7",
+      "componentName": "Slide7",
+      "code": "",
+      "status": "pending"
+    },
+    {
+      "slideNumber": 8,
+      "slideTitle": "Slide 8",
+      "componentName": "Slide8",
+      "code": "",
+      "status": "pending"
+    },
+    {
+      "slideNumber": 9,
+      "slideTitle": "Slide 9",
+      "componentName": "Slide9",
+      "code": "",
+      "status": "pending"
+    },
+    {
+      "slideNumber": 10,
+      "slideTitle": "Slide 10",
+      "componentName": "Slide10",
+      "code": "",
+      "status": "pending"
+    }
+  ],
+  "currentStep": "generate"
+}

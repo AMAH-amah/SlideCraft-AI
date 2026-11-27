@@ -1,0 +1,165 @@
+{
+  "id": "8345acdf-564e-4ce6-b05c-529f3054a692",
+  "name": "NashmiBot: A Hybrid Arabic Retrieval-Based Conversational Assistant for Jordanian Governmental Services",
+  "createdAt": 1779999313612,
+  "updatedAt": 1780000007407,
+  "chatHistory": [
+    {
+      "role": "assistant",
+      "content": "Hello! I'm your SlideCraft AI consultant. I'll help you plan a professional presentation.\n\nTo get started, tell me:\n• **What's the topic** of your presentation?\n• **Who is your audience?**\n\nOr pick a template below to get started quickly!",
+      "id": "49f78bc4-9c2d-480a-a0a4-99b385719ae3",
+      "timestamp": 1779999314403
+    },
+    {
+      "role": "user",
+      "content": "محتوى السلايد الاول : اسم المشروع:\nNashmiBot\n\"A Hybrid Arabic Retrieval-Based Conversational Assistant for Jordanian Governmental Services\"\n\nأعضاء الفريق:\n\nAdham Fawzi Salman Khalil\nAghar Omar Al Oran\nMohammad Attia Almansi\nQusai Sameer Mosbah\nAban Ahmad Mohammed Aljabali\nالمشرف:\nDr. Nancy Ajarmeh\n\nالجامعة:\nComputer Science Department\nFaculty of Information & Communications Technology\nTafila Technical University\nSpring 2025–2026",
+      "id": "f51a3c34-fac9-4ae7-8377-a047c5aa5fb0",
+      "timestamp": 1779999429378
+    },
+    {
+      "role": "assistant",
+      "content": "That sounds like an impressive and impactful project! Thank you for sharing the details for your title slide.\n\nTo continue building the foundation of your presentation, I have two more questions:\n\n*   **What is the primary goal** of this presentation? (e.g., Is it a final graduation project defense, a pitch to government stakeholders, or a technical demonstration?)\n*   **What is the desired tone?** (e.g., Highly academic and formal, or innovative and persuasive?)",
+      "id": "f5bdc784-01a0-4044-86b4-1f4cd4c636dc",
+      "timestamp": 1779999432410
+    },
+    {
+      "role": "user",
+      "content": "السلايد الثاني : introduction : NashmiBot is a smart conversational assistant built to simplify access to Jordanian e-government services through Artificial Intelligence and Arabic Natural Language Processing. By combining the BM25 ranking algorithm with a structured governmental knowledge base, it understands both Modern Standard Arabic and Jordanian dialect, and delivers accurate, organized answers about procedures, required documents, fees, and service guidelines — bridging the gap between citizens and government in the age of digital transformation.",
+      "id": "a8712974-cfbc-4078-bfb5-96a051ed54c6",
+      "timestamp": 1779999691835
+    },
+    {
+      "role": "assistant",
+      "content": "That is a very clear and compelling introduction! It perfectly frames the problem and the solution.\n\nTo keep our momentum going, let's look at the structure and the audience engagement:\n\n*   **How many slides** are you aiming for in total to cover this project effectively?\n*   **What is the \"Call to Action\" or the final takeaway?** (e.g., Are you looking for approval, a grade, future investment, or simply to showcase the technical feasibility?)",
+      "id": "f4430ca5-4d87-490d-b3bf-640657a9198b",
+      "timestamp": 1779999694611
+    },
+    {
+      "role": "user",
+      "content": "السلايد الثالث : Problem Statement\n\nDespite Jordan's significant progress in digital transformation, many citizens still face real difficulties when trying to access accurate information about governmental services. Existing official channels — such as ministry websites, call centers, and physical service points — often fall short of meeting users' expectations for speed, clarity, and ease of use.\n\nThe main challenges can be summarized as follows:\n\nScattered information: Service details are distributed across multiple ministries, portals, and documents, forcing citizens to search in several places to complete a single procedure.\nLimited Arabic language support: Most existing systems rely on rigid keyword search and do not understand the Jordanian dialect, informal phrasing, or natural questions written the way people actually speak.\nPoor user experience: Citizens often receive incomplete, outdated, or irrelevant answers, which leads to repeated visits, long waiting times, and frustration with digital services.\nLack of intelligent assistance: There is no unified, AI-powered assistant capable of understanding citizens' questions in Arabic and guiding them step by step through governmental procedures, required documents, fees, and conditions.",
+      "id": "2504ab21-c2db-4f8f-8082-e81cd627ddd3",
+      "timestamp": 1779999876538
+    },
+    {
+      "role": "assistant",
+      "content": "This is excellent content for a **Problem Statement**. It clearly highlights the pain points that justify the existence of your project.\n\nTo move forward with the structure and visual strategy, I have two final questions:\n\n*   **What is the target slide count?** (To ensure we pace the technical details, architecture, and results effectively.)\n*   **What visual style do you prefer?** (e.g., Professional/Corporate with a focus on clean layouts and diagrams, or Modern/Tech-focused with dark mode and high-contrast icons?)\n\nOnce I have these, I can draft a complete **Slide-by-Slide Outline** for you!",
+      "id": "947bf9e7-5fa7-43bf-9f54-ea5316986a71",
+      "timestamp": 1779999879804
+    }
+  ],
+  "clientBrief": {
+    "projectTitle": "NashmiBot: A Hybrid Arabic Retrieval-Based Conversational Assistant for Jordanian Governmental Services",
+    "clientName": "Adham Fawzi Salman Khalil and Team",
+    "companyName": "Tafila Technical University",
+    "topic": "AI-powered conversational assistant for Jordanian e-government services",
+    "audience": "Academic committee and university faculty",
+    "goal": "Final graduation project defense and technical demonstration",
+    "slideCount": 12,
+    "tone": "professional",
+    "visualStyle": "modern minimalist",
+    "colors": [
+      "#0056b3",
+      "#ffffff",
+      "#f8f9fa",
+      "#343a40"
+    ],
+    "keyPoints": [
+      "Bridging the gap between citizens and government services",
+      "Utilizing BM25 ranking algorithm for accurate retrieval",
+      "Support for Modern Standard Arabic and Jordanian dialect",
+      "Centralizing scattered governmental information",
+      "Improving user experience through intelligent, step-by-step guidance"
+    ],
+    "requiredSections": [
+      "Title Slide",
+      "Introduction",
+      "Problem Statement",
+      "Proposed Solution",
+      "System Architecture",
+      "Methodology & NLP Techniques",
+      "Knowledge Base Structure",
+      "Implementation Details",
+      "Testing & Results",
+      "Future Enhancements",
+      "Conclusion",
+      "Q&A"
+    ],
+    "callToAction": "Demonstrate technical feasibility and secure project approval"
+  },
+  "presentationPlan": {
+    "title": "NashmiBot: A Hybrid Arabic Retrieval-Based Conversational Assistant for Jordanian Governmental Services",
+    "theme": "Modern minimalist academic defense",
+    "style": {
+      "colors": [
+        "#0056b3",
+        "#ffffff",
+        "#f8f9fa",
+        "#343a40"
+      ],
+      "font": "Inter or Montserrat",
+      "animationStyle": "minimal"
+    },
+    "slides": [
+      {
+        "slideNumber": 1,
+        "title": "NashmiBot",
+        "purpose": "Establish project identity and presenters",
+        "content": [
+          "Adham Fawzi Salman Khalil and Team",
+          "Tafila Technical University",
+          "Graduation Project Defense"
+        ],
+        "layout": "centered",
+        "visualIdea": "Clean logo of NashmiBot with university emblem"
+      },
+      {
+        "slideNumber": 2,
+        "title": "Introduction",
+        "purpose": "Contextualize the need for digital transformation",
+        "content": [
+          "Digital transformation in Jordan",
+          "The role of AI in public services",
+          "Bridging the gap between citizens and government"
+        ],
+        "layout": "two-column",
+        "visualIdea": "Iconography representing Jordanian government services"
+      },
+      {
+        "slideNumber": 3,
+        "title": "Problem Statement",
+        "purpose": "Define the pain points",
+        "content": [
+          "Scattered governmental information",
+          "Difficulty in navigating complex service procedures",
+          "Lack of accessible, 24/7 support for citizens"
+        ],
+        "layout": "list",
+        "visualIdea": "A fragmented puzzle graphic representing information silos"
+      }
+    ]
+  },
+  "slides": [
+    {
+      "slideNumber": 1,
+      "slideTitle": "NashmiBot",
+      "componentName": "Slide1",
+      "code": "<div class='w-full h-full flex flex-col items-center justify-center bg-slate-50 relative overflow-hidden p-12'>\n  <div class='absolute top-0 left-0 w-full h-full opacity-[0.03]' style='background-image: radial-gradient(#0056b3 1px, transparent 1px); background-size: 30px 30px;'></div>\n  \n  <div class='z-10 flex flex-col items-center animate-fade-in'>\n    <div class='w-24 h-24 bg-blue-600 rounded-3xl flex items-center justify-center shadow-xl shadow-blue-600/20 mb-8'>\n      <svg viewBox='0 0 24 24' class='w-12 h-12 text-white' fill='none' stroke='currentColor' stroke-width='2'><path d='M12 2v20M2 12h20M12 2a10 10 0 0 1 10 10 10 10 0 0 1-10 10 10 10 0 0 1-10-10 10 10 0 0 1 10-10z'/></svg>\n    </div>\n    \n    <h1 class='text-5xl font-bold text-slate-900 tracking-tight mb-4'>NashmiBot</h1>\n    <div class='h-1 w-24 bg-blue-600 rounded-full mb-8'></div>\n    \n    <p class='text-2xl text-slate-600 font-medium mb-2'>A Hybrid Arabic Retrieval-Based Conversational Assistant</p>\n    <p class='text-lg text-slate-500 mb-12'>For Jordanian Governmental Services</p>\n    \n    <div class='flex flex-col items-center gap-2 border-t border-slate-200 pt-8'>\n      <p class='text-xl font-semibold text-slate-800'>Adham Fawzi Salman Khalil & Team</p>\n      <p class='text-md text-slate-500 uppercase tracking-widest'>Tafila Technical University</p>\n      <p class='text-sm text-blue-600 font-bold mt-2'>Graduation Project Defense</p>\n    </div>\n  </div>\n\n  <div class='absolute bottom-10 left-12 text-slate-400 text-sm'>2024 Project Defense</div>\n</div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 2,
+      "slideTitle": "Introduction",
+      "componentName": "Slide2",
+      "code": "<div class='w-full h-full flex flex-col bg-slate-50 p-12 relative overflow-hidden'>\n  <div class='absolute top-0 left-0 w-full h-full opacity-[0.03]' style='background-image: radial-gradient(#0056b3 1px, transparent 1px); background-size: 30px 30px;'></div>\n\n  <header class='mb-12'>\n    <h2 class='text-4xl font-extrabold text-slate-900 tracking-tight'>Introduction</h2>\n    <div class='h-1.5 w-16 bg-blue-600 rounded-full mt-2'></div>\n  </header>\n\n  <div class='grid grid-cols-2 gap-12 flex-grow items-center'>\n    <div class='space-y-8 animate-slide-up'>\n      <div class='bg-white p-8 rounded-3xl shadow-xl shadow-blue-900/5 border border-slate-100'>\n        <h3 class='text-xl font-bold text-blue-600 mb-3'>Digital Transformation</h3>\n        <p class='text-slate-600 leading-relaxed'>Accelerating Jordan's shift toward e-governance by streamlining public service accessibility and operational efficiency.</p>\n      </div>\n      <div class='bg-white p-8 rounded-3xl shadow-xl shadow-blue-900/5 border border-slate-100'>\n        <h3 class='text-xl font-bold text-blue-600 mb-3'>AI in Public Services</h3>\n        <p class='text-slate-600 leading-relaxed'>Leveraging advanced NLP to provide 24/7 intelligent support, reducing administrative bottlenecks and human error.</p>\n      </div>\n    </div>\n\n    <div class='flex flex-col gap-6 animate-fade-in'>\n      <div class='bg-blue-600 p-8 rounded-3xl text-white shadow-2xl shadow-blue-600/20'>\n        <svg class='w-12 h-12 mb-6 text-blue-200' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><path d='M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2'/><circle cx='9' cy='7' r='4'/><path d='M23 21v-2a4 4 0 0 0-3-3.87'/><path d='M16 3.13a4 4 0 0 1 0 7.75'/></svg>\n        <h3 class='text-2xl font-bold mb-2'>Bridging the Gap</h3>\n        <p class='text-blue-100 text-lg'>Connecting citizens directly to accurate, real-time governmental information through an intuitive Arabic interface.</p>\n      </div>\n    </div>\n  </div>\n\n  <footer class='mt-auto pt-8 border-t border-slate-200 flex justify-between text-slate-400 text-sm'>\n    <span>NashmiBot Project</span>\n    <span>Slide 02</span>\n  </footer>\n</div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 3,
+      "slideTitle": "Problem Statement",
+      "componentName": "Slide3",
+      "code": "<div class='w-full h-full flex flex-col bg-slate-50 p-12 relative overflow-hidden'>\n  <div class='absolute top-0 left-0 w-full h-full opacity-[0.03]' style='background-image: radial-gradient(#0056b3 1px, transparent 1px); background-size: 30px 30px;'></div>\n\n  <header class='mb-10'>\n    <h2 class='text-4xl font-extrabold text-slate-900 tracking-tight'>Problem Statement</h2>\n    <div class='h-1.5 w-16 bg-blue-600 rounded-full mt-2'></div>\n  </header>\n\n  <div class='grid grid-cols-12 gap-8 flex-grow items-center'>\n    <div class='col-span-7 space-y-6 animate-slide-up'>\n      <div class='bg-white p-6 rounded-2xl shadow-lg border border-slate-100 flex items-start gap-4'>\n        <div class='bg-red-50 p-3 rounded-xl text-red-600 font-bold'>01</div>\n        <div>\n          <h3 class='text-lg font-bold text-slate-800'>Fragmented Information</h3>\n          <p class='text-slate-600'>Governmental data is siloed across multiple agencies, leading to inconsistencies and difficulty in retrieving accurate information.</p>\n        </div>\n      </div>\n      <div class='bg-white p-6 rounded-2xl shadow-lg border border-slate-100 flex items-start gap-4'>\n        <div class='bg-orange-50 p-3 rounded-xl text-orange-600 font-bold'>02</div>\n        <div>\n          <h3 class='text-lg font-bold text-slate-800'>Complex Navigation</h3>\n          <p class='text-slate-600'>Citizens struggle to navigate opaque, bureaucratic procedures for simple services, increasing public frustration.</p>\n        </div>\n      </div>\n      <div class='bg-white p-6 rounded-2xl shadow-lg border border-slate-100 flex items-start gap-4'>\n        <div class='bg-amber-50 p-3 rounded-xl text-amber-600 font-bold'>03</div>\n        <div>\n          <h3 class='text-lg font-bold text-slate-800'>Limited Accessibility</h3>\n          <p class='text-slate-600'>Traditional support channels are constrained by office hours, leaving citizens without 24/7 assistance.</p>\n        </div>\n      </div>\n    </div>\n\n    <div class='col-span-5 flex justify-center animate-fade-in'>\n      <div class='relative w-72 h-72'>\n        <div class='absolute inset-0 bg-blue-600 rounded-3xl rotate-6 opacity-20'></div>\n        <div class='absolute inset-0 bg-white rounded-3xl border-4 border-dashed border-slate-200 flex items-center justify-center'>\n          <svg class='w-32 h-32 text-slate-300' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.5'><path d='M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5'/></svg>\n        </div>\n      </div>\n    </div>\n  </div>\n\n  <footer class='mt-auto pt-8 border-t border-slate-200 flex justify-between text-slate-400 text-sm'>\n    <span>NashmiBot Project</span>\n    <span>Slide 03</span>\n  </footer>\n</div>",
+      "status": "approved"
+    }
+  ],
+  "currentStep": "preview"
+}

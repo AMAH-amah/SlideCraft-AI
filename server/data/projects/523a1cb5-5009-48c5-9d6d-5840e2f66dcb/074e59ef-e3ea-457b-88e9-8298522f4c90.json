@@ -1,0 +1,356 @@
+{
+  "id": "074e59ef-e3ea-457b-88e9-8298522f4c90",
+  "name": "The Architecture of Resilience: Why Modular Systems Win",
+  "createdAt": 1779044655125,
+  "updatedAt": 1779046286530,
+  "chatHistory": [
+    {
+      "role": "assistant",
+      "content": "Hello! I'm your SlideCraft AI consultant. I'll help you plan a professional presentation.\n\nTo get started, tell me:\n• **What's the topic** of your presentation?\n• **Who is your audience?**\n\nOr pick a template below to get started quickly!",
+      "id": "6b4517fd-f94e-4e3a-ae7d-18dd4f076848",
+      "timestamp": 1779044655196
+    },
+    {
+      "role": "user",
+      "content": "I need an educational presentation about a technical topic for a conference.",
+      "id": "03a16f51-adc7-417a-91ed-5e741a39e428",
+      "timestamp": 1779044659780
+    },
+    {
+      "role": "assistant",
+      "content": "That sounds like a great start. To help me refine the structure and depth, could you clarify:\n\n*   **What is the specific technical topic?** (e.g., Cloud architecture, AI ethics, cybersecurity protocols)\n*   **What is the primary goal?** (e.g., Do you want the audience to leave with a new skill, change their perspective on a methodology, or simply understand a complex system?)",
+      "id": "a10bdb12-f66b-4889-b6e6-0a7340641526",
+      "timestamp": 1779044661154
+    },
+    {
+      "role": "user",
+      "content": "company architecture, change their perspective on a methodology",
+      "id": "0c467f36-7a82-4477-954c-86cc5390a928",
+      "timestamp": 1779044700652
+    },
+    {
+      "role": "assistant",
+      "content": "Understood. Focusing on **company architecture** and shifting the audience's **perspective on a methodology** is a powerful goal for a conference setting.\n\nTo help me tailor the narrative flow, please answer the following:\n\n*   **Slide count:** Do you have a specific time limit for this presentation, or a target number of slides in mind?\n*   **Tone:** How would you describe the desired tone? (e.g., Professional and authoritative, innovative and visionary, or practical and hands-on?)",
+      "id": "c902b334-3668-4d85-b04b-24be483d7f1a",
+      "timestamp": 1779044702634
+    },
+    {
+      "role": "user",
+      "content": "8 minutes",
+      "id": "10b90bd4-3e95-49a6-8760-cd4a22fe7e4a",
+      "timestamp": 1779044715004
+    },
+    {
+      "role": "assistant",
+      "content": "Got it—8 minutes is a tight, high-impact window, which means we need to be very disciplined with your narrative.\n\nTo help me structure the content and visuals, please answer these final two questions:\n\n*   **Visual Style:** Do you have a preference for the aesthetic? (e.g., Clean and minimalist, data-heavy and technical, or bold and high-concept?)\n*   **Key Points:** What are the 2–3 \"must-have\" takeaways or arguments you need the audience to walk away with to successfully change their perspective?",
+      "id": "c08b5054-f0b4-4eec-9e16-26622ede4e66",
+      "timestamp": 1779044717024
+    },
+    {
+      "role": "user",
+      "content": "classic and technical, suggest key points for me",
+      "id": "7944cf8e-1e16-43c8-93ac-d92b6a9c8e2f",
+      "timestamp": 1779044881322
+    },
+    {
+      "role": "assistant",
+      "content": "Understood. For a **classic and technical** aesthetic, we will focus on high-contrast layouts, clean typography (like sans-serif fonts), and clear architectural diagrams rather than flashy transitions. This builds immediate credibility with a technical audience.\n\nSince we are aiming to shift their perspective on company architecture within an 8-minute window, here are three suggested **key takeaways** to anchor your narrative. Do these align with your vision, or would you like to pivot?\n\n1.  **The \"Legacy Trap\" vs. Modular Agility:** Challenging the idea that monolithic stability is safer than modular, loosely-coupled architecture.\n2.  **Architecture as a Business Enabler:** Shifting the view of architecture from a \"technical cost center\" to a \"strategic competitive advantage.\"\n3.  **The Human-System Feedback Loop:** Arguing that the best architecture is one that evolves with the team’s organizational structure (Conway’s Law).\n\n***\n\nTo finalize our strategy, please answer these final two points:\n\n*   **Required Sections:** Do you have specific mandatory slides (e.g., \"About the Speaker,\" \"Q&A,\" \"References\")?\n*   **Call to Action (CTA):** What is the one thing you want them to *do* after the presentation? (e.g., Adopt a specific framework, join a pilot program, or read a whitepaper?)",
+      "id": "c7d427f8-dc27-47a0-acf2-3acdbb2f6d96",
+      "timestamp": 1779044884426
+    },
+    {
+      "role": "user",
+      "content": "we wanna talk about what is the best frameworks for full stack developement",
+      "id": "8dcb16a5-fe4f-4564-9c2e-aa8ed2bd9b10",
+      "timestamp": 1779044970087
+    },
+    {
+      "role": "assistant",
+      "content": "Understood. Incorporating **framework selection for full-stack development** into your architectural narrative is a great way to make the talk actionable.\n\nTo ensure we integrate this smoothly into your 8-minute window, let's finalize the remaining requirements:\n\n*   **Required Sections:** Beyond the core argument, do you have mandatory slides? (e.g., *About the Speaker*, *Q&A*, *References/Resources*)\n*   **Call to Action (CTA):** What is the one thing you want them to *do* after the presentation? (e.g., Adopt a specific evaluation rubric for their own tech stack, join a pilot program, or download a comparison whitepaper?)\n\n**Quick Tip:** With only 8 minutes, I recommend we skip the \"About the Speaker\" slide or keep it to 10 seconds, and focus your CTA on a **framework evaluation checklist** that they can apply to their own projects immediately. Does that sound like the right direction?",
+      "id": "ac2da056-d23f-4095-b6b6-b282c12826c9",
+      "timestamp": 1779044972947
+    },
+    {
+      "role": "user",
+      "content": "yes make it 10 seconds",
+      "id": "25008e6c-3f76-4cee-a2f5-b088b415008e",
+      "timestamp": 1779045004576
+    },
+    {
+      "role": "assistant",
+      "content": "Perfect. We will keep the speaker introduction to a 10-second \"who am I and why this matters\" bridge to the content.\n\nTo wrap up our planning, I just need your input on these last two items:\n\n*   **Required Sections:** Aside from the 10-second intro and the core architectural content, should we include a formal **Q&A slide** at the end (which would eat into your 8 minutes), or would you prefer to use the final minute for your **Call to Action** and invite people to follow up with you privately?\n*   **Call to Action (CTA):** Since we are focusing on **framework selection**, should your CTA be for the audience to **download/use a specific \"Framework Evaluation Rubric\"** you provide, or perhaps to **re-evaluate their current tech stack** against the principles you’ll present?\n\nOnce you confirm these, I will generate your **full 8-minute presentation outline!**",
+      "id": "2839f272-e41e-4c23-a53c-f4cdcdb715eb",
+      "timestamp": 1779045007128
+    },
+    {
+      "role": "user",
+      "content": "what frameworks would you talk about ?",
+      "id": "f4cbad6d-74e2-47e1-a0d4-8ff909b86c7e",
+      "timestamp": 1779045041088
+    },
+    {
+      "role": "assistant",
+      "content": "To keep your 8-minute presentation focused and impactful, I recommend we avoid a \"laundry list\" of frameworks. Instead, we should group them by **Architectural Philosophy**. \n\nFor a technical audience, I suggest we categorize them into these three buckets to demonstrate the trade-offs:\n\n1.  **The \"All-in-One\" Ecosystems (e.g., Next.js, Laravel, Ruby on Rails):** Ideal for speed-to-market and developer velocity, but often come with \"opinionated\" constraints.\n2.  **The Modular/Micro-frontend Approach (e.g., React/Vue with Vite, Astro):** Focuses on performance and scalability, but requires more architectural discipline.\n3.  **The \"Cloud-Native\" Glue (e.g., Serverless frameworks, Deno, or specialized backends):** Focusing on infrastructure-as-code and event-driven architecture.\n\n**My recommendation for the talk:** Don't pick a \"winner.\" Instead, show how to evaluate these against the **\"Human-System Feedback Loop\"** (Conway's Law) we discussed earlier.\n\n***\n\n**Before I generate your outline, please confirm the final logistics:**\n\n*   **Required Sections:** Shall we go with the **10-second intro** and a **hard-hitting conclusion/CTA** instead of a formal Q&A slide to maximize your 8 minutes?\n*   **Call to Action (CTA):** Should the CTA be a **\"Framework Evaluation Rubric\"** (a checklist they can take home to audit their current stack)?\n\nOnce you confirm these, I will generate the complete slide-by-slide plan!",
+      "id": "65848e81-ea7f-4ea7-84cb-8b2660f51b51",
+      "timestamp": 1779045044269
+    },
+    {
+      "role": "user",
+      "content": "but actually we wanna pick a \"winner.\"",
+      "id": "c35f130c-12fc-4588-ae33-35306e5119eb",
+      "timestamp": 1779045072529
+    },
+    {
+      "role": "assistant",
+      "content": "Understood. If you want to advocate for a \"winner,\" we need to shift the narrative from a comparative overview to a **persuasive architectural thesis**. To make this convincing for a technical audience, we must anchor the \"winner\" in the specific business outcomes you mentioned (agility, competitive advantage, and organizational alignment).\n\nTo finalize the strategy for this \"winner-take-all\" approach:\n\n*   **The \"Winner\":** Which framework or architectural philosophy are you championing? (e.g., Are you advocating for a specific stack like **Next.js/Node** as the universal standard, or a **Serverless-first** approach?)\n*   **The \"Why\":** Since you are picking a winner, what is the *primary* technical reason it beats the others? (e.g., Is it superior developer experience, massive ecosystem support, or cost-efficiency at scale?)\n\nOnce you define the winner, I will build a sharp 8-minute narrative that justifies this choice as the \"new industry standard\" for high-performance company architecture.",
+      "id": "fc421dad-e502-4e82-b810-331dd89bd648",
+      "timestamp": 1779045074768
+    },
+    {
+      "role": "user",
+      "content": "suggest winners",
+      "id": "7ab99715-3f8e-421c-b45d-aa8f575dc1ed",
+      "timestamp": 1779045084112
+    },
+    {
+      "role": "assistant",
+      "content": "To make a compelling argument for a \"winner\" in 8 minutes, we need to choose a stack that aligns with the modern demand for **velocity, scalability, and developer experience.** \n\nSince we are focusing on **Company Architecture**, I suggest one of these two \"winners\" depending on your target business case. Which one fits your expertise better?\n\n*   **Option A: The \"Full-Stack Unified\" Winner (Next.js + TypeScript + Vercel/Cloud-Native):** \n    *   **The Pitch:** It eliminates the \"context switching\" between frontend and backend. \n    *   **The \"Why\":** It maximizes **Developer Velocity** and reduces the \"Human-System\" friction, allowing small teams to move as fast as a monolithic startup while maintaining enterprise-grade performance.\n*   **Option B: The \"Modular/Event-Driven\" Winner (Go-based Microservices + Astro/React):**\n    *   **The Pitch:** It prioritizes **System Resilience and Scalability** over everything else. \n    *   **The \"Why\":** It forces a clean separation of concerns, preventing the \"Big Ball of Mud\" architecture that kills large organizations.\n\n**My recommendation:** If you want to change their perspective on *methodology*, **Option A (The Unified Stack)** is usually more provocative and easier to argue as the \"new industry standard\" for modern companies.\n\n***\n\n**Final decisions to generate your outline:**\n\n1.  **Which \"winner\" (A or B) would you like to champion?**\n2.  **Required Sections:** Are we sticking with the 10-second intro and finishing with the **\"Framework Evaluation Rubric\"** as your CTA (replacing the Q&A)?\n\nOnce you confirm these, I will generate the slide-by-slide script!",
+      "id": "166590f9-88c6-4be5-84c7-aabacb8f444c",
+      "timestamp": 1779045087276
+    },
+    {
+      "role": "user",
+      "content": "B",
+      "id": "6d2a9b99-b7b5-4eb2-b694-23354a3c7086",
+      "timestamp": 1779045105238
+    },
+    {
+      "role": "assistant",
+      "content": "Excellent choice. **Option B (Go-based Microservices + Astro/React)** is a sophisticated, \"engineer-centric\" argument. It frames architecture as a discipline rather than just a developer convenience. By choosing this, you are positioning yourself as an advocate for long-term system health and organizational stability.\n\nTo finalize our strategy and proceed to the slide-by-slide outline, I just need your confirmation on these last two points:\n\n*   **Required Sections:** Are we proceeding with the **10-second intro** and a **hard-hitting conclusion/CTA** (skipping the formal Q&A slide to ensure you stay within your 8-minute limit)?\n*   **Call to Action (CTA):** Since we are championing a \"Modular/Resilient\" approach, shall the CTA be for the audience to **\"Audit their current architecture for coupling-points\"** using a provided checklist, or would you prefer a different call to action?\n\nOnce you confirm these, I will generate your full 8-minute presentation plan!",
+      "id": "e3680831-876e-4075-954c-205c477f805e",
+      "timestamp": 1779045107729
+    }
+  ],
+  "clientBrief": {
+    "projectTitle": "The Architecture of Resilience: Why Modular Systems Win",
+    "clientName": "Technical Lead",
+    "companyName": "N/A",
+    "topic": "Championing Go-based Microservices and Astro/React for long-term architectural stability",
+    "audience": "Software Architects and Engineering Managers at a technical conference",
+    "goal": "Shift the audience's perspective from monolithic convenience to modular resilience as the industry standard",
+    "slideCount": 9,
+    "tone": "professional",
+    "visualStyle": "classic and technical, light mode",
+    "colors": [
+      "#000000",
+      "#FFFFFF",
+      "#007ACC",
+      "#E5E5E5"
+    ],
+    "keyPoints": [
+      "The 'Legacy Trap': Monolithic stability is a myth that leads to technical debt.",
+      "Architecture as a Business Enabler: Decoupling systems creates competitive agility.",
+      "The Human-System Feedback Loop: Aligning architecture with team structure (Conway's Law) via Go and Astro/React."
+    ],
+    "requiredSections": [
+      "10-second Intro",
+      "The Problem: The Big Ball of Mud",
+      "The Thesis: Modular Resilience",
+      "The Tech Stack: Go + Astro/React",
+      "Conway's Law in Practice",
+      "Case for Scalability",
+      "Conclusion",
+      "CTA: Architecture Audit Checklist"
+    ],
+    "callToAction": "Download and apply the 'Coupling-Point Audit Checklist' to identify and refactor high-risk dependencies in your current stack."
+  },
+  "presentationPlan": {
+    "title": "The Architecture of Resilience: Why Modular Systems Win",
+    "theme": "Clean, technical, and structural, emphasizing clarity and architectural rigor.",
+    "style": {
+      "colors": [
+        "#000000",
+        "#FFFFFF",
+        "#007ACC",
+        "#E5E5E5"
+      ],
+      "font": "Inter or IBM Plex Mono",
+      "animationStyle": "minimal"
+    },
+    "slides": [
+      {
+        "slideNumber": 1,
+        "title": "The Architecture of Resilience",
+        "purpose": "10-second intro to hook the audience.",
+        "content": [
+          "Why Modular Systems Win",
+          "Technical Leadership for Scalable Futures"
+        ],
+        "layout": "Title Slide",
+        "visualIdea": "A clean, high-contrast title slide with a subtle geometric grid background representing modularity."
+      },
+      {
+        "slideNumber": 2,
+        "title": "The Legacy Trap",
+        "purpose": "Define the problem of monolithic systems.",
+        "content": [
+          "The myth of monolithic stability",
+          "Technical debt as an invisible tax",
+          "The inevitable 'Big Ball of Mud'"
+        ],
+        "layout": "Comparison",
+        "visualIdea": "A graphic showing a tangled, complex knot (monolith) vs. a clean, organized grid."
+      },
+      {
+        "slideNumber": 3,
+        "title": "The Thesis: Modular Resilience",
+        "purpose": "Introduce the core argument.",
+        "content": [
+          "Decoupling as a business enabler",
+          "Resilience through isolation",
+          "Agility as a competitive advantage"
+        ],
+        "layout": "Central Focus",
+        "visualIdea": "A diagram showing a central hub with independent, swappable modules surrounding it."
+      },
+      {
+        "slideNumber": 4,
+        "title": "The Tech Stack: Go + Astro/React",
+        "purpose": "Explain the technical choices.",
+        "content": [
+          "Go: High-performance, type-safe backend services",
+          "Astro/React: Optimized, modular frontend delivery",
+          "Why this combination ensures long-term stability"
+        ],
+        "layout": "Split Screen",
+        "visualIdea": "Logos of Go, Astro, and React placed side-by-side with arrows indicating data flow."
+      },
+      {
+        "slideNumber": 5,
+        "title": "Conway's Law in Practice",
+        "purpose": "Aligning team structure with system architecture.",
+        "content": [
+          "Mirroring organizational structure in code",
+          "Reducing communication overhead",
+          "Empowering autonomous engineering teams"
+        ],
+        "layout": "Diagram",
+        "visualIdea": "A flowchart showing how team silos can either be reinforced or broken down by architectural boundaries."
+      },
+      {
+        "slideNumber": 6,
+        "title": "The Human-System Feedback Loop",
+        "purpose": "Deep dive into the human element of architecture.",
+        "content": [
+          "Developer experience as a metric of success",
+          "Lowering cognitive load through modularity",
+          "Sustainable velocity"
+        ],
+        "layout": "List",
+        "visualIdea": "A circular loop graphic connecting 'Architecture' to 'Developer Velocity'."
+      },
+      {
+        "slideNumber": 7,
+        "title": "The Case for Scalability",
+        "purpose": "Evidence for the modular approach.",
+        "content": [
+          "Incremental deployment strategies",
+          "Fault isolation in production",
+          "Independent scaling of services"
+        ],
+        "layout": "Bullet Points",
+        "visualIdea": "A bar chart showing performance stability over time comparing monoliths vs. modular systems."
+      },
+      {
+        "slideNumber": 8,
+        "title": "Conclusion",
+        "purpose": "Summarize the key takeaways.",
+        "content": [
+          "Resilience is a design choice",
+          "Start small, decouple often",
+          "Build for the future, not just for today"
+        ],
+        "layout": "Summary",
+        "visualIdea": "A minimalist summary slide with a strong, bold call-out quote."
+      },
+      {
+        "slideNumber": 9,
+        "title": "Take Action: Architecture Audit",
+        "purpose": "Call to Action.",
+        "content": [
+          "Download the 'Coupling-Point Audit Checklist'",
+          "Identify high-risk dependencies today",
+          "Scan to begin your refactor"
+        ],
+        "layout": "CTA",
+        "visualIdea": "A large, prominent QR code on the right with a clear, actionable instruction on the left."
+      }
+    ]
+  },
+  "slides": [
+    {
+      "slideNumber": 1,
+      "slideTitle": "The Architecture of Resilience",
+      "componentName": "Slide1",
+      "code": "<div class='w-full h-full relative p-16 flex flex-col justify-center bg-white overflow-hidden'><style>.grid-pattern{background-image: radial-gradient(#E5E5E5 1px, transparent 1px); background-size: 40px 40px;}</style><div class='absolute inset-0 grid-pattern opacity-40'></div><div class='absolute top-0 right-0 w-96 h-96 bg-blue-500 rounded-full blur-3xl opacity-10 -mr-20 -mt-20'></div><div class='relative z-10'><div class='inline-block px-3 py-1 mb-6 border border-slate-200 bg-slate-50 rounded-full text-xs font-mono tracking-widest text-slate-500 uppercase animate-fade-in'>Strategic Infrastructure Series</div><h1 class='text-5xl font-extrabold text-slate-900 tracking-tight mb-4 animate-slide-up'>The Architecture of <span class='text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-blue-400'>Resilience</span></h1><p class='text-xl text-slate-600 max-w-xl mb-12 leading-relaxed animate-slide-up'>Why Modular Systems Win: Technical Leadership for Scalable Futures.</p><div class='h-1 w-24 bg-blue-600 animate-fade-in'></div></div><div class='absolute bottom-16 left-16 text-slate-400 font-mono text-sm'>01 / 09</div></div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 2,
+      "slideTitle": "The Legacy Trap",
+      "componentName": "Slide2",
+      "code": "<div class='w-full h-full relative p-16 flex flex-col bg-slate-50 overflow-hidden'><style>.grid-pattern{background-image: linear-gradient(#E5E5E5 1px, transparent 1px), linear-gradient(90deg, #E5E5E5 1px, transparent 1px); background-size: 40px 40px;}</style><div class='absolute inset-0 grid-pattern opacity-30'></div><div class='relative z-10 flex flex-col h-full'><header class='mb-12'><div class='text-xs font-mono tracking-widest text-slate-400 uppercase mb-2'>Problem Analysis</div><h2 class='text-4xl font-bold text-slate-900'>The Legacy Trap</h2></header><div class='grid grid-cols-2 gap-12 flex-grow'><div class='flex flex-col gap-6'><div class='p-6 bg-white border border-slate-200 rounded-xl shadow-sm'><h3 class='text-lg font-bold text-slate-900 mb-2'>The Myth of Stability</h3><p class='text-slate-600'>Monoliths hide fragility behind a veil of perceived simplicity, masking the cascading failure risks inherent in tight coupling.</p></div><div class='p-6 bg-white border border-slate-200 rounded-xl shadow-sm'><h3 class='text-lg font-bold text-slate-900 mb-2'>Invisible Tax</h3><p class='text-slate-600'>Technical debt acts as an interest-bearing loan on development velocity, eventually consuming the entire innovation budget.</p></div><div class='p-6 bg-white border border-slate-200 rounded-xl shadow-sm'><h3 class='text-lg font-bold text-slate-900 mb-2'>The Big Ball of Mud</h3><p class='text-slate-600'>When boundaries dissolve, the system becomes an opaque, unpredictable entity that resists modification and scaling.</p></div></div><div class='flex items-center justify-center'><div class='relative w-full h-full flex flex-col items-center justify-center'><svg viewBox='0 0 200 200' class='w-64 h-64 text-slate-300'><path d='M20,100 C20,20 180,20 180,100 C180,180 20,180 20,100 Z' fill='none' stroke='currentColor' stroke-width='4' stroke-dasharray='10 10' class='animate-pulse'/><path d='M50,50 L150,50 L150,150 L50,150 Z' fill='#007ACC' fill-opacity='0.1' stroke='#007ACC' stroke-width='2'/><text x='100' y='105' text-anchor='middle' font-family='sans-serif' font-weight='bold' fill='#007ACC'>MONOLITH</text></svg><p class='mt-6 text-sm font-mono text-slate-500'>Entropic growth pattern</p></div></div></div><footer class='mt-auto flex justify-between items-end'><div class='text-slate-400 font-mono text-sm'>02 / 09</div><div class='h-1 w-16 bg-slate-300'></div></footer></div></div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 3,
+      "slideTitle": "The Thesis: Modular Resilience",
+      "componentName": "Slide3",
+      "code": "<div class='w-full h-full relative p-16 flex flex-col bg-slate-50 overflow-hidden'><style>.grid-pattern{background-image: linear-gradient(#E5E5E5 1px, transparent 1px), linear-gradient(90deg, #E5E5E5 1px, transparent 1px); background-size: 40px 40px;}.animate-spin-slow{animation: spin 12s linear infinite}@keyframes spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}</style><div class='absolute inset-0 grid-pattern opacity-30'></div><div class='relative z-10 flex flex-col h-full'><header class='mb-8'><div class='text-xs font-mono tracking-widest text-blue-600 uppercase mb-2'>Core Argument</div><h2 class='text-4xl font-bold text-slate-900 tracking-tight'>The Thesis: Modular Resilience</h2></header><div class='grid grid-cols-5 gap-12 flex-grow items-center'><div class='col-span-3 flex flex-col gap-6'><div class='p-8 bg-white border border-slate-200 rounded-2xl shadow-xl shadow-blue-900/5'><h3 class='text-xl font-bold text-slate-900 mb-2'>Decoupling as a Business Enabler</h3><p class='text-slate-600'>By isolating components, we eliminate hidden dependencies, allowing teams to ship independently and reduce the blast radius of failures.</p></div><div class='p-8 bg-white border border-slate-200 rounded-2xl shadow-xl shadow-blue-900/5'><h3 class='text-xl font-bold text-slate-900 mb-2'>Resilience through Isolation</h3><p class='text-slate-600'>Faults are contained within modular boundaries. A failure in one domain no longer mandates a catastrophic collapse of the entire ecosystem.</p></div><div class='p-8 bg-white border border-slate-200 rounded-2xl shadow-xl shadow-blue-900/5'><h3 class='text-xl font-bold text-slate-900 mb-2'>Agility as a Competitive Advantage</h3><p class='text-slate-600'>Modular design allows for rapid iteration. Swap, update, or scale individual modules without re-architecting the core foundation.</p></div></div><div class='col-span-2 flex items-center justify-center'><div class='relative w-80 h-80 flex items-center justify-center'><div class='absolute w-full h-full border-2 border-dashed border-slate-300 rounded-full animate-spin-slow'></div><div class='absolute w-24 h-24 bg-blue-600 rounded-xl shadow-lg flex items-center justify-center text-white font-bold'>CORE</div><div class='absolute -top-6 w-16 h-16 bg-white border border-blue-500 rounded-full shadow-md'></div><div class='absolute -bottom-6 w-16 h-16 bg-white border border-blue-500 rounded-full shadow-md'></div><div class='absolute -left-6 w-16 h-16 bg-white border border-blue-500 rounded-full shadow-md'></div><div class='absolute -right-6 w-16 h-16 bg-white border border-blue-500 rounded-full shadow-md'></div></div></div></div><footer class='mt-auto flex justify-between items-end'><div class='text-slate-400 font-mono text-sm'>03 / 09</div><div class='h-1 w-32 bg-blue-600'></div></footer></div></div>\r\n",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 4,
+      "slideTitle": "The Tech Stack: Go + Astro/React",
+      "componentName": "Slide4",
+      "code": "<div class='w-full h-full relative p-16 flex flex-col bg-slate-50 overflow-hidden'><style>.grid-pattern{background-image: linear-gradient(#E5E5E5 1px, transparent 1px), linear-gradient(90deg, #E5E5E5 1px, transparent 1px); background-size: 40px 40px;}.hexagon{clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);}</style><div class='absolute inset-0 grid-pattern opacity-30'></div><div class='relative z-10 flex flex-col h-full'><header class='mb-12'><div class='text-xs font-mono tracking-widest text-blue-600 uppercase mb-2'>Technology Strategy</div><h2 class='text-4xl font-bold text-slate-900 tracking-tight'>The Tech Stack: Go + Astro/React</h2></header><div class='grid grid-cols-2 gap-16 flex-grow items-center'><div class='flex flex-col gap-8'><div class='p-6 bg-white border border-slate-200 rounded-xl shadow-sm'><h3 class='text-blue-600 font-bold mb-1'>Backend: Go</h3><p class='text-slate-600 text-sm'>High-performance, type-safe services built for concurrency and long-term maintainability.</p></div><div class='p-6 bg-white border border-slate-200 rounded-xl shadow-sm'><h3 class='text-blue-600 font-bold mb-1'>Frontend: Astro + React</h3><p class='text-slate-600 text-sm'>Optimized, modular delivery with React components for dynamic interactivity where it counts.</p></div><div class='p-6 bg-white border border-slate-200 rounded-xl shadow-sm'><h3 class='text-blue-600 font-bold mb-1'>Strategic Synergy</h3><p class='text-slate-600 text-sm'>This combination ensures a robust, type-safe contract between data and presentation layers.</p></div></div><div class='flex flex-col items-center justify-center gap-12'><div class='flex items-center gap-8'><div class='flex flex-col items-center gap-2'><div class='w-24 h-24 bg-slate-900 rounded-2xl flex items-center justify-center text-white font-black text-xl'>GO</div><span class='text-xs font-mono text-slate-400'>BACKEND</span></div><div class='text-slate-300 text-2xl'>→</div><div class='flex flex-col items-center gap-2'><div class='w-24 h-24 bg-blue-600 rounded-2xl flex items-center justify-center text-white font-black text-xl'>ASTRO</div><span class='text-xs font-mono text-slate-400'>ORCHESTRATOR</span></div><div class='text-slate-300 text-2xl'>+</div><div class='flex flex-col items-center gap-2'><div class='w-24 h-24 bg-sky-500 rounded-2xl flex items-center justify-center text-white font-black text-xl'>REACT</div><span class='text-xs font-mono text-slate-400'>INTERFACE</span></div></div><div class='bg-white p-6 rounded-2xl border border-slate-200 w-full text-center text-slate-500 italic text-sm'>\"Performance-first backend meets modular, component-driven frontend architecture.\"</div></div></div><footer class='mt-auto flex justify-between items-end'><div class='text-slate-400 font-mono text-sm'>04 / 09</div><div class='h-1 w-32 bg-blue-600'></div></footer></div></div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 5,
+      "slideTitle": "Conway's Law in Practice",
+      "componentName": "Slide5",
+      "code": "<div class='w-full h-full relative p-16 flex flex-col bg-slate-50 overflow-hidden'><style>.grid-pattern{background-image: linear-gradient(#E5E5E5 1px, transparent 1px), linear-gradient(90deg, #E5E5E5 1px, transparent 1px); background-size: 40px 40px;}.animate-slide-up{animation: slideUp 0.6s ease-out forwards}@keyframes slideUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}</style><div class='absolute inset-0 grid-pattern opacity-30'></div><div class='relative z-10 flex flex-col h-full'><header class='mb-12'><div class='text-xs font-mono tracking-widest text-blue-600 uppercase mb-2'>Organizational Design</div><h2 class='text-4xl font-bold text-slate-900 tracking-tight'>Conway's Law in Practice</h2></header><div class='grid grid-cols-2 gap-16 flex-grow items-center'><div class='flex flex-col gap-6'><div class='bg-white p-6 border border-slate-200 rounded-xl shadow-sm'><h3 class='text-blue-600 font-bold mb-2'>1. Mirroring Structures</h3><p class='text-slate-600 text-sm'>Software design inevitably reflects the communication patterns of the organization that created it.</p></div><div class='bg-white p-6 border border-slate-200 rounded-xl shadow-sm'><h3 class='text-blue-600 font-bold mb-2'>2. Communication Overhead</h3><p class='text-slate-600 text-sm'>Architectural boundaries define the friction points. Small, decoupled teams reduce cognitive load and coordination costs.</p></div><div class='bg-white p-6 border border-slate-200 rounded-xl shadow-sm'><h3 class='text-blue-600 font-bold mb-2'>3. Autonomous Engineering</h3><p class='text-slate-600 text-sm'>By aligning team boundaries with domain boundaries, we enable independent deployment and scaling.</p></div></div><div class='flex flex-col items-center justify-center space-y-8 animate-slide-up'><div class='flex gap-4'><div class='flex flex-col items-center'><div class='w-20 h-20 bg-slate-900 rounded-lg'></div><span class='text-[10px] mt-2 font-mono'>TEAM A</span></div><div class='flex flex-col items-center'><div class='w-20 h-20 bg-blue-600 rounded-lg'></div><span class='text-[10px] mt-2 font-mono'>TEAM B</span></div></div><div class='w-64 h-1 bg-slate-300 relative'><div class='absolute -top-1.5 left-0 w-4 h-4 bg-blue-600 rounded-full'></div><div class='absolute -top-1.5 right-0 w-4 h-4 bg-slate-900 rounded-full'></div></div><div class='text-center text-sm italic text-slate-500 max-w-xs'>\"Architectures that isolate complexity allow teams to operate in parallel without lock-step synchronization.\"</div></div></div><footer class='mt-auto flex justify-between items-end'><div class='text-slate-400 font-mono text-sm'>05 / 09</div><div class='h-1 w-40 bg-blue-600'></div></footer></div></div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 6,
+      "slideTitle": "The Human-System Feedback Loop",
+      "componentName": "Slide6",
+      "code": "<div class='w-full h-full relative p-16 flex flex-col bg-slate-50 overflow-hidden'><style>.grid-pattern{background-image: linear-gradient(#E5E5E5 1px, transparent 1px), linear-gradient(90deg, #E5E5E5 1px, transparent 1px); background-size: 40px 40px;}.animate-fade-in{animation: fadeIn 0.8s ease-out forwards}@keyframes fadeIn{from{opacity:0}to{opacity:1}}</style><div class='absolute inset-0 grid-pattern opacity-30'></div><div class='relative z-10 flex flex-col h-full'><header class='mb-12'><div class='text-xs font-mono tracking-widest text-blue-600 uppercase mb-2'>Developer Experience</div><h2 class='text-4xl font-bold text-slate-900 tracking-tight'>The Human-System Feedback Loop</h2></header><div class='grid grid-cols-2 gap-16 flex-grow items-center'><div class='flex flex-col gap-8'><div class='group'><h3 class='text-xl font-bold text-slate-800 mb-2'>Developer Experience (DX)</h3><p class='text-slate-600 text-sm leading-relaxed'>DX is a primary indicator of architectural health. If developers struggle to navigate the system, the architecture is failing its core purpose.</p></div><div class='group'><h3 class='text-xl font-bold text-slate-800 mb-2'>Reducing Cognitive Load</h3><p class='text-slate-600 text-sm leading-relaxed'>Modularity isn't just about code; it's about scope. By isolating complexity, we allow engineers to focus on domain logic rather than infrastructure overhead.</p></div><div class='group'><h3 class='text-xl font-bold text-slate-800 mb-2'>Sustainable Velocity</h3><p class='text-slate-600 text-sm leading-relaxed'>True speed is not about working harder, but about removing the systemic friction that hinders long-term progress.</p></div></div><div class='flex flex-col items-center justify-center animate-fade-in'><div class='relative w-72 h-72 flex items-center justify-center'><div class='absolute inset-0 border-4 border-dashed border-slate-300 rounded-full animate-spin' style='animation-duration: 15s'></div><div class='absolute w-40 h-40 bg-blue-600 rounded-full opacity-10 blur-2xl'></div><div class='flex flex-col items-center gap-2'><span class='text-blue-600 font-bold'>ARCHITECTURE</span><svg width='40' height='40' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><path d='M12 2v20M2 12h20'/></svg><span class='text-slate-900 font-bold'>DEVELOPER VELOCITY</span></div></div><p class='mt-10 text-center text-sm font-mono text-slate-500'>\"Systems that respect human limits scale best.\"</p></div></div><footer class='mt-auto flex justify-between items-end'><div class='text-slate-400 font-mono text-sm'>06 / 09</div><div class='h-1 w-48 bg-blue-600'></div></footer></div></div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 7,
+      "slideTitle": "The Case for Scalability",
+      "componentName": "Slide7",
+      "code": "<div class='w-full h-full relative p-16 flex flex-col bg-slate-50 overflow-hidden'><style>.grid-pattern{background-image: linear-gradient(#E5E5E5 1px, transparent 1px), linear-gradient(90deg, #E5E5E5 1px, transparent 1px); background-size: 40px 40px;}.animate-slide-up{animation: slideUp 0.8s ease-out forwards}@keyframes slideUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}</style><div class='absolute inset-0 grid-pattern opacity-30'></div><div class='relative z-10 flex flex-col h-full'><header class='mb-12'><div class='text-xs font-mono tracking-widest text-blue-600 uppercase mb-2'>Performance Metrics</div><h2 class='text-4xl font-bold text-slate-900 tracking-tight'>The Case for Scalability</h2></header><div class='grid grid-cols-2 gap-16 flex-grow items-center'><div class='flex flex-col gap-10'><div class='animate-slide-up' style='animation-delay: 0.1s'><h3 class='text-xl font-bold text-slate-900 mb-2 flex items-center'><span class='w-2 h-6 bg-blue-600 mr-3 rounded-full'></span>Incremental Deployment</h3><p class='text-slate-600 text-sm leading-relaxed ml-5'>Deploy specific modules independently without impacting the entire production environment, reducing risk and blast radius.</p></div><div class='animate-slide-up' style='animation-delay: 0.2s'><h3 class='text-xl font-bold text-slate-900 mb-2 flex items-center'><span class='w-2 h-6 bg-blue-600 mr-3 rounded-full'></span>Fault Isolation</h3><p class='text-slate-600 text-sm leading-relaxed ml-5'>Contain failures within specific boundaries, ensuring that a single service hiccup does not cascade into a system-wide outage.</p></div><div class='animate-slide-up' style='animation-delay: 0.3s'><h3 class='text-xl font-bold text-slate-900 mb-2 flex items-center'><span class='w-2 h-6 bg-blue-600 mr-3 rounded-full'></span>Independent Scaling</h3><p class='text-slate-600 text-sm leading-relaxed ml-5'>Allocate infrastructure resources precisely where demand spikes, optimizing cost and performance efficiency.</p></div></div><div class='flex flex-col gap-4 p-8 bg-white border border-slate-200 rounded-xl shadow-xl shadow-blue-900/5'><div class='text-xs font-mono text-slate-400 mb-4'>STABILITY OVER TIME (SIMULATED)</div><div class='flex items-end gap-4 h-48'><div class='flex flex-col items-center gap-2'><div class='w-12 bg-slate-200 rounded-t' style='height: 80%'></div><span class='text-[10px] text-slate-400'>Monolith</span></div><div class='flex flex-col items-center gap-2'><div class='w-12 bg-blue-600 rounded-t' style='height: 95%'></div><span class='text-[10px] text-blue-600 font-bold'>Modular</span></div></div><p class='text-xs text-slate-500 italic mt-4'>Modular systems demonstrate significantly higher uptime and faster recovery metrics under high-load scenarios.</p></div></div><footer class='mt-auto flex justify-between items-end'><div class='text-slate-400 font-mono text-sm'>07 / 09</div><div class='h-1 w-48 bg-blue-600'></div></footer></div></div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 8,
+      "slideTitle": "Conclusion",
+      "componentName": "Slide8",
+      "code": "<div class='w-full h-full relative p-16 flex flex-col bg-slate-50 overflow-hidden'><style>.grid-pattern{background-image: linear-gradient(#E5E5E5 1px, transparent 1px), linear-gradient(90deg, #E5E5E5 1px, transparent 1px); background-size: 40px 40px;}.animate-fade-in{animation: fadeIn 1s ease-out forwards}@keyframes fadeIn{from{opacity:0}to{opacity:1}}</style><div class='absolute inset-0 grid-pattern opacity-30'></div><div class='relative z-10 flex flex-col h-full'><header class='mb-16'><div class='text-xs font-mono tracking-widest text-blue-600 uppercase mb-2'>Final Synthesis</div><h2 class='text-5xl font-bold text-slate-900 tracking-tight'>The Architecture of Resilience</h2></header><div class='flex-grow flex flex-col justify-center animate-fade-in'><div class='border-l-4 border-blue-600 pl-8 py-2 mb-12'><p class='text-3xl font-light text-slate-700 italic tracking-wide'>\"Resilience is not a state of being, but a design choice. By decoupling components and choosing modularity, we build systems that endure the test of time.\"</p></div><div class='grid grid-cols-3 gap-8'><div class='p-6 bg-white border border-slate-200 rounded-xl shadow-lg shadow-blue-900/5'><div class='text-blue-600 mb-4 font-mono font-bold text-xl'>01.</div><h3 class='text-lg font-bold text-slate-900 mb-2'>Resilience is a Choice</h3><p class='text-sm text-slate-600'>Move away from fragile monoliths toward intentional, fault-tolerant architectures.</p></div><div class='p-6 bg-white border border-slate-200 rounded-xl shadow-lg shadow-blue-900/5'><div class='text-blue-600 mb-4 font-mono font-bold text-xl'>02.</div><h3 class='text-lg font-bold text-slate-900 mb-2'>Start Small, Decouple</h3><p class='text-sm text-slate-600'>Complexity grows unchecked; decouple early to maintain agility across the entire stack.</p></div><div class='p-6 bg-white border border-slate-200 rounded-xl shadow-lg shadow-blue-900/5'><div class='text-blue-600 mb-4 font-mono font-bold text-xl'>03.</div><h3 class='text-lg font-bold text-slate-900 mb-2'>Future-Proofing</h3><p class='text-sm text-slate-600'>Build for the evolution of the system, not just the requirements of today.</p></div></div></div><footer class='mt-auto flex justify-between items-end'><div class='text-slate-400 font-mono text-sm'>08 / 09</div><div class='h-1 w-full ml-8 bg-blue-600'></div></footer></div></div>",
+      "status": "approved"
+    },
+    {
+      "slideNumber": 9,
+      "slideTitle": "Take Action: Architecture Audit",
+      "componentName": "Slide9",
+      "code": "<div class='w-full h-full relative p-16 flex bg-slate-50 overflow-hidden'><style>.grid-pattern{background-image: linear-gradient(#E5E5E5 1px, transparent 1px), linear-gradient(90deg, #E5E5E5 1px, transparent 1px); background-size: 40px 40px;}.animate-fade-in{animation: fadeIn 1s ease-out forwards}@keyframes fadeIn{from{opacity:0}to{opacity:1}}</style><div class='absolute inset-0 grid-pattern opacity-20'></div><div class='relative z-10 flex flex-col w-full h-full'><header class='mb-8'><div class='text-xs font-mono tracking-widest text-blue-600 uppercase mb-2'>Call to Action</div><h2 class='text-4xl font-bold text-slate-900 tracking-tight'>Take Action: Architecture Audit</h2></header><div class='flex justify-between items-center flex-grow animate-fade-in'><div class='max-w-lg'><div class='mb-8'><h3 class='text-2xl font-bold text-slate-900 mb-4'>Download the 'Coupling-Point Audit Checklist'</h3><p class='text-lg text-slate-600'>Identify high-risk dependencies today</p></div><p class='text-lg text-blue-600 font-bold'>Scan to begin your refactor</p></div><div class='bg-white p-8 rounded-lg shadow-xl shadow-blue-900/5'><svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='#007ACC' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' class='w-32 h-32'><rect x='3' y='3' width='7' height='7'></rect><rect x='14' y='3' width='7' height='7'></rect><rect x='14' y='14' width='7' height='7'></rect><path d='M7 7h.01M17 3v4M3 21h18'></path></svg></div></div><footer class='mt-auto flex justify-between items-end'><div class='text-slate-400 font-mono text-sm'>09 / 09</div><div class='h-1 w-full ml-8 bg-blue-600'></div></footer></div></div>",
+      "status": "approved"
+    }
+  ],
+  "currentStep": "preview"
+}

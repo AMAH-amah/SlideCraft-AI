@@ -1,0 +1,481 @@
+{
+  "id": "4e089dbe-0ed6-423c-a924-3cc846037a11",
+  "name": "SlideCraft AI: Intelligent Presentation Generation Architecture",
+  "createdAt": 1779061255461,
+  "updatedAt": 1783978278596,
+  "chatHistory": [
+    {
+      "role": "assistant",
+      "content": "Hello! I'm your SlideCraft AI consultant. I'll help you plan a professional presentation.\n\nTo get started, tell me:\n• **What's the topic** of your presentation?\n• **Who is your audience?**\n\nOr pick a template below to get started quickly!",
+      "id": "63dda1cc-850f-4aaf-9138-9e4f4ebcaa92",
+      "timestamp": 1779061256230
+    },
+    {
+      "role": "user",
+      "content": "i wanna present my graduation project to my supervisor",
+      "id": "8cc2dcaf-9ed8-483f-970e-c97d1027be46",
+      "timestamp": 1779061295254
+    },
+    {
+      "role": "assistant",
+      "content": "Congratulations on reaching the final stage of your graduation project! That is an exciting milestone.\n\nTo help me tailor the structure for your supervisor, let’s clarify the objectives:\n\n*   **What is the core goal of this presentation?** (e.g., Are you seeking final approval, defending your methodology, or showcasing your results?)\n*   **What is the desired slide count?** (Do you have a specific time limit or a maximum number of slides required by your department?)",
+      "id": "cb102eb0-255a-43e8-b2b8-4e0fa6aadc88",
+      "timestamp": 1779061297688
+    },
+    {
+      "role": "user",
+      "content": "# Project Documentation: SlideCraft AI\n\nWelcome to the official documentation for **SlideCraft AI**. This document provides an exhaustive, deep dive into the project's architecture, dependencies, configuration, workflows, and developer guidelines. It is intended to help developers understand, install, run, modify, debug, and extend the project.\n\n---\n\n## 1. Project Overview\n\n**SlideCraft AI** is a full-stack, AI-powered presentation builder. It allows users to create professional presentation slides through a conversational interface. By chatting with an AI consultant, the application extracts a business brief, generates a strategic presentation plan, and iteratively codes each slide as a React/Tailwind component. \n\nThe project uses a specialized multi-model LLM pipeline (via OpenRouter) to split the presentation generation into distinct, verifiable steps: Briefing, Planning, Coding, Reviewing, and Fixing.\n\n---\n\n## 2. Main Features\n\n- **Multi-Model LLM Pipeline:** Dedicated prompts and distinct models for chat extraction, planning, code generation, code review, and bug fixing.\n- **Interactive Chat Interface:** Users start by chatting with an AI to define scope, goals, and audience.\n- **Code-First Slide Generation:** Slides are generated as raw HTML/Tailwind components that render inside a sandboxed `iframe`.\n- **Live Preview & Editor:** Users can view the rendered slides in full screen or edit the underlying code directly using an integrated Monaco Editor.\n- **Project Persistence:** Projects are saved to a backend file-based JSON storage system, allowing users to pause, resume, and manage multiple presentations.\n- **User Authentication:** Secure JWT-based login and registration system.\n\n---\n\n## 3. Technology Stack\n\n### Frontend\n- **Framework:** React 19\n- **Build Tool:** Vite\n- **Language:** TypeScript\n- **Styling:** Tailwind CSS (v4)\n- **State Management:** Zustand (with persist middleware)\n- **Routing:** React Router DOM\n- **Editor:** Monaco Editor (`@monaco-editor/react`)\n- **Animations:** Framer Motion\n\n### Backend\n- **Framework:** Node.js, Express.js\n- **Language:** JavaScript (ES Modules)\n- **API Integration:** OpenRouter API (Axios)\n- **Authentication:** `jsonwebtoken` (JWT), `bcryptjs`\n- **Storage:** Custom file-based JSON storage (`fs/promises`)\n\n---\n\n## 4. Project Structure\n\n```txt\nproject-root/\n├── public/                 # Static assets (images, icons) served by Vite\n├── server/                 # Backend Node/Express application\n│   ├── data/               # Auto-generated folder for JSON persistence\n│   │   ├── projects/       # User-specific project directories\n│   │   └── users.json      # User credentials database\n│   ├── middleware/         # Express middlewares\n│   │   └── auth.js         # JWT verification logic\n│   ├── routes/             # API route definitions\n│   │   ├── auth.js         # Register, login, /me routes\n│   │   └── projects.js     # CRUD operations for projects\n│   ├── fileStore.js        # File I/O helpers for JSON database\n│   └── index.js            # Main backend entry point & LLM routes\n├── src/                    # Frontend React application\n│   ├── components/         # Reusable UI components\n│   ├── pages/              # Main route components (Dashboard, Chat, etc.)\n│   ├── services/           # Axios API wrappers (api.ts, authApi.ts)\n│   ├── store/              # Zustand state management\n│   │   ├── useAppStore.ts  # Global app state, project data, models\n│   │   └── useAuthStore.ts # Auth state and tokens\n│   ├── utils/              # Helper functions (parseJSON.ts)\n│   ├── App.tsx             # Main React component & Router setup\n│   ├── index.css           # Global Tailwind imports\n│   └── main.tsx            # React DOM rendering entry point\n├── .env                    # Environment variables (not tracked by Git)\n├── package.json            # Dependencies and npm scripts\n├── tailwind.config.js      # Tailwind theme configuration\n├── tsconfig.json           # TypeScript configuration\n└── vite.config.ts          # Vite configuration & proxy setup\n```\n\n---\n\n## 5. Important Files Explained\n\n- **`server/index.js`**: The core backend server. It configures Express, sets up CORS and body parsing, registers `auth` and `projects` routers, and defines all the `/api/generate-slide`, `/api/review-slide`, etc. LLM wrapper routes.\n- **`server/fileStore.js`**: Replaces a traditional database. Uses `fs/promises` to read, write, and safely overwrite JSON files atomically. \n- **`src/store/useAppStore.ts`**: The central nervous system of the frontend. It holds the active project's state (chat history, brief, plan, slides) and handles auto-saving to the server via debounced `queueSave`.\n- **`vite.config.ts`**: Configures Vite. Notably, it includes a `proxy` configuration so frontend calls to `/api` are automatically routed to `http://localhost:3000` during development.\n\n---\n\n## 6. Architecture Overview\n\n### Data Flow\n1. The **Frontend (React)** makes API calls to the **Backend (Express)**.\n2. The Backend intercepts LLM-related requests and forwards them to **OpenRouter**.\n3. OpenRouter responds with generated content (JSON briefs, HTML code).\n4. The Backend sends the parsed data back to the Frontend.\n5. The Frontend updates **Zustand**, which triggers UI re-renders.\n6. Periodically, Zustand auto-saves the project state to the Backend, which writes it to the **FileStore (JSON)**.\n\n### State Management\nState is deeply integrated with Zustand. `useAppStore` holds all presentation data. It uses `persist` middleware to save some global settings (like chosen LLM models) in `localStorage`, but the actual project data is saved to the backend via `saveProjectOnServer()`.\n\n---\n\n## 7. Installation Guide\n\n### Prerequisites\n- Node.js (v18 or higher recommended)\n- npm or yarn\n- An OpenRouter API key\n\n### Step-by-Step Setup\n1. **Clone the repository:**\n   ```bash\n   git clone <repository_url>\n   cd \"test grad v1\"\n   ```\n2. **Install dependencies:**\n   ```bash\n   npm install\n   ```\n3. **Configure Environment Variables:**\n   Create a `.env` file in the project root:\n   ```env\n   OPENROUTER_API_KEY=your_openrouter_api_key_here\n   PORT=3000\n   JWT_SECRET=your_custom_jwt_secret_here\n   ```\n4. **Run the Application locally:**\n   ```bash\n   npm run dev\n   ```\n   *This command uses `concurrently` to launch the backend on port 3000 and the Vite frontend on port 5173.*\n5. **Verify:**\n   Open `http://localhost:5173` in your browser. You should see the login or landing page.\n\n---\n\n## 8. Environment Variables\n\n| Variable | Description | Example |\n|----------|-------------|---------|\n| `OPENROUTER_API_KEY` | **Required.** Your API key to access OpenRouter LLMs. | `sk-or-v1-abcdef...` |\n| `PORT` | Optional. The port the Express backend runs on. Defaults to 3000. | `3000` |\n| `JWT_SECRET` | Optional. Secret key used to sign JWT tokens. A default is used if omitted. | `my-secure-random-string` |\n\n---\n\n## 9. Available Scripts\n\nDefined in `package.json`:\n\n- `npm run dev`: Runs both the Vite frontend and Express server concurrently for development.\n- `npm run server`: Starts only the Express server using `nodemon` for auto-reloading.\n- `npm run client`: Starts only the Vite development server.\n- `npm run build`: Compiles TypeScript and builds the Vite frontend for production.\n- `npm run lint`: Runs ESLint over the project files.\n- `npm run preview`: Previews the production build locally via Vite.\n\n---\n\n## 10. Frontend Documentation\n\n### Routing & Pages\nThe application uses `react-router-dom` for navigation.\n- `/`: Landing page / redirect logic.\n- `/login`: User authentication.\n- `/dashboard`: Lists all user projects.\n- `/project/:id/chat`: AI chat interface for requirements gathering.\n- `/project/:id/brief`: Reviewing the AI-extracted JSON brief.\n- `/project/:id/plan`: Reviewing the AI-generated slide-by-slide plan.\n- `/project/:id/generate`: Real-time view of slides being coded and reviewed.\n- `/project/:id/preview`: Full presentation preview with integrated Monaco Editor.\n\n### Styling\nTailwind CSS is used extensively. A custom color palette is defined in `tailwind.config.js` (`colors.primary`). Components use utility classes heavily, avoiding traditional `.css` files except for the main `index.css` setup.\n\n---\n\n## 11. Backend Documentation\n\n### Entry Point\n`server/index.js` is the main file. It sets up the Express server, applies CORS and body parsers, registers rate limiting for API routes, and mounts the routers.\n\n### Middleware\n- **Rate Limiting:** A custom, simple in-memory rate limiter in `index.js` restricts IPs to 30 requests per minute to prevent API abuse.\n- **JWT Auth (`server/middleware/auth.js`):** Extracts Bearer tokens from the `Authorization` header, verifies them, and attaches the decoded payload (`req.user`) to the request.\n\n### LLM Integration\nAll LLM logic lives directly in `server/index.js`. \n- `POST /api/generate-slide`: Sends a very strict sandbox HTML/Tailwind prompt to OpenRouter.\n- `POST /api/review-slide`: Checks generated HTML for sandbox violations.\n- `POST /api/fix-slide`: Attempts to automatically patch code that failed review.\n\n---\n\n## 12. Database Documentation\n\nThe project uses a custom JSON file-based database for simplicity and portability.\n\n- **Storage Location:** `server/data/`\n- **Users:** `server/data/users.json` contains an array of user objects (ID, email, bcrypt password hash).\n- **Projects Index:** `server/data/projects/<userId>/index.json` acts as a lightweight summary table for the user's dashboard (id, name, updated timestamps).\n- **Project Files:** `server/data/projects/<userId>/<projectId>.json` contains the full JSON dump of a project's state (chat history, slides, code, plans).\n\n*Note: In-memory write locks are used in `projects.js` to prevent concurrent write corruption for a specific user's files.*\n\n---\n\n## 13. API Documentation\n\n### Authentication Routes (`/api/auth`)\n- **`POST /register`**\n  - **Body:** `{ \"email\": \"user@example.com\", \"password\": \"password123\" }`\n  - **Returns:** `{ \"token\": \"...\", \"user\": { \"id\": \"...\", \"email\": \"...\" } }`\n- **`POST /login`**\n  - **Body:** `{ \"email\": \"user@example.com\", \"password\": \"password123\" }`\n  - **Returns:** `{ \"token\": \"...\", \"user\": { \"id\": \"...\", \"email\": \"...\" } }`\n- **`GET /me`**\n  - **Header:** `Authorization: Bearer <token>`\n  - **Returns:** `{ \"id\": \"...\", \"email\": \"...\" }`\n\n### Project Routes (`/api/projects`) - *Requires Auth Token*\n- **`GET /`**: Returns lightweight index of user's projects.\n- **`POST /`**: Creates a new project.\n- **`GET /:id`**: Fetches full project data.\n- **`PUT /:id`**: Overwrites full project data (Auto-save endpoint).\n- **`DELETE /:id`**: Deletes project and removes from index.\n- **`POST /:id/duplicate`**: Copies an existing project.\n\n### LLM Routes (`/api/...`)\n- **`POST /client-brief`**: Converts chat history to JSON brief.\n- **`POST /presentation-plan`**: Converts brief to slide plan.\n- **`POST /generate-slide`**: Generates raw HTML/Tailwind.\n- **`POST /review-slide`**: Validates HTML output.\n- **`POST /fix-slide`**: Patches invalid HTML.\n\n---\n\n## 14. Authentication and Authorization\n\nThe app uses standard JWT (JSON Web Tokens). \n1. **Login/Register:** User submits credentials, backend verifies or creates via `bcryptjs`, and returns a JWT.\n2. **Store:** Frontend Zustand store (`useAuthStore.ts`) saves the token to `localStorage`.\n3. **Axios Interceptor:** Every frontend request sent via `src/services/api.ts` automatically attaches `Authorization: Bearer <token>` if a token exists in the store.\n4. **Backend Verification:** `verifyToken` middleware blocks access to `/api/projects` endpoints if the token is missing or invalid.\n\n---\n\n## 15. Main Workflows\n\n### The Presentation Generation Pipeline\n1. **Chat:** User interacts with the UI. The conversation is stored in `activeProject.chatHistory`.\n2. **Briefing:** The frontend sends the chat history to `/api/client-brief`. The backend prompts the LLM to output a strict JSON brief.\n3. **Planning:** The frontend sends the brief to `/api/presentation-plan`. The LLM returns an array of slide requirements.\n4. **Generating:** For each slide in the plan, the frontend calls `/api/generate-slide`.\n5. **Reviewing/Fixing:** The frontend takes the generated code and calls `/api/review-slide`. If the LLM returns `status: \"needs_fix\"`, the frontend immediately calls `/api/fix-slide` to attempt automatic correction before showing the user.\n6. **Preview:** The final HTML string is injected into a `srcDoc` attribute of an `iframe` component (`LivePreview.tsx`) for rendering.\n\n---\n\n## 16. Testing\n\n- **Tests:** Not found in the project files. \n- **Testing Frameworks:** No Jest, Vitest, or Cypress configurations are present.\n- **Missing Coverage:** There are currently no unit tests for utility functions, state management, or backend API routes. Testing relies on manual browser validation.\n\n---\n\n## 17. Deployment\n\nWhile not explicitly configured for a specific host, the project can be deployed easily:\n1. **Frontend:** Run `npm run build`. This generates a `dist/` folder containing static assets. This folder can be hosted on Vercel, Netlify, or an Nginx server.\n2. **Backend:** Deploy the `server/` directory to Render, Railway, DigitalOcean, or a VPS. Ensure Node.js is installed, `npm install` is run, and `OPENROUTER_API_KEY` environment variables are securely set.\n3. **Storage Warning:** Since the backend uses local JSON files for storage, deploying to serverless platforms (like Vercel Serverless Functions) will result in **data loss** on restart. The backend must be deployed to a stateful container (like a VPS or Render Disk) or the storage logic must be rewritten to use a real database (e.g., MongoDB, PostgreSQL).\n\n---\n\n## 18. Troubleshooting\n\n- **Error: \"OPENROUTER_API_KEY is not set in .env file!\"**\n  - **Fix:** Ensure you have created a `.env` file in the root directory and populated it with a valid key.\n- **Backend Port Already in Use (EADDRINUSE)**\n  - **Fix:** Another process is using port 3000. Kill the process, or change `PORT=3001` in the `.env` file and update `vite.config.ts` proxy target accordingly.\n- **Project Auto-Save Failing (Network Error)**\n  - **Fix:** Ensure both `npm run client` and `npm run server` are running. If you are only running Vite, it cannot communicate with the backend. Use `npm run dev`.\n- **Slides Render as Raw Text or Error Out**\n  - **Fix:** The LLM may have failed to output valid JSON during generation. Check the terminal running the backend for specific `SyntaxError` or parsing warnings.\n- **\"Unauthorized\" on Dashboard**\n  - **Fix:** Your JWT token likely expired. Log out from the Settings page and log back in.\n\n---\n\n## 19. Developer Guide\n\n### Adding New Features\n- **New UI Components:** Place them in `src/components/`. Use standard Tailwind classes. Avoid adding custom CSS unless absolutely necessary (add to `index.css`).\n- **New Backend Routes:** Create a new file in `server/routes/`, then register it in `server/index.js` using `app.use('/api/new-route', routeFile)`.\n- **Modifying State:** Open `src/store/useAppStore.ts`. Define the new state interface, add the default value in `syncFromProject()`, and create a mutation function to update it. **Crucially, remember to call `get().queueSave()` inside your mutation if the state needs to persist to the backend.**\n\n### Coding Conventions\n- Use standard functional React components with hooks.\n- Prefix API wrapper functions in `src/services/` logically.\n- All LLM system prompts strictly enforce `Return ONLY a raw JSON object` to prevent markdown code fence (` ```json `) issues. Maintain this if modifying prompts.\n\n---\n\n## 20. Code Quality Notes\n\n### Strengths\n- **Clear Separation of Concerns:** Frontend and backend are decoupled. Services folder abstracts Axios calls. Zustand cleanly isolates state logic.\n- **Resilient UI:** Good use of Framer Motion for smooth transitions between LLM pipeline steps.\n- **Robust Prompting:** Complex LLM constraints are clearly defined in the backend `SANDBOX_RULES`.\n\n### Weaknesses & Technical Debt\n- **JSON File Database:** Using `fs.writeFile` for database persistence is not scalable and will cause issues under heavy concurrent load or if deployed to a serverless environment. Needs migration to a real DB.\n- **Missing Validation:** Backend validation on project updates (`PUT /api/projects/:id`) relies entirely on frontend honesty. A malicious user could potentially inject invalid state objects.\n- **Duplicated Prompts:** Similar JSON-enforcement text is duplicated across multiple prompt strings in `server/index.js`.\n- **Missing Tests:** Zero automated testing.\n\n---\n\n## 21. Security Notes\n\n- **Password Storage:** Securely handled using `bcryptjs` with salt rounds.\n- **Authentication:** JWT is implemented correctly, but tokens are stored in `localStorage` on the frontend, making them susceptible to XSS attacks. Moving to `HttpOnly` cookies would be more secure.\n- **Data Isolation:** The backend `projects.js` uses `req.user.userId` to generate file paths (`server/data/projects/${userId}/...`), which prevents users from accessing other users' files.\n- **Rate Limiting:** A basic in-memory rate limiter exists to prevent spamming the costly OpenRouter API. However, since it is in-memory, it resets on server restart and doesn't scale across multiple Node processes.\n\n---\n\n## 22. Future Improvements\n\n1. **Database Migration:** Replace `server/fileStore.js` with Mongoose/MongoDB or Prisma/PostgreSQL for production readiness.\n2. **Streaming LLM Responses:** Currently, the UI waits for the entire LLM response before updating. Implementing Server-Sent Events (SSE) or WebSockets could show text generating in real-time.\n3. **Automated Testing:** Implement Vitest or Jest for critical backend logic (especially the file Store and API routes) and Cypress for end-to-end presentation generation flows.\n4. **Enhanced Security:** Implement `HttpOnly` secure cookies for JWT storage instead of `localStorage`.\n\n---\n\n## 23. Appendix\n- *Documentation generated via automated repository inspection.*\n- *Framework versions:* React 19.x, Express 5.x, Vite 8.x, Tailwind CSS 4.x.",
+      "id": "45c2e4ef-85f8-46c6-ac73-f0ad0e5888da",
+      "timestamp": 1779061300270
+    },
+    {
+      "role": "assistant",
+      "content": "Thank you for providing the extensive documentation for **SlideCraft AI**. This is a robust project with a clear architecture, which will make for a very impressive graduation presentation.\n\nTo help me draft the perfect structure for your supervisor, let’s refine the strategy:\n\n1.  **What is the core goal of this presentation?** (e.g., Are you seeking a final grade/sign-off, demonstrating the technical feasibility of the LLM pipeline, or showcasing the final product's UX?)\n2.  **What is the desired slide count or time limit?** (e.g., Do you have a 10-minute cap, or is this a longer deep-dive session?)\n3.  **What is the most important \"wow\" factor you want your supervisor to remember?** (e.g., The multi-model pipeline, the live code generation, or the custom file-based storage implementation?)\n\nOnce I have these, I can draft a high-impact outline for you!",
+      "id": "2457eb32-4b8c-4ffd-b2cd-2a853f6f73c2",
+      "timestamp": 1779061302667
+    },
+    {
+      "role": "user",
+      "content": "i have 25 minutes",
+      "id": "dcc0470a-a1cc-4edf-a73a-d09db686695c",
+      "timestamp": 1779061326493
+    },
+    {
+      "role": "assistant",
+      "content": "That is a generous amount of time—perfect for a balanced mix of high-level project vision and technical depth.\n\nTo ensure we hit the right notes for your supervisor, let’s finalize the last few details:\n\n*   **What is the core goal?** (Are you looking for final project approval, or is this more of a technical showcase/demonstration?)\n*   **What is the \"wow\" factor?** (If you could only show one thing that makes your supervisor say, \"This is an impressive graduation project,\" what would it be?)\n*   **What is your preferred tone?** (e.g., Highly formal and academic, or a mix of \"startup pitch\" energy and technical rigor?)\n\nOnce I have these, I will generate a **25-minute presentation outline** broken down by time segments to keep you perfectly on track.",
+      "id": "90ceebe4-b8e5-4abf-9c60-3ee35f3f42f5",
+      "timestamp": 1779061329156
+    },
+    {
+      "role": "user",
+      "content": "i want you to get this things answers from the markdown that i gave to you at the first",
+      "id": "5ce69a7f-abf6-478b-a76b-446920a30d35",
+      "timestamp": 1779061389979
+    },
+    {
+      "role": "assistant",
+      "content": "Understood. Based on the documentation provided, I have extracted the following context:\n\n*   **Core Goal:** The goal is to demonstrate the successful implementation of a full-stack, AI-powered presentation builder, proving the effectiveness of your custom multi-model LLM pipeline and the viability of your file-based persistence architecture.\n*   **\"Wow\" Factor:** The core differentiator is the **Multi-Model LLM Pipeline**—specifically how you’ve orchestrated distinct models for briefing, planning, coding, reviewing, and bug-fixing to ensure high-quality, verifiable slide generation.\n*   **Tone:** Given this is a graduation project, a **\"Technical Professional\"** tone is best—balancing the rigor of your system architecture with the excitement of a startup-style product demonstration.\n\nWith 25 minutes of time, I recommend a structure that moves from the **Problem** to the **System Architecture**, followed by a **Live Demo**, and concluding with **Future Scalability**.\n\n**Before I build the full outline, just two final quick questions:**\n\n1.  **Do you have a specific slide count limit** (e.g., 15–20 slides)?\n2.  **What is the \"Call to Action\" or closing statement** you want to leave your supervisor with? (e.g., \"I am looking for final project approval,\" or \"I am seeking feedback on the potential for future commercialization/feature expansion.\")",
+      "id": "8fa8d60f-9522-4caa-95b3-87060a9ef6e5",
+      "timestamp": 1779061393238
+    },
+    {
+      "role": "user",
+      "content": "no slide count limit so decide as the perfect to present it",
+      "id": "d82e4b97-89e6-4008-a427-2c59177ad090",
+      "timestamp": 1779061423416
+    },
+    {
+      "role": "assistant",
+      "content": "Understood. Given a **25-minute window**, the ideal presentation length is **15–18 slides**. This allows for a steady pace of ~1.5 minutes per slide, leaving ample room for the live demonstration and Q&A.\n\nTo wrap up the planning phase, I have two final questions to ensure the presentation lands perfectly:\n\n1.  **What is the \"Call to Action\" or closing statement** you want to leave your supervisor with? (e.g., \"I am looking for final project approval,\" or \"I am seeking feedback on the technical limitations and potential for future commercialization?\")\n2.  **Visual Style:** Since you are presenting a modern, AI-powered tool, would you prefer a **Minimalist/Clean** aesthetic (focusing on code snippets and diagrams) or a **Product-Focused** aesthetic (showcasing the UI/UX and dark-mode interface of your app)?\n\nOnce you answer these, I will generate the complete slide-by-slide outline for you!",
+      "id": "5905484d-a3c3-430f-b55b-d71177b1157d",
+      "timestamp": 1779061425900
+    },
+    {
+      "role": "user",
+      "content": "i want it in light mode, and consider to mention some challenges this project solve, and also mention some challenges that i faced during coding this project",
+      "id": "9cc10edb-d1f7-4c8e-a246-e0d94c751fc8",
+      "timestamp": 1779061549111
+    },
+    {
+      "role": "assistant",
+      "content": "Excellent. I have noted all your requirements: a 25-minute presentation, a technical professional tone, a light-mode visual style, and a focus on both the problems solved by the project and the technical hurdles you overcame.\n\nTo finalize the plan, I just need one last piece of information to ensure the closing is impactful:\n\n*   **What is your \"Call to Action\" or closing statement?** (e.g., Are you seeking final sign-off for graduation, or are you looking for constructive critique on the architectural trade-offs you made, such as the file-based JSON storage?)\n\nOnce you provide that, I will generate the **15–18 slide outline** with specific timing, content summaries, and cues for your live demo.",
+      "id": "f956ada6-ffc8-41fa-8a6c-437b36b95bb0",
+      "timestamp": 1779061551920
+    }
+  ],
+  "clientBrief": {
+    "projectTitle": "SlideCraft AI: Intelligent Presentation Generation Architecture",
+    "clientName": "Student",
+    "companyName": "Academic Graduation Project",
+    "topic": "Full-stack AI-powered presentation builder architecture and implementation",
+    "audience": "Academic Supervisor",
+    "goal": "Demonstrate technical mastery of LLM orchestration and full-stack development to secure final project approval.",
+    "slideCount": 18,
+    "tone": "Technical Professional",
+    "visualStyle": "modern minimalist (light mode)",
+    "colors": [
+      "#FFFFFF",
+      "#F3F4F6",
+      "#2563EB",
+      "#1F2937"
+    ],
+    "keyPoints": [
+      "Multi-model LLM pipeline for verifiable slide generation",
+      "Integration of React 19, TypeScript, and Tailwind CSS v4",
+      "Custom file-based JSON storage vs. traditional database trade-offs",
+      "Overcoming challenges: LLM hallucination and sandbox code execution",
+      "Live demonstration of the end-to-end generation workflow"
+    ],
+    "requiredSections": [
+      "Introduction & Problem Statement",
+      "System Architecture & Data Flow",
+      "The Multi-Model Pipeline (Briefing to Fixing)",
+      "Technical Challenges & Solutions",
+      "Live Product Demonstration",
+      "Future Scalability & Conclusion"
+    ],
+    "callToAction": "Seeking final project approval and validation of the architectural decisions made during development."
+  },
+  "presentationPlan": {
+    "title": "SlideCraft AI: Intelligent Presentation Generation Architecture",
+    "theme": "Modern minimalist academic technical presentation",
+    "style": {
+      "colors": [
+        "#FFFFFF",
+        "#F3F4F6",
+        "#2563EB",
+        "#1F2937"
+      ],
+      "font": "Inter",
+      "animationStyle": "minimal"
+    },
+    "slides": [
+      {
+        "slideNumber": 1,
+        "title": "SlideCraft AI",
+        "purpose": "Title slide",
+        "content": [
+          "Intelligent Presentation Generation Architecture",
+          "Academic Graduation Project",
+          "Presenter: Student"
+        ],
+        "layout": "centered",
+        "visualIdea": "Clean logo placeholder with subtle blue accent line"
+      },
+      {
+        "slideNumber": 2,
+        "title": "The Problem: Presentation Friction",
+        "purpose": "Introduction & Problem Statement",
+        "content": [
+          "High cognitive load in slide design",
+          "Inconsistency between content and visual hierarchy",
+          "Manual labor in formatting and layout"
+        ],
+        "layout": "two-column",
+        "visualIdea": "Iconography representing manual vs automated workflow"
+      },
+      {
+        "slideNumber": 3,
+        "title": "The Solution: SlideCraft AI",
+        "purpose": "Introduction & Problem Statement",
+        "content": [
+          "Automated content synthesis",
+          "Intelligent layout engine",
+          "Full-stack orchestration of LLM outputs"
+        ],
+        "layout": "text-heavy",
+        "visualIdea": "High-level system overview diagram"
+      },
+      {
+        "slideNumber": 4,
+        "title": "High-Level Architecture",
+        "purpose": "System Architecture & Data Flow",
+        "content": [
+          "Frontend: React 19 + TypeScript",
+          "Styling: Tailwind CSS v4",
+          "Orchestration: Node.js/Express API",
+          "LLM Integration: OpenAI/Anthropic API"
+        ],
+        "layout": "diagram",
+        "visualIdea": "Flowchart showing data moving from user input to final JSON output"
+      },
+      {
+        "slideNumber": 5,
+        "title": "The Multi-Model Pipeline",
+        "purpose": "The Multi-Model Pipeline",
+        "content": [
+          "Step 1: Prompt Engineering & Context Injection",
+          "Step 2: Structural Generation (JSON Schema)",
+          "Step 3: Verification & Validation"
+        ],
+        "layout": "process-flow",
+        "visualIdea": "Linear pipeline graphic"
+      },
+      {
+        "slideNumber": 6,
+        "title": "Verifiable Generation",
+        "purpose": "The Multi-Model Pipeline",
+        "content": [
+          "Enforcing strict JSON schemas",
+          "Schema validation via Zod",
+          "Iterative refinement loop"
+        ],
+        "layout": "bullets",
+        "visualIdea": "Code snippet showing Zod schema definition"
+      },
+      {
+        "slideNumber": 7,
+        "title": "Frontend Stack: React 19 & Tailwind v4",
+        "purpose": "System Architecture & Data Flow",
+        "content": [
+          "Leveraging React 19 performance features",
+          "Tailwind v4 zero-runtime overhead",
+          "Component-based slide rendering"
+        ],
+        "layout": "text-heavy",
+        "visualIdea": "Screenshot of the component architecture"
+      },
+      {
+        "slideNumber": 8,
+        "title": "Data Storage Strategy",
+        "purpose": "System Architecture & Data Flow",
+        "content": [
+          "File-based JSON storage vs. Relational DB",
+          "Trade-offs: Speed vs. Scalability",
+          "Why file-based for this MVP"
+        ],
+        "layout": "comparison-table",
+        "visualIdea": "Comparison table highlighting performance metrics"
+      },
+      {
+        "slideNumber": 9,
+        "title": "Challenge: LLM Hallucination",
+        "purpose": "Technical Challenges & Solutions",
+        "content": [
+          "The issue of non-deterministic output",
+          "Mitigation: Few-shot prompting",
+          "Mitigation: System-level constraints"
+        ],
+        "layout": "bullets",
+        "visualIdea": "Diagram showing the 'guardrail' concept"
+      },
+      {
+        "slideNumber": 10,
+        "title": "Challenge: Sandbox Execution",
+        "purpose": "Technical Challenges & Solutions",
+        "content": [
+          "Secure code execution patterns",
+          "Isolating user-defined visual logic",
+          "Preventing injection attacks"
+        ],
+        "layout": "bullets",
+        "visualIdea": "Security boundary diagram"
+      },
+      {
+        "slideNumber": 11,
+        "title": "Live Demonstration: Setup",
+        "purpose": "Live Product Demonstration",
+        "content": [
+          "Input: Topic and target audience",
+          "Process: Real-time API calls",
+          "Output: Rendered presentation"
+        ],
+        "layout": "centered",
+        "visualIdea": "Screenshots of the UI awaiting input"
+      },
+      {
+        "slideNumber": 12,
+        "title": "Live Demonstration: Execution",
+        "purpose": "Live Product Demonstration",
+        "content": [
+          "Watch the generation workflow",
+          "Inspect the JSON output",
+          "Final slide rendering"
+        ],
+        "layout": "centered",
+        "visualIdea": "Live demo environment screenshot"
+      },
+      {
+        "slideNumber": 13,
+        "title": "Key Learning Outcomes",
+        "purpose": "Technical Challenges & Solutions",
+        "content": [
+          "Mastery of LLM orchestration",
+          "Full-stack performance optimization",
+          "Architectural decision-making"
+        ],
+        "layout": "bullets",
+        "visualIdea": "Checklist graphic"
+      },
+      {
+        "slideNumber": 14,
+        "title": "Future Scalability",
+        "purpose": "Future Scalability & Conclusion",
+        "content": [
+          "Multi-user collaboration features",
+          "Integration with cloud storage (S3/Firebase)",
+          "Advanced AI fine-tuning"
+        ],
+        "layout": "bullets",
+        "visualIdea": "Roadmap timeline"
+      },
+      {
+        "slideNumber": 15,
+        "title": "Performance Metrics",
+        "purpose": "Future Scalability & Conclusion",
+        "content": [
+          "Generation latency benchmarks",
+          "Bundle size analysis",
+          "Lighthouse accessibility scores"
+        ],
+        "layout": "charts",
+        "visualIdea": "Bar charts showing performance gains"
+      },
+      {
+        "slideNumber": 16,
+        "title": "Architectural Validation",
+        "purpose": "Future Scalability & Conclusion",
+        "content": [
+          "Why the current stack fits the requirement",
+          "Flexibility for future pivots",
+          "Long-term maintainability"
+        ],
+        "layout": "text-heavy",
+        "visualIdea": "Summary box"
+      },
+      {
+        "slideNumber": 17,
+        "title": "Call to Action",
+        "purpose": "Call to Action",
+        "content": [
+          "Seeking final project approval",
+          "Open for Q&A",
+          "Thank you for your guidance"
+        ],
+        "layout": "centered",
+        "visualIdea": "Contact info and 'Thank You' text"
+      },
+      {
+        "slideNumber": 18,
+        "title": "Conclusion",
+        "purpose": "Future Scalability & Conclusion",
+        "content": [
+          "Summary of project achievements",
+          "Reflection on technical hurdles",
+          "Final project status"
+        ],
+        "layout": "centered",
+        "visualIdea": "Quote or summary statement"
+      }
+    ]
+  },
+  "slides": [
+    {
+      "slideNumber": 1,
+      "slideTitle": "Slide 1",
+      "componentName": "Slide1",
+      "code": "",
+      "status": "pending"
+    },
+    {
+      "slideNumber": 2,
+      "slideTitle": "Slide 2",
+      "componentName": "Slide2",
+      "code": "",
+      "status": "pending"
+    },
+    {
+      "slideNumber": 3,
+      "slideTitle": "Slide 3",
+      "componentName": "Slide3",
+      "code": "",
+      "status": "pending"
+    },
+    {
+      "slideNumber": 4,
+      "slideTitle": "Slide 4",
+      "componentName": "Slide4",
+      "code": "",
+      "status": "pending"
+    },
+    {
+      "slideNumber": 5,
+      "slideTitle": "Slide 5",
+      "componentName": "Slide5",
+      "code": "",
+      "status": "pending"
+    },
+    {
+      "slideNumber": 6,
+      "slideTitle": "Slide 6",
+      "componentName": "Slide6",
+      "code": "",
+      "status": "pending"
+    },
+    {
+      "slideNumber": 7,
+      "slideTitle": "Slide 7",
+      "componentName": "Slide7",
+      "code": "",
+      "status": "pending"
+    },
+    {
+      "slideNumber": 8,
+      "slideTitle": "Slide 8",
+      "componentName": "Slide8",
+      "code": "",
+      "status": "pending"
+    },
+    {
+      "slideNumber": 9,
+      "slideTitle": "Slide 9",
+      "componentName": "Slide9",
+      "code": "",
+      "status": "pending"
+    },
+    {
+      "slideNumber": 10,
+      "slideTitle": "Slide 10",
+      "componentName": "Slide10",
+      "code": "",
+      "status": "pending"
+    },
+    {
+      "slideNumber": 11,
+      "slideTitle": "Slide 11",
+      "componentName": "Slide11",
+      "code": "",
+      "status": "pending"
+    },
+    {
+      "slideNumber": 12,
+      "slideTitle": "Slide 12",
+      "componentName": "Slide12",
+      "code": "",
+      "status": "pending"
+    },
+    {
+      "slideNumber": 13,
+      "slideTitle": "Slide 13",
+      "componentName": "Slide13",
+      "code": "",
+      "status": "pending"
+    },
+    {
+      "slideNumber": 14,
+      "slideTitle": "Slide 14",
+      "componentName": "Slide14",
+      "code": "",
+      "status": "pending"
+    },
+    {
+      "slideNumber": 15,
+      "slideTitle": "Slide 15",
+      "componentName": "Slide15",
+      "code": "",
+      "status": "pending"
+    },
+    {
+      "slideNumber": 16,
+      "slideTitle": "Slide 16",
+      "componentName": "Slide16",
+      "code": "",
+      "status": "pending"
+    },
+    {
+      "slideNumber": 17,
+      "slideTitle": "Slide 17",
+      "componentName": "Slide17",
+      "code": "",
+      "status": "pending"
+    },
+    {
+      "slideNumber": 18,
+      "slideTitle": "Slide 18",
+      "componentName": "Slide18",
+      "code": "",
+      "status": "pending"
+    }
+  ],
+  "currentStep": "generate"
+}
